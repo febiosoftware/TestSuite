@@ -1,0 +1,314 @@
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<febio_spec version="4.0">
+  <Module type="solid"/>
+  <Globals>
+    <Constants>
+      <T>298.0</T>
+      <P>0.0</P>
+      <R>8.314e-06</R>
+      <Fc>9.6485e-05</Fc>
+    </Constants>
+  </Globals>
+  <Control>
+    <analysis>STATIC</analysis>
+    <time_steps>40</time_steps>
+    <step_size>0.05</step_size>
+    <plot_zero_state>0</plot_zero_state>
+    <plot_range>0,-1</plot_range>
+    <plot_level>PLOT_MAJOR_ITRS</plot_level>
+    <output_level>OUTPUT_MAJOR_ITRS</output_level>
+    <plot_stride>1</plot_stride>
+    <output_stride>1</output_stride>
+    <adaptor_re_solve>1</adaptor_re_solve>
+    <solver type="solid">
+      <symmetric_stiffness>non-symmetric</symmetric_stiffness>
+      <equation_scheme>staggered</equation_scheme>
+      <equation_order>default</equation_order>
+      <optimize_bw>0</optimize_bw>
+      <lstol>0.9</lstol>
+      <lsmin>0.01</lsmin>
+      <lsiter>5</lsiter>
+      <ls_check_jacobians>0</ls_check_jacobians>
+      <max_refs>15</max_refs>
+      <check_zero_diagonal>0</check_zero_diagonal>
+      <zero_diagonal_tol>0</zero_diagonal_tol>
+      <force_partition>0</force_partition>
+      <reform_each_time_step>1</reform_each_time_step>
+      <reform_augment>0</reform_augment>
+      <diverge_reform>1</diverge_reform>
+      <min_residual>1e-20</min_residual>
+      <max_residual>0</max_residual>
+      <qn_method type="full Newton"/>
+      <linear_solver type="pardiso"/>
+      <dtol>0.001</dtol>
+      <etol>0.01</etol>
+      <rtol>0.0</rtol>
+      <rhoi>-2.0</rhoi>
+      <alpha>1.0</alpha>
+      <beta>0.25</beta>
+      <gamma>0.5</gamma>
+      <logSolve>0</logSolve>
+      <arc_length>0</arc_length>
+      <arc_length_scale>0.0</arc_length_scale>
+    </solver>
+  </Control>
+  <Material>
+    <material name="femur" id="1" type="rigid body">
+      <density>1e-06</density>
+      <center_of_mass>1.0,-2.0,25.0</center_of_mass>
+      <E>1</E>
+      <v>0.3</v>
+    </material>
+    <material name="tibia" id="2" type="rigid body">
+      <density>1e-06</density>
+      <center_of_mass>-2.0,1.0,0.0</center_of_mass>
+      <E>1</E>
+      <v>0.3</v>
+    </material>
+    <material name="femurGhost" id="3" type="rigid body">
+      <density>1e-06</density>
+      <center_of_mass>1.0,-2.0,25.0</center_of_mass>
+      <E>1</E>
+      <v>0.3</v>
+    </material>
+    <material name="tibiaGhost" id="4" type="rigid body">
+      <density>1e-06</density>
+      <center_of_mass>1.0,-2.0,25.0</center_of_mass>
+      <E>1</E>
+      <v>0.3</v>
+    </material>
+  </Material>
+  <Mesh>
+    <Nodes name="femur">
+      <node id="1">0.000000e+00,-3.000000e+00,2.400000e+01</node>
+      <node id="2">2.000000e+00,-3.000000e+00,2.400000e+01</node>
+      <node id="3">1.000000e+00,-1.000000e+00,2.400000e+01</node>
+      <node id="4">1.000000e+00,-2.000000e+00,2.600000e+01</node>
+    </Nodes>
+    <Nodes name="tibia">
+      <node id="5">-3.000000e+00,0.000000e+00,-1.000000e+00</node>
+      <node id="6">-1.000000e+00,0.000000e+00,-1.000000e+00</node>
+      <node id="7">-2.000000e+00,2.000000e+00,-1.000000e+00</node>
+      <node id="8">-2.000000e+00,1.000000e+00,1.000000e+00</node>
+    </Nodes>
+    <Nodes name="femurGhost">
+      <node id="9">0.000000e+00,-3.000000e+00,2.400000e+01</node>
+      <node id="10">2.000000e+00,-3.000000e+00,2.400000e+01</node>
+      <node id="11">1.000000e+00,-1.000000e+00,2.400000e+01</node>
+      <node id="12">1.000000e+00,-2.000000e+00,2.600000e+01</node>
+    </Nodes>
+    <Nodes name="tibiaGhost">
+      <node id="13">0.000000e+00,-3.000000e+00,2.400000e+01</node>
+      <node id="14">2.000000e+00,-3.000000e+00,2.400000e+01</node>
+      <node id="15">1.000000e+00,-1.000000e+00,2.400000e+01</node>
+      <node id="16">1.000000e+00,-2.000000e+00,2.600000e+01</node>
+    </Nodes>
+    <Elements name="femur" type="tet4">
+      <elem id="1">1,2,3,4</elem>
+    </Elements>
+    <Elements name="tibia" type="tet4">
+      <elem id="2">5,6,7,8</elem>
+    </Elements>
+    <Elements name="femurGhost" type="tet4">
+      <elem id="3">9,10,11,12</elem>
+    </Elements>
+    <Elements name="tibiaGhost" type="tet4">
+      <elem id="4">13,14,15,16</elem>
+    </Elements>
+  </Mesh>
+  <MeshDomains>
+    <SolidDomain name="femur" mat="femur"/>
+    <SolidDomain name="tibia" mat="tibia"/>
+    <SolidDomain name="femurGhost" mat="femurGhost"/>
+    <SolidDomain name="tibiaGhost" mat="tibiaGhost"/>
+  </MeshDomains>
+  <LoadData>
+    <load_controller id="1" type="loadcurve">
+      <interpolate>LINEAR</interpolate>
+      <extend>CONSTANT</extend>
+      <points>
+        <pt>0,0</pt>
+        <pt>1,-300</pt>
+        <pt>2,-300</pt>
+      </points>
+    </load_controller>
+    <load_controller id="2" type="loadcurve">
+      <interpolate>LINEAR</interpolate>
+      <extend>CONSTANT</extend>
+      <points>
+        <pt>0,0</pt>
+        <pt>1,0</pt>
+        <pt>2,1.0471975512</pt>
+      </points>
+    </load_controller>
+  </LoadData>
+  <Rigid>
+    <rigid_bc type="rigid_fixed">
+      <rb>tibia</rb>
+      <Rx_dof>1</Rx_dof>
+      <Ry_dof>1</Ry_dof>
+      <Rz_dof>1</Rz_dof>
+      <Ru_dof>1</Ru_dof>
+      <Rv_dof>1</Rv_dof>
+      <Rw_dof>1</Rw_dof>
+    </rigid_bc>
+    <rigid_load type="rigid_force">
+      <rb>femur</rb>
+      <dof>Rz</dof>
+      <relative>0</relative>
+      <load_type>0</load_type>
+      <value lc="1">1.0</value>
+    </rigid_load>
+    <rigid_connector type="rigid spring" name="s0">
+      <body_a>tibia</body_a>
+      <body_b>femur</body_b>
+      <k>40.0</k>
+      <insertion_a>-35.0,0.0,-20.0</insertion_a>
+      <insertion_b>-35.0,5.0,30.0</insertion_b>
+      <free_length>50.24937810560445</free_length>
+    </rigid_connector>
+    <rigid_connector type="rigid spring" name="s1">
+      <body_a>tibia</body_a>
+      <body_b>femur</body_b>
+      <k>40.0</k>
+      <insertion_a>35.0,0.0,-20.0</insertion_a>
+      <insertion_b>35.0,5.0,30.0</insertion_b>
+      <free_length>50.24937810560445</free_length>
+    </rigid_connector>
+    <rigid_connector type="rigid spring" name="s2">
+      <body_a>tibia</body_a>
+      <body_b>femur</body_b>
+      <k>40.0</k>
+      <insertion_a>-8.0,-15.0,0.0</insertion_a>
+      <insertion_b>-5.0,15.0,20.0</insertion_b>
+      <free_length>36.180105030251084</free_length>
+    </rigid_connector>
+    <rigid_connector type="rigid spring" name="s3">
+      <body_a>tibia</body_a>
+      <body_b>femur</body_b>
+      <k>40.0</k>
+      <insertion_a>8.0,15.0,0.0</insertion_a>
+      <insertion_b>5.0,-15.0,20.0</insertion_b>
+      <free_length>36.180105030251084</free_length>
+    </rigid_connector>
+    <rigid_connector type="rigid spring" name="s4">
+      <body_a>tibia</body_a>
+      <body_b>femur</body_b>
+      <k>40.0</k>
+      <insertion_a>-25.0,-20.0,0.0</insertion_a>
+      <insertion_b>-25.0,10.0,25.0</insertion_b>
+      <free_length>39.05124837953327</free_length>
+    </rigid_connector>
+    <rigid_connector type="rigid spring" name="s5">
+      <body_a>tibia</body_a>
+      <body_b>femur</body_b>
+      <k>40.0</k>
+      <insertion_a>25.0,20.0,0.0</insertion_a>
+      <insertion_b>25.0,-10.0,25.0</insertion_b>
+      <free_length>39.05124837953327</free_length>
+    </rigid_connector>
+    <rigid_connector type="rigid spring" name="s6">
+      <body_a>tibia</body_a>
+      <body_b>femur</body_b>
+      <k>40.0</k>
+      <insertion_a>-30.0,15.0,2.0</insertion_a>
+      <insertion_b>25.0,15.0,14.0</insertion_b>
+      <free_length>56.293871780150276</free_length>
+    </rigid_connector>
+    <rigid_connector type="rigid spring" name="s7">
+      <body_a>tibia</body_a>
+      <body_b>femur</body_b>
+      <k>40.0</k>
+      <insertion_a>10.0,-25.0,5.0</insertion_a>
+      <insertion_b>-30.0,-22.0,12.0</insertion_b>
+      <free_length>40.718546143004666</free_length>
+    </rigid_connector>
+    <rigid_connector name="joint_e3" type="rigid cylindrical joint">
+      <body_a>tibia</body_a>
+      <body_b>tibiaGhost</body_b>
+      <tolerance>0.0</tolerance>
+      <minaug>0</minaug>
+      <maxaug>10</maxaug>
+      <gaptol>0</gaptol>
+      <angtol>0</angtol>
+      <force_penalty>100000.0</force_penalty>
+      <moment_penalty>100000000.0</moment_penalty>
+      <auto_penalty>0</auto_penalty>
+      <laugon>PENALTY</laugon>
+      <joint_origin>-2,1,0</joint_origin>
+      <joint_axis>0,0,1</joint_axis>
+      <transverse_axis>1,0,0</transverse_axis>
+      <prescribed_rotation>0</prescribed_rotation>
+      <prescribed_translation>0</prescribed_translation>
+      <translation>0</translation>
+      <force>0</force>
+      <rotation>0</rotation>
+      <moment>0</moment>
+    </rigid_connector>
+    <rigid_connector name="joint_e2" type="rigid cylindrical joint">
+      <body_a>tibiaGhost</body_a>
+      <body_b>femurGhost</body_b>
+      <tolerance>0.0</tolerance>
+      <minaug>0</minaug>
+      <maxaug>10</maxaug>
+      <gaptol>0</gaptol>
+      <angtol>0</angtol>
+      <force_penalty>100000.0</force_penalty>
+      <moment_penalty>100000000.0</moment_penalty>
+      <auto_penalty>0</auto_penalty>
+      <laugon>PENALTY</laugon>
+      <joint_origin>1,-2,25</joint_origin>
+      <joint_axis>0,1,0</joint_axis>
+      <transverse_axis>0,0,1</transverse_axis>
+      <prescribed_rotation>0</prescribed_rotation>
+      <prescribed_translation>0</prescribed_translation>
+      <translation>0</translation>
+      <force>0</force>
+      <rotation>0</rotation>
+      <moment>0</moment>
+    </rigid_connector>
+    <rigid_connector name="joint_e1" type="rigid cylindrical joint">
+      <body_a>femurGhost</body_a>
+      <body_b>femur</body_b>
+      <tolerance>0.0</tolerance>
+      <minaug>0</minaug>
+      <maxaug>10</maxaug>
+      <gaptol>0</gaptol>
+      <angtol>0</angtol>
+      <force_penalty>100000.0</force_penalty>
+      <moment_penalty>100000000.0</moment_penalty>
+      <auto_penalty>0</auto_penalty>
+      <laugon>PENALTY</laugon>
+      <joint_origin>1,-2,25</joint_origin>
+      <joint_axis>1,0,0</joint_axis>
+      <transverse_axis>0,1,0</transverse_axis>
+      <prescribed_rotation>1</prescribed_rotation>
+      <prescribed_translation>0</prescribed_translation>
+      <translation>0</translation>
+      <force>0</force>
+      <rotation lc="2">1.0</rotation>
+      <moment>0</moment>
+    </rigid_connector>
+    <rigid_connector type="rigid spring" name="soft0">
+      <body_a>tibia</body_a>
+      <body_b>femur</body_b>
+      <k>1e-06</k>
+      <insertion_a>-39,-2,25</insertion_a>
+      <insertion_b>-39,-2,25</insertion_b>
+      <free_length>0</free_length>
+    </rigid_connector>
+    <rigid_connector type="rigid spring" name="soft1">
+      <body_a>tibia</body_a>
+      <body_b>femur</body_b>
+      <k>1e-06</k>
+      <insertion_a>41,-2,25</insertion_a>
+      <insertion_b>41,-2,25</insertion_b>
+      <free_length>0</free_length>
+    </rigid_connector>
+  </Rigid>
+  <Output>
+    <logfile>
+      <rigid_body_data data="x;y;z;thx;thy;thz;Fx;Fy;Fz;Mx;My;Mz" delim=" ">1,2</rigid_body_data>
+    </logfile>
+  </Output>
+</febio_spec>
