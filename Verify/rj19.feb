@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!--
+Rigid damper with separated insertion points under a COMMON rigid motion whose
+spin changes during the motion.
+
+Bodies A and B have their centers on the z axis. Both follow the same prescribed
+motion: rotation about z by phi(t) = t + 2 t^2 (spin 1 -> 9 rad/s) combined with the
+same translation in x and z. Relative to each other they therefore do not move, so the
+damper (insertions off-axis and offset from each other) must produce NO force at any
+time. The bodies have a negligible density, so the reaction forces and moments
+(Fx..Mz of both bodies, see rj19_rb.txt) must be zero. The run uses rhoi = 0.5
+(alpha_f < 1), where blending the spin and the separation vector separately and then
+multiplying them would give a spurious force.
+
+Expected: |Fx|,|Fy|,|Fz|,|Mx|,|My|,|Mz| < 1e-6 for both bodies at all times.
+Check with rj19_22_check.py.
+-->
+<febio_spec version="4.0">
+	<Module type="solid"/>
+	<Control>
+		<analysis>DYNAMIC</analysis>
+		<time_steps>40</time_steps>
+		<step_size>0.05</step_size>
+		<plot_zero_state>0</plot_zero_state>
+		<plot_range>0,-1</plot_range>
+		<plot_level>PLOT_MAJOR_ITRS</plot_level>
+		<output_level>OUTPUT_MAJOR_ITRS</output_level>
+		<plot_stride>1</plot_stride>
+		<adaptor_re_solve>1</adaptor_re_solve>
+		<time_stepper type="default">
+			<max_retries>5</max_retries>
+			<opt_iter>10</opt_iter>
+			<dtmin>5e-05</dtmin>
+			<dtmax>0.05</dtmax>
+			<aggressiveness>0</aggressiveness>
+			<cutback>0.5</cutback>
+			<dtforce>0</dtforce>
+		</time_stepper>
+		<solver type="solid">
+			<symmetric_stiffness>non-symmetric</symmetric_stiffness>
+			<equation_scheme>staggered</equation_scheme>
+			<equation_order>default</equation_order>
+			<optimize_bw>0</optimize_bw>
+			<lstol>0.9</lstol>
+			<lsmin>0.01</lsmin>
+			<lsiter>5</lsiter>
+			<max_refs>25</max_refs>
+			<check_zero_diagonal>0</check_zero_diagonal>
+			<zero_diagonal_tol>0</zero_diagonal_tol>
+			<force_partition>0</force_partition>
+			<reform_each_time_step>1</reform_each_time_step>
+			<reform_augment>0</reform_augment>
+			<diverge_reform>1</diverge_reform>
+			<min_residual>1e-20</min_residual>
+			<max_residual>0</max_residual>
+			<dtol>1e-06</dtol>
+			<etol>1e-09</etol>
+			<rtol>0</rtol>
+			<rhoi>0.5</rhoi>
+			<alpha>1</alpha>
+			<beta>0.25</beta>
+			<gamma>0.5</gamma>
+			<logSolve>0</logSolve>
+			<arc_length>0</arc_length>
+			<arc_length_scale>0</arc_length_scale>
+			<qn_method type="BFGS">
+				<max_ups>0</max_ups>
+				<max_buffer_size>0</max_buffer_size>
+				<cycle_buffer>1</cycle_buffer>
+				<cmax>100000</cmax>
+			</qn_method>
+		</solver>
+	</Control>
+	<Globals>
+		<Constants>
+			<T>0</T>
+			<R>0</R>
+			<Fc>0</Fc>
+		</Constants>
+	</Globals>
+	<Material>
+		<material id="1" name="BodyA" type="rigid body">
+			<density>1e-09</density>
+			<E>1</E>
+			<v>0</v>
+		</material>
+		<material id="2" name="BodyB" type="rigid body">
+			<density>1e-09</density>
+			<E>1</E>
+			<v>0</v>
+		</material>
+	</Material>
+	<Mesh>
+		<Nodes name="Object01">
+			<node id="1">-1,-1,-0.5</node>
+			<node id="2">1,-1,-0.5</node>
+			<node id="3">1,1,-0.5</node>
+			<node id="4">-1,1,-0.5</node>
+			<node id="5">-1,-1,0.5</node>
+			<node id="6">1,-1,0.5</node>
+			<node id="7">1,1,0.5</node>
+			<node id="8">-1,1,0.5</node>
+			<node id="9">-1,-1,3.5</node>
+			<node id="10">1,-1,3.5</node>
+			<node id="11">1,1,3.5</node>
+			<node id="12">-1,1,3.5</node>
+			<node id="13">-1,-1,4.5</node>
+			<node id="14">1,-1,4.5</node>
+			<node id="15">1,1,4.5</node>
+			<node id="16">-1,1,4.5</node>
+		</Nodes>
+		<Elements type="hex8" name="Part_BodyA">
+			<elem id="1">1,2,3,4,5,6,7,8</elem>
+		</Elements>
+		<Elements type="hex8" name="Part_BodyB">
+			<elem id="2">9,10,11,12,13,14,15,16</elem>
+		</Elements>
+	</Mesh>
+	<MeshDomains>
+		<SolidDomain name="Part_BodyA" mat="BodyA"/>
+		<SolidDomain name="Part_BodyB" mat="BodyB"/>
+	</MeshDomains>
+	<Rigid>
+		<rigid_bc name="Fixed_BodyA" type="rigid_fixed">
+			<rb>BodyA</rb>
+			<Rx_dof>0</Rx_dof>
+			<Ry_dof>1</Ry_dof>
+			<Rz_dof>0</Rz_dof>
+			<Ru_dof>1</Ru_dof>
+			<Rv_dof>1</Rv_dof>
+			<Rw_dof>0</Rw_dof>
+		</rigid_bc>
+		<rigid_bc name="Dx_BodyA" type="rigid_displacement">
+			<rb>BodyA</rb>
+			<dof>x</dof>
+			<value lc="1">1</value>
+			<relative>0</relative>
+		</rigid_bc>
+		<rigid_bc name="Dz_BodyA" type="rigid_displacement">
+			<rb>BodyA</rb>
+			<dof>z</dof>
+			<value lc="2">1</value>
+			<relative>0</relative>
+		</rigid_bc>
+		<rigid_bc name="Rw_BodyA" type="rigid_rotation">
+			<rb>BodyA</rb>
+			<dof>Rw</dof>
+			<value lc="3">1</value>
+			<relative>0</relative>
+		</rigid_bc>
+		<rigid_bc name="Fixed_BodyB" type="rigid_fixed">
+			<rb>BodyB</rb>
+			<Rx_dof>0</Rx_dof>
+			<Ry_dof>1</Ry_dof>
+			<Rz_dof>0</Rz_dof>
+			<Ru_dof>1</Ru_dof>
+			<Rv_dof>1</Rv_dof>
+			<Rw_dof>0</Rw_dof>
+		</rigid_bc>
+		<rigid_bc name="Dx_BodyB" type="rigid_displacement">
+			<rb>BodyB</rb>
+			<dof>x</dof>
+			<value lc="1">1</value>
+			<relative>0</relative>
+		</rigid_bc>
+		<rigid_bc name="Dz_BodyB" type="rigid_displacement">
+			<rb>BodyB</rb>
+			<dof>z</dof>
+			<value lc="2">1</value>
+			<relative>0</relative>
+		</rigid_bc>
+		<rigid_bc name="Rw_BodyB" type="rigid_rotation">
+			<rb>BodyB</rb>
+			<dof>Rw</dof>
+			<value lc="3">1</value>
+			<relative>0</relative>
+		</rigid_bc>
+		<rigid_connector name="Damper" type="rigid damper">
+			<body_a>BodyA</body_a>
+			<body_b>BodyB</body_b>
+			<c>1</c>
+			<insertion_a>1,0.5,0.5</insertion_a>
+			<insertion_b>-0.5,1,3.5</insertion_b>
+		</rigid_connector>
+	</Rigid>
+	<LoadData>
+		<load_controller id="1" name="LC1_x" type="loadcurve">
+			<interpolate>LINEAR</interpolate>
+			<extend>CONSTANT</extend>
+			<points>
+				<pt>0,0</pt>
+				<pt>0.05,0.00336867661919</pt>
+				<pt>0.1,0.0133990532623</pt>
+				<pt>0.15,0.0298658692942</pt>
+				<pt>0.2,0.0523993155271</pt>
+				<pt>0.25,0.0804933393379</pt>
+				<pt>0.3,0.113517009519</pt>
+				<pt>0.35,0.150728685632</pt>
+				<pt>0.4,0.191292673657</pt>
+				<pt>0.45,0.234297993872</pt>
+				<pt>0.5,0.2787788395</pt>
+				<pt>0.55,0.323736266642</pt>
+				<pt>0.6,0.368160628408</pt>
+				<pt>0.65,0.411054249405</pt>
+				<pt>0.7,0.45145383138</pt>
+				<pt>0.75,0.488452086817</pt>
+				<pt>0.8,0.521218114662</pt>
+				<pt>0.85,0.549016060571</pt>
+				<pt>0.9,0.571221642605</pt>
+				<pt>0.95,0.587336171266</pt>
+				<pt>1,0.59699774898</pt>
+				<pt>1.05,0.599989397541</pt>
+				<pt>1.1,0.596243930973</pt>
+				<pt>1.15,0.585845464378</pt>
+				<pt>1.2,0.5690275249</pt>
+				<pt>1.25,0.546167807202</pt>
+				<pt>1.3,0.51777969126</pt>
+				<pt>1.35,0.484500712958</pt>
+				<pt>1.4,0.447078246402</pt>
+				<pt>1.45,0.406352719514</pt>
+				<pt>1.5,0.363238739829</pt>
+				<pt>1.55,0.318704554382</pt>
+				<pt>1.6,0.273750304968</pt>
+				<pt>1.65,0.229385567114</pt>
+				<pt>1.7,0.186606677186</pt>
+				<pt>1.75,0.146374356827</pt>
+				<pt>1.8,0.109592137217</pt>
+				<pt>1.85,0.0770860677101</pt>
+				<pt>1.9,0.0495861645483</pt>
+				<pt>1.95,0.0277100162705</pt>
+				<pt>2,0.0119489140049</pt>
+			</points>
+		</load_controller>
+		<load_controller id="2" name="LC2_z" type="loadcurve">
+			<interpolate>LINEAR</interpolate>
+			<extend>CONSTANT</extend>
+			<points>
+				<pt>0,0</pt>
+				<pt>0.05,0.0005</pt>
+				<pt>0.1,0.002</pt>
+				<pt>0.15,0.0045</pt>
+				<pt>0.2,0.008</pt>
+				<pt>0.25,0.0125</pt>
+				<pt>0.3,0.018</pt>
+				<pt>0.35,0.0245</pt>
+				<pt>0.4,0.032</pt>
+				<pt>0.45,0.0405</pt>
+				<pt>0.5,0.05</pt>
+				<pt>0.55,0.0605</pt>
+				<pt>0.6,0.072</pt>
+				<pt>0.65,0.0845</pt>
+				<pt>0.7,0.098</pt>
+				<pt>0.75,0.1125</pt>
+				<pt>0.8,0.128</pt>
+				<pt>0.85,0.1445</pt>
+				<pt>0.9,0.162</pt>
+				<pt>0.95,0.1805</pt>
+				<pt>1,0.2</pt>
+				<pt>1.05,0.2205</pt>
+				<pt>1.1,0.242</pt>
+				<pt>1.15,0.2645</pt>
+				<pt>1.2,0.288</pt>
+				<pt>1.25,0.3125</pt>
+				<pt>1.3,0.338</pt>
+				<pt>1.35,0.3645</pt>
+				<pt>1.4,0.392</pt>
+				<pt>1.45,0.4205</pt>
+				<pt>1.5,0.45</pt>
+				<pt>1.55,0.4805</pt>
+				<pt>1.6,0.512</pt>
+				<pt>1.65,0.5445</pt>
+				<pt>1.7,0.578</pt>
+				<pt>1.75,0.6125</pt>
+				<pt>1.8,0.648</pt>
+				<pt>1.85,0.6845</pt>
+				<pt>1.9,0.722</pt>
+				<pt>1.95,0.7605</pt>
+				<pt>2,0.8</pt>
+			</points>
+		</load_controller>
+		<load_controller id="3" name="LC3_phi" type="loadcurve">
+			<interpolate>LINEAR</interpolate>
+			<extend>CONSTANT</extend>
+			<points>
+				<pt>0,0</pt>
+				<pt>0.05,0.055</pt>
+				<pt>0.1,0.12</pt>
+				<pt>0.15,0.195</pt>
+				<pt>0.2,0.28</pt>
+				<pt>0.25,0.375</pt>
+				<pt>0.3,0.48</pt>
+				<pt>0.35,0.595</pt>
+				<pt>0.4,0.72</pt>
+				<pt>0.45,0.855</pt>
+				<pt>0.5,1</pt>
+				<pt>0.55,1.155</pt>
+				<pt>0.6,1.32</pt>
+				<pt>0.65,1.495</pt>
+				<pt>0.7,1.68</pt>
+				<pt>0.75,1.875</pt>
+				<pt>0.8,2.08</pt>
+				<pt>0.85,2.295</pt>
+				<pt>0.9,2.52</pt>
+				<pt>0.95,2.755</pt>
+				<pt>1,3</pt>
+				<pt>1.05,3.255</pt>
+				<pt>1.1,3.52</pt>
+				<pt>1.15,3.795</pt>
+				<pt>1.2,4.08</pt>
+				<pt>1.25,4.375</pt>
+				<pt>1.3,4.68</pt>
+				<pt>1.35,4.995</pt>
+				<pt>1.4,5.32</pt>
+				<pt>1.45,5.655</pt>
+				<pt>1.5,6</pt>
+				<pt>1.55,6.355</pt>
+				<pt>1.6,6.72</pt>
+				<pt>1.65,7.095</pt>
+				<pt>1.7,7.48</pt>
+				<pt>1.75,7.875</pt>
+				<pt>1.8,8.28</pt>
+				<pt>1.85,8.695</pt>
+				<pt>1.9,9.12</pt>
+				<pt>1.95,9.555</pt>
+				<pt>2,10</pt>
+			</points>
+		</load_controller>
+	</LoadData>
+	<Output>
+		<plotfile type="febio">
+			<var type="displacement"/>
+			<var type="rigid position"/>
+			<var type="rigid velocity"/>
+			<var type="rigid angular velocity"/>
+			<var type="rigid kinetic energy"/>
+			<var type="rigid torque"/>
+		</plotfile>
+		<logfile>
+			<rigid_body_data data="x;y;z;vx;vy;vz;omx;omy;omz;R11;R12;R13;R21;R22;R23;R31;R32;R33;Fx;Fy;Fz;Mx;My;Mz" file="rj19_rb.txt" delim=" ">1,2</rigid_body_data>
+		</logfile>
+	</Output>
+</febio_spec>

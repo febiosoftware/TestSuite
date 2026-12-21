@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!--
+Rigid damper with separated insertion points between two free bodies (no gravity,
+no other connectors or loads). Both bodies start with a velocity and a spin. The damper
+force acts at insertion points that are far from the bodies' centers and from each other,
+so the force pair is non-central.
+
+Internal forces only, so the total linear momentum and the total angular momentum about the
+origin must stay constant, and the kinetic energy must never increase (the damper only
+dissipates). Without the compensating couple g x F on body A, angular momentum is not conserved.
+Run with rhoi = 0.5 (alpha_f < 1).
+
+Expected (rj19_22_check.py): linear momentum constant to 1e-8 (relative), angular momentum
+constant to 1e-2 (relative, time-integration error), kinetic energy non-increasing.
+-->
+<febio_spec version="4.0">
+	<Module type="solid"/>
+	<Control>
+		<analysis>DYNAMIC</analysis>
+		<time_steps>300</time_steps>
+		<step_size>0.01</step_size>
+		<plot_zero_state>0</plot_zero_state>
+		<plot_range>0,-1</plot_range>
+		<plot_level>PLOT_MAJOR_ITRS</plot_level>
+		<output_level>OUTPUT_MAJOR_ITRS</output_level>
+		<plot_stride>1</plot_stride>
+		<adaptor_re_solve>1</adaptor_re_solve>
+		<time_stepper type="default">
+			<max_retries>5</max_retries>
+			<opt_iter>10</opt_iter>
+			<dtmin>1e-05</dtmin>
+			<dtmax>0.01</dtmax>
+			<aggressiveness>0</aggressiveness>
+			<cutback>0.5</cutback>
+			<dtforce>0</dtforce>
+		</time_stepper>
+		<solver type="solid">
+			<symmetric_stiffness>non-symmetric</symmetric_stiffness>
+			<equation_scheme>staggered</equation_scheme>
+			<equation_order>default</equation_order>
+			<optimize_bw>0</optimize_bw>
+			<lstol>0.9</lstol>
+			<lsmin>0.01</lsmin>
+			<lsiter>5</lsiter>
+			<max_refs>25</max_refs>
+			<check_zero_diagonal>0</check_zero_diagonal>
+			<zero_diagonal_tol>0</zero_diagonal_tol>
+			<force_partition>0</force_partition>
+			<reform_each_time_step>1</reform_each_time_step>
+			<reform_augment>0</reform_augment>
+			<diverge_reform>1</diverge_reform>
+			<min_residual>1e-20</min_residual>
+			<max_residual>0</max_residual>
+			<dtol>1e-06</dtol>
+			<etol>1e-09</etol>
+			<rtol>0</rtol>
+			<rhoi>0.5</rhoi>
+			<alpha>1</alpha>
+			<beta>0.25</beta>
+			<gamma>0.5</gamma>
+			<logSolve>0</logSolve>
+			<arc_length>0</arc_length>
+			<arc_length_scale>0</arc_length_scale>
+			<qn_method type="BFGS">
+				<max_ups>0</max_ups>
+				<max_buffer_size>0</max_buffer_size>
+				<cycle_buffer>1</cycle_buffer>
+				<cmax>100000</cmax>
+			</qn_method>
+		</solver>
+	</Control>
+	<Globals>
+		<Constants>
+			<T>0</T>
+			<R>0</R>
+			<Fc>0</Fc>
+		</Constants>
+	</Globals>
+	<Material>
+		<material id="1" name="BodyA" type="rigid body">
+			<density>2</density>
+			<E>1</E>
+			<v>0</v>
+		</material>
+		<material id="2" name="BodyB" type="rigid body">
+			<density>1.5</density>
+			<E>1</E>
+			<v>0</v>
+		</material>
+	</Material>
+	<Mesh>
+		<Nodes name="Object01">
+			<node id="1">-1,-0.5,-0.25</node>
+			<node id="2">1,-0.5,-0.25</node>
+			<node id="3">1,0.5,-0.25</node>
+			<node id="4">-1,0.5,-0.25</node>
+			<node id="5">-1,-0.5,0.25</node>
+			<node id="6">1,-0.5,0.25</node>
+			<node id="7">1,0.5,0.25</node>
+			<node id="8">-1,0.5,0.25</node>
+			<node id="9">2.5,0,0</node>
+			<node id="10">3.5,0,0</node>
+			<node id="11">3.5,2,0</node>
+			<node id="12">2.5,2,0</node>
+			<node id="13">2.5,0,1</node>
+			<node id="14">3.5,0,1</node>
+			<node id="15">3.5,2,1</node>
+			<node id="16">2.5,2,1</node>
+		</Nodes>
+		<Elements type="hex8" name="Part_BodyA">
+			<elem id="1">1,2,3,4,5,6,7,8</elem>
+		</Elements>
+		<Elements type="hex8" name="Part_BodyB">
+			<elem id="2">9,10,11,12,13,14,15,16</elem>
+		</Elements>
+	</Mesh>
+	<MeshDomains>
+		<SolidDomain name="Part_BodyA" mat="BodyA"/>
+		<SolidDomain name="Part_BodyB" mat="BodyB"/>
+	</MeshDomains>
+	<Rigid>
+		<rigid_ic name="RigidVelocity1" type="initial_rigid_velocity">
+			<rb>BodyA</rb>
+			<value>0.2,0,-0.1</value>
+		</rigid_ic>
+		<rigid_ic name="RigidAngularVelocity1" type="initial_rigid_angular_velocity">
+			<rb>BodyA</rb>
+			<value>0.5,1,-0.7</value>
+		</rigid_ic>
+		<rigid_ic name="RigidVelocity2" type="initial_rigid_velocity">
+			<rb>BodyB</rb>
+			<value>-0.3,0.1,0.2</value>
+		</rigid_ic>
+		<rigid_ic name="RigidAngularVelocity2" type="initial_rigid_angular_velocity">
+			<rb>BodyB</rb>
+			<value>-0.4,0.3,0.9</value>
+		</rigid_ic>
+		<rigid_connector name="Damper" type="rigid damper">
+			<body_a>BodyA</body_a>
+			<body_b>BodyB</body_b>
+			<c>0.5</c>
+			<insertion_a>1,0.5,0.25</insertion_a>
+			<insertion_b>3.5,2,1</insertion_b>
+		</rigid_connector>
+	</Rigid>
+	<Output>
+		<plotfile type="febio">
+			<var type="displacement"/>
+			<var type="rigid position"/>
+			<var type="rigid velocity"/>
+			<var type="rigid angular velocity"/>
+			<var type="rigid kinetic energy"/>
+			<var type="rigid torque"/>
+		</plotfile>
+		<logfile>
+			<rigid_body_data data="x;y;z;vx;vy;vz;omx;omy;omz;R11;R12;R13;R21;R22;R23;R31;R32;R33;Fx;Fy;Fz;Mx;My;Mz" file="rj20_rb.txt" delim=" ">1,2</rigid_body_data>
+		</logfile>
+	</Output>
+</febio_spec>

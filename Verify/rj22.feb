@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!--
+Compliant rigid revolute joint with force_damping and moment_damping between two free
+bodies (no gravity, no other loads). The joint is a penalty joint with a soft force penalty
+(force_penalty = 20, moment_penalty = 0), i.e. a spring (central force eps*g) plus the
+corotational damper between the two insertion points. The insertion points start at the
+joint origin, 1.25 from each body center, and separate as the bodies spin and move.
+
+Internal forces only: total linear momentum and total angular momentum about the origin
+must stay constant. The energy KE + 0.5*eps*|g|^2 (g = separation of the insertion points)
+must not increase. Run with rhoi = 0.5.
+
+Expected (rj19_22_check.py): linear momentum constant to 1e-8 (relative), angular momentum
+constant to 5e-3 (relative), energy non-increasing (within 1e-3 of its initial value).
+-->
+<febio_spec version="4.0">
+	<Module type="solid"/>
+	<Control>
+		<analysis>DYNAMIC</analysis>
+		<time_steps>400</time_steps>
+		<step_size>0.01</step_size>
+		<plot_zero_state>0</plot_zero_state>
+		<plot_range>0,-1</plot_range>
+		<plot_level>PLOT_MAJOR_ITRS</plot_level>
+		<output_level>OUTPUT_MAJOR_ITRS</output_level>
+		<plot_stride>1</plot_stride>
+		<adaptor_re_solve>1</adaptor_re_solve>
+		<time_stepper type="default">
+			<max_retries>5</max_retries>
+			<opt_iter>10</opt_iter>
+			<dtmin>1e-05</dtmin>
+			<dtmax>0.01</dtmax>
+			<aggressiveness>0</aggressiveness>
+			<cutback>0.5</cutback>
+			<dtforce>0</dtforce>
+		</time_stepper>
+		<solver type="solid">
+			<symmetric_stiffness>non-symmetric</symmetric_stiffness>
+			<equation_scheme>staggered</equation_scheme>
+			<equation_order>default</equation_order>
+			<optimize_bw>0</optimize_bw>
+			<lstol>0.9</lstol>
+			<lsmin>0.01</lsmin>
+			<lsiter>5</lsiter>
+			<max_refs>25</max_refs>
+			<check_zero_diagonal>0</check_zero_diagonal>
+			<zero_diagonal_tol>0</zero_diagonal_tol>
+			<force_partition>0</force_partition>
+			<reform_each_time_step>1</reform_each_time_step>
+			<reform_augment>0</reform_augment>
+			<diverge_reform>1</diverge_reform>
+			<min_residual>1e-20</min_residual>
+			<max_residual>0</max_residual>
+			<dtol>1e-06</dtol>
+			<etol>1e-09</etol>
+			<rtol>0</rtol>
+			<rhoi>0.5</rhoi>
+			<alpha>1</alpha>
+			<beta>0.25</beta>
+			<gamma>0.5</gamma>
+			<logSolve>0</logSolve>
+			<arc_length>0</arc_length>
+			<arc_length_scale>0</arc_length_scale>
+			<qn_method type="BFGS">
+				<max_ups>0</max_ups>
+				<max_buffer_size>0</max_buffer_size>
+				<cycle_buffer>1</cycle_buffer>
+				<cmax>100000</cmax>
+			</qn_method>
+		</solver>
+	</Control>
+	<Globals>
+		<Constants>
+			<T>0</T>
+			<R>0</R>
+			<Fc>0</Fc>
+		</Constants>
+	</Globals>
+	<Material>
+		<material id="1" name="BodyA" type="rigid body">
+			<density>1</density>
+			<E>1</E>
+			<v>0</v>
+		</material>
+		<material id="2" name="BodyB" type="rigid body">
+			<density>1.5</density>
+			<E>1</E>
+			<v>0</v>
+		</material>
+	</Material>
+	<Mesh>
+		<Nodes name="Object01">
+			<node id="1">-1,-1,-0.5</node>
+			<node id="2">1,-1,-0.5</node>
+			<node id="3">1,1,-0.5</node>
+			<node id="4">-1,1,-0.5</node>
+			<node id="5">-1,-1,0.5</node>
+			<node id="6">1,-1,0.5</node>
+			<node id="7">1,1,0.5</node>
+			<node id="8">-1,1,0.5</node>
+			<node id="9">1.5,-0.5,-0.5</node>
+			<node id="10">3.5,-0.5,-0.5</node>
+			<node id="11">3.5,0.5,-0.5</node>
+			<node id="12">1.5,0.5,-0.5</node>
+			<node id="13">1.5,-0.5,0.5</node>
+			<node id="14">3.5,-0.5,0.5</node>
+			<node id="15">3.5,0.5,0.5</node>
+			<node id="16">1.5,0.5,0.5</node>
+		</Nodes>
+		<Elements type="hex8" name="Part_BodyA">
+			<elem id="1">1,2,3,4,5,6,7,8</elem>
+		</Elements>
+		<Elements type="hex8" name="Part_BodyB">
+			<elem id="2">9,10,11,12,13,14,15,16</elem>
+		</Elements>
+	</Mesh>
+	<MeshDomains>
+		<SolidDomain name="Part_BodyA" mat="BodyA"/>
+		<SolidDomain name="Part_BodyB" mat="BodyB"/>
+	</MeshDomains>
+	<Rigid>
+		<rigid_ic name="RigidVelocity1" type="initial_rigid_velocity">
+			<rb>BodyA</rb>
+			<value>0,0,0</value>
+		</rigid_ic>
+		<rigid_ic name="RigidAngularVelocity1" type="initial_rigid_angular_velocity">
+			<rb>BodyA</rb>
+			<value>0.5,-0.3,1</value>
+		</rigid_ic>
+		<rigid_ic name="RigidVelocity2" type="initial_rigid_velocity">
+			<rb>BodyB</rb>
+			<value>0.4,0.2,-0.3</value>
+		</rigid_ic>
+		<rigid_ic name="RigidAngularVelocity2" type="initial_rigid_angular_velocity">
+			<rb>BodyB</rb>
+			<value>-0.2,0.6,0.3</value>
+		</rigid_ic>
+		<rigid_connector name="Revolute joint" type="rigid revolute joint">
+			<body_a>BodyA</body_a>
+			<body_b>BodyB</body_b>
+			<laugon>0</laugon>
+			<tolerance>0</tolerance>
+			<gaptol>0.0001</gaptol>
+			<angtol>0.0001</angtol>
+			<force_penalty>20</force_penalty>
+			<moment_penalty>0</moment_penalty>
+			<force_damping>2</force_damping>
+			<moment_damping>0.2</moment_damping>
+			<joint_origin>1.25,0,0</joint_origin>
+			<rotation_axis>0,0,1</rotation_axis>
+			<transverse_axis>1,0,0</transverse_axis>
+			<minaug>0</minaug>
+			<maxaug>10</maxaug>
+			<prescribed_rotation>0</prescribed_rotation>
+			<rotation>0</rotation>
+			<moment>0</moment>
+			<auto_penalty>0</auto_penalty>
+		</rigid_connector>
+	</Rigid>
+	<Output>
+		<plotfile type="febio">
+			<var type="displacement"/>
+			<var type="rigid position"/>
+			<var type="rigid velocity"/>
+			<var type="rigid angular velocity"/>
+			<var type="rigid kinetic energy"/>
+			<var type="rigid torque"/>
+		</plotfile>
+		<logfile>
+			<rigid_body_data data="x;y;z;vx;vy;vz;omx;omy;omz;R11;R12;R13;R21;R22;R23;R31;R32;R33;Fx;Fy;Fz;Mx;My;Mz" file="rj22_rb.txt" delim=" ">1,2</rigid_body_data>
+		</logfile>
+	</Output>
+</febio_spec>
