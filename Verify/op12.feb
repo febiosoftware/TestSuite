@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<febio_optimize version="2.0">
+	<Options type="levmar">
+		<obj_tol>0.0001</obj_tol>
+		<f_diff_scale>0.001</f_diff_scale>
+		<print_level>PRINT_ITERATIONS</print_level>
+	</Options>
+	<Parameters>
+		<param name="fem.material('Material1').flow_curve.Y0">500,300,900</param>
+	</Parameters>
+	<Objective type="data-fit">
+		<fnc type="filter_sum">
+			<element_data data="=sz" elem_set="Part1"/>
+		</fnc>
+		<data>
+			<pt>0.4,700</pt>
+			<pt>0.5,700</pt>
+			<pt>0.6,700</pt>
+			<pt>0.7,700</pt>
+			<pt>0.8,700</pt>
+			<pt>0.9,700</pt>
+			<pt>1.0,700</pt>
+		</data>
+	</Objective>
+</febio_optimize>
