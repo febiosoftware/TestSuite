@@ -16,7 +16,7 @@
 		<output_stride>1</output_stride>
 		<adaptor_re_solve>1</adaptor_re_solve>
 		<solver type="solid">
-			<symmetric_stiffness>symmetric</symmetric_stiffness>
+			<symmetric_stiffness>0</symmetric_stiffness>
 			<equation_scheme>staggered</equation_scheme>
 			<equation_order>default</equation_order>
 			<optimize_bw>0</optimize_bw>
