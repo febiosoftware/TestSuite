@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!--
+Reactive plasticity (the material of pl01) in a shell domain: a single quad4 shell of
+thickness 0.1 stretched uniaxially in its plane. The axial stress must level off at the
+final yield stress Ymax = 1000, as in pl01. Tests that the flow curve and bond families of
+a reactive plasticity material are initialized at the integration points of a shell domain.
+-->
+<febio_spec version="4.0">
+	<Module type="solid"/>
+	<Control>
+		<analysis>STATIC</analysis>
+		<time_steps>100</time_steps>
+		<step_size>0.01</step_size>
+		<plot_zero_state>0</plot_zero_state>
+		<plot_range>0,-1</plot_range>
+		<plot_level>PLOT_MAJOR_ITRS</plot_level>
+		<output_level>OUTPUT_MAJOR_ITRS</output_level>
+		<plot_stride>1</plot_stride>
+		<adaptor_re_solve>1</adaptor_re_solve>
+		<time_stepper type="default">
+			<max_retries>5</max_retries>
+			<opt_iter>15</opt_iter>
+			<dtmin>0.001</dtmin>
+			<dtmax>0.01</dtmax>
+			<aggressiveness>0</aggressiveness>
+			<cutback>0.5</cutback>
+			<dtforce>0</dtforce>
+		</time_stepper>
+		<solver type="solid">
+			<symmetric_stiffness>non-symmetric</symmetric_stiffness>
+			<equation_scheme>staggered</equation_scheme>
+			<equation_order>default</equation_order>
+			<optimize_bw>0</optimize_bw>
+			<lstol>0.9</lstol>
+			<lsmin>0.01</lsmin>
+			<lsiter>5</lsiter>
+			<max_refs>25</max_refs>
+			<check_zero_diagonal>0</check_zero_diagonal>
+			<zero_diagonal_tol>0</zero_diagonal_tol>
+			<force_partition>0</force_partition>
+			<reform_each_time_step>1</reform_each_time_step>
+			<reform_augment>0</reform_augment>
+			<diverge_reform>1</diverge_reform>
+			<min_residual>1e-20</min_residual>
+			<max_residual>0</max_residual>
+			<dtol>0.001</dtol>
+			<etol>0.01</etol>
+			<rtol>0</rtol>
+			<rhoi>0</rhoi>
+			<alpha>1</alpha>
+			<beta>0.25</beta>
+			<gamma>0.5</gamma>
+			<logSolve>0</logSolve>
+			<arc_length>0</arc_length>
+			<arc_length_scale>0</arc_length_scale>
+			<qn_method type="Broyden">
+				<max_ups>0</max_ups>
+				<max_buffer_size>0</max_buffer_size>
+				<cycle_buffer>1</cycle_buffer>
+				<cmax>100000</cmax>
+			</qn_method>
+		</solver>
+	</Control>
+	<Globals>
+		<Constants>
+			<T>0</T>
+			<R>0</R>
+			<Fc>0</Fc>
+		</Constants>
+	</Globals>
+	<Material>
+		<material id="1" name="Material1" type="reactive plasticity">
+			<density>1</density>
+			<isochoric>1</isochoric>
+			<rtol>0.0001</rtol>
+			<secant_tangent>1</secant_tangent>
+			<elastic type="neo-Hookean">
+				<density>1</density>
+				<E>200000</E>
+				<v>0.3</v>
+			</elastic>
+			<yield_criterion type="DC von Mises stress"/>
+			<flow_curve type="PFC paper">
+				<Y0>600</Y0>
+				<Ymax>1000</Ymax>
+				<w0>0</w0>
+				<we>0</we>
+				<nf>10</nf>
+				<r>1</r>
+			</flow_curve>
+		</material>
+	</Material>
+	<Mesh>
+		<Nodes name="Object1">
+			<node id="1">0,0,0</node>
+			<node id="2">1,0,0</node>
+			<node id="3">1,1,0</node>
+			<node id="4">0,1,0</node>
+		</Nodes>
+		<Elements type="quad4" name="Part1">
+			<elem id="1">1,2,3,4</elem>
+		</Elements>
+		<NodeSet name="All">
+			1, 2, 3, 4
+		</NodeSet>
+		<NodeSet name="Left">
+			1, 4
+		</NodeSet>
+		<NodeSet name="Corner">
+			1
+		</NodeSet>
+		<NodeSet name="Right">
+			2, 3
+		</NodeSet>
+	</Mesh>
+	<MeshDomains>
+		<ShellDomain name="Part1" mat="Material1"/>
+	</MeshDomains>
+	<MeshData>
+		<ElementData type="shell thickness" elem_set="Part1">
+			<e lid="1">0.1,0.1,0.1,0.1</e>
+		</ElementData>
+	</MeshData>
+	<Boundary>
+		<bc name="FixedZ" node_set="All" type="zero displacement">
+			<x_dof>0</x_dof>
+			<y_dof>0</y_dof>
+			<z_dof>1</z_dof>
+		</bc>
+		<bc name="FixedLeft" node_set="Left" type="zero displacement">
+			<x_dof>1</x_dof>
+			<y_dof>0</y_dof>
+			<z_dof>0</z_dof>
+		</bc>
+		<bc name="FixedShellLeft" node_set="Left" type="zero shell displacement">
+			<sx_dof>1</sx_dof>
+			<sy_dof>0</sy_dof>
+			<sz_dof>0</sz_dof>
+		</bc>
+		<bc name="FixedCorner" node_set="Corner" type="zero displacement">
+			<x_dof>0</x_dof>
+			<y_dof>1</y_dof>
+			<z_dof>0</z_dof>
+		</bc>
+		<bc name="FixedShellCorner" node_set="Corner" type="zero shell displacement">
+			<sx_dof>0</sx_dof>
+			<sy_dof>1</sy_dof>
+			<sz_dof>0</sz_dof>
+		</bc>
+		<bc name="PrescribedRight" node_set="Right" type="prescribed displacement">
+			<dof>x</dof>
+			<value lc="1">0.03</value>
+			<relative>0</relative>
+		</bc>
+		<bc name="PrescribedShellRight" node_set="Right" type="prescribed shell displacement">
+			<dof>sx</dof>
+			<value lc="1">0.03</value>
+			<relative>0</relative>
+		</bc>
+	</Boundary>
+	<LoadData>
+		<load_controller id="1" name="LC1" type="loadcurve">
+			<interpolate>SMOOTH</interpolate>
+			<extend>CONSTANT</extend>
+			<points>
+				<pt>0,0</pt>
+				<pt>1,1</pt>
+			</points>
+		</load_controller>
+	</LoadData>
+	<Output>
+		<plotfile type="febio">
+			<var type="displacement"/>
+			<var type="intact bond fraction"/>
+			<var type="relative volume"/>
+			<var type="stress"/>
+			<var type="yielded bond fraction"/>
+			<var type="octahedral plastic strain"/>
+			<var type="plastic yield stress"/>
+			<var type="right Hencky"/>
+		</plotfile>
+	</Output>
+</febio_spec>
