@@ -1,6 +1,0 @@
-DIFFERENCE: pl13.feb: iterations: expected 2974; actual 9025
-DIFFERENCE: pl13.feb: plot size: expected 477537; actual 1482417
-DIFFERENCE: pl13.feb: reforms: expected 500; actual 1633
-DIFFERENCE: pl13.feb: rhs evals: expected 4224; actual 13329
-DIFFERENCE: pl13.feb: solution: expected 1.31602130065; actual 1.31602130212
-DIFFERENCE: pl13.feb: time steps: expected 500; actual 1560
