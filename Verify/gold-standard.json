@@ -1,0 +1,3247 @@
+{
+  "format_version": 1,
+  "created_at": "2026-12-28T22:12:30.839292+00:00",
+  "febio_executable": "C:\\Program Files\\FEBioStudio3\\bin\\febio4.exe",
+  "febio_configuration": "installed",
+  "febio_arguments": [],
+  "statistics": [
+    {
+      "name": "runtime (sec)",
+      "rule": "process_runtime",
+      "fail_on_difference": false
+    },
+    {
+      "name": "time steps",
+      "rule": "file_pattern",
+      "source": "{log}",
+      "pattern": "Number of time steps completed.*:\\s*(?P<value>\\d+)",
+      "type": "integer",
+      "occurrence": "last",
+      "fail_on_difference": true
+    },
+    {
+      "name": "iterations",
+      "rule": "file_pattern",
+      "source": "{log}",
+      "pattern": "Total number of equilibrium iterations.*:\\s*(?VALUE)",
+      "type": "integer",
+      "occurrence": "last",
+      "fail_on_difference": true
+    },
+    {
+      "name": "rhs evals",
+      "rule": "file_pattern",
+      "source": "{log}",
+      "pattern": "Total number of right hand evaluations.*:\\s*(?VALUE)",
+      "type": "integer",
+      "occurrence": "last",
+      "fail_on_difference": true
+    },
+    {
+      "name": "reforms",
+      "rule": "file_pattern",
+      "source": "{log}",
+      "pattern": "Total number of stiffness reformations.*:\\s*(?VALUE)",
+      "type": "integer",
+      "occurrence": "last",
+      "fail_on_difference": true
+    },
+    {
+      "name": "plot size",
+      "rule": "file_size",
+      "source": "{input.stem}.xplt",
+      "fail_on_difference": true
+    },
+    {
+      "name": "solution",
+      "rule": "file_pattern",
+      "source": "{log}",
+      "pattern": "(?m)^Data = solution_norm\\n0 (?VALUE)$",
+      "type": "float",
+      "occurrence": "last",
+      "fail_on_difference": true
+    }
+  ],
+  "cases": [
+    {
+      "input": "ar01.feb",
+      "category": "AMR",
+      "results": [1.44, 5, 20, 25, 5, 1650666, 3.14954513336],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ar02.feb",
+      "category": "AMR",
+      "results": [1.59, 5, 14, 19, 5, 1219132, 4.54032317094],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ar03.feb",
+      "category": "AMR",
+      "results": [4.1, 20, 96, 277, 96, 497994, 13.6563633369],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ar04.feb",
+      "category": "AMR",
+      "results": [50.64, 10, 26, 36, 26, 7755022, 1.82674043259],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ar05.feb",
+      "category": "AMR",
+      "results": [9.66, 14, 56, 70, 14, 7439592, 18.0949711837],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ar06.feb",
+      "category": "AMR",
+      "results": [0.73, 10, 31, 41, 10, 187047, 13.2664991614],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ar07.feb",
+      "category": "AMR",
+      "results": [12.63, 20, 133, 159, 22, 4878872, 35.7078638484],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ar08.feb",
+      "category": "AMR",
+      "results": [71.33, 15, 64, 79, 17, 4579616, 7.08020167928],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ar09.feb",
+      "category": "AMR",
+      "results": [2.89, 20, 20, 40, 20, 2578648, 9.77702551539e-16],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bf01.feb",
+      "category": "body forces",
+      "results": [2.25, 50, 100, 150, 100, 384607, 2.83328972201],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi01.feb",
+      "category": "biphasic FSI",
+      "results": [5.28, 400, 616, 1831, 413, 1645507, 0.493179906898],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi02.feb",
+      "category": "biphasic FSI",
+      "results": [5.59, 400, 871, 2065, 409, 1645507, 0.493179906946],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi03.feb",
+      "category": "biphasic FSI",
+      "results": [2.46, 400, 884, 1527, 129, 1645507, 0.493179906944],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi04.feb",
+      "category": "biphasic FSI",
+      "results": [8.23, 400, 741, 2674, 741, 1645507, 0.493179801603],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi05.feb",
+      "category": "biphasic FSI",
+      "results": [0.59, 40, 40, 80, 40, 172387, 0.493180794527],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi06.feb",
+      "category": "biphasic FSI",
+      "results": [53.84, 20, 72, 92, 2, 18723057, 91.0281254322],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi07.feb",
+      "category": "biphasic FSI",
+      "results": [54.61, 20, 72, 92, 2, 18726350, 91.0281254738],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi08.feb",
+      "category": "biphasic FSI",
+      "results": [61.12, 27, 381, 816, 16, 4131753, 7.15355484537],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi09.feb",
+      "category": "biphasic FSI",
+      "results": [63.65, 30, 364, 842, 14, 4559901, 1.25970155872],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi10.feb",
+      "category": "biphasic FSI",
+      "results": [58.62, 30, 328, 776, 12, 4559901, 1.26172135518],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi11.feb",
+      "category": "biphasic FSI",
+      "results": [9.15, 50, 110, 160, 5, 5578900, 48.0520717715],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi12.feb",
+      "category": "biphasic FSI",
+      "results": [21.36, 250, 250, 500, 250, 4857330, 92.0321799771],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi13.feb",
+      "category": "biphasic FSI",
+      "results": [52.46, 2, 12, 19, 1, 49603370, 11.7854302839],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi14.feb",
+      "category": "biphasic FSI",
+      "results": [8.29, 20, 59, 89, 1, 4512469, 27.0560791177],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi15.feb",
+      "category": "biphasic FSI",
+      "results": [2.11, 10, 10, 20, 1, 10264461, 27.0561538236],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi16.feb",
+      "category": "biphasic FSI",
+      "results": [22.36, 10, 20, 30, 1, 15103693, 65.9393953442],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi17.feb",
+      "category": "biphasic FSI",
+      "results": [18.96, 10, 20, 30, 1, 5259245, 50.4766961593],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi18.feb",
+      "category": "biphasic FSI",
+      "results": [10.65, 10, 20, 35, 1, 5259245, 50.4766961262],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi19.feb",
+      "category": "biphasic FSI",
+      "results": [14.51, 20, 40, 60, 1, 15564290, 14.8793960216],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi20.feb",
+      "category": "biphasic FSI",
+      "results": [26.21, 158, 451, 747, 8, 2747426, 0.000109122574554],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi21.feb",
+      "category": "biphasic FSI",
+      "results": [9.04, 108, 786, 1239, 25, 3909137, 16.9798406184],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi22.feb",
+      "category": "biphasic FSI",
+      "results": [44.3, 70, 146, 220, 2, 42544582, 0.0161836506921],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi23.feb",
+      "category": "biphasic FSI",
+      "results": [4.56, 100, 119, 219, 1, 6447565, 5.40910969148],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi24.feb",
+      "category": "biphasic FSI",
+      "results": [37.41, 5, 19, 24, 19, 1476466, 97.8609671859],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bi25.feb",
+      "category": "biphasic FSI",
+      "results": [10.95, 100, 409, 520, 7, 4781895, 3.61453014509],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp04.feb",
+      "category": "biphasic",
+      "results": [1.44, 400, 609, 1009, 400, 596896, 0.493180213576],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp05.feb",
+      "category": "biphasic",
+      "results": [1.73, 62, 164, 226, 164, 278738, 0.641174359018],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp07.feb",
+      "category": "biphasic",
+      "results": [21.25, 4, 17, 27, 17, 1478353, 75.6441404993],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp08.feb",
+      "category": "biphasic",
+      "results": [21.66, 4, 17, 26, 17, 1478353, 78.1857151292],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp09.feb",
+      "category": "biphasic",
+      "results": [21.85, 4, 17, 21, 17, 1478353, 84.7451947848],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp10.feb",
+      "category": "biphasic",
+      "results": [1.15, 10, 37, 47, 37, 174042, 9.96475911085],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp11.feb",
+      "category": "biphasic",
+      "results": [0.42, 27, 52, 79, 52, 78110, 1.09317019665],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp12.feb",
+      "category": "biphasic",
+      "results": [0.33, 27, 69, 96, 69, 78017, 1.25672417506],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp13.feb",
+      "category": "biphasic",
+      "results": [0.48, 27, 58, 85, 58, 78272, 1.16349820398],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp14.feb",
+      "category": "biphasic",
+      "results": [0.63, 27, 92, 146, 92, 78179, 1.14409634339],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp15.feb",
+      "category": "biphasic",
+      "results": [2.31, 82, 227, 325, 227, 409060, 3.18388020597],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp16.feb",
+      "category": "biphasic",
+      "results": [1.27, 63, 140, 209, 140, 317742, 2.35761300143],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp17.feb",
+      "category": "biphasic",
+      "results": [21.8, 36, 157, 204, 157, 2733440, 12.5302290123],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp18.feb",
+      "category": "biphasic",
+      "results": [1.67, 400, 796, 1197, 400, 622800, 0.492334307414],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp19.feb",
+      "category": "biphasic",
+      "results": [13.16, 62, 175, 243, 62, 8413454, 57.6705251789],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp20.feb",
+      "category": "biphasic",
+      "results": [0.75, 60, 133, 193, 133, 163526, 0.262212711538],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp21.feb",
+      "category": "biphasic",
+      "results": [2.45, 10, 30, 40, 30, 535013, 13.5993010481],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp22.feb",
+      "category": "biphasic",
+      "results": [1.58, 62, 144, 206, 144, 486972, 2.67149773445],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp23.feb",
+      "category": "biphasic",
+      "results": [4.16, 427, 427, 854, 427, 1768290, 0.00714774210461],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp24.feb",
+      "category": "biphasic",
+      "results": [2.16, 10, 42, 62, 42, 298876, 7.32968813703],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp25.feb",
+      "category": "biphasic",
+      "results": [2.01, 403, 716, 1120, 716, 601336, 0.493167367157],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bp26.feb",
+      "category": "biphasic",
+      "results": [0.69, 62, 124, 186, 62, 293945, 0.190810038459],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bs01.feb",
+      "category": "biphasic solute",
+      "results": [0.79, 28, 32, 70, 32, 103130, 8.90402691651],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bs03.feb",
+      "category": "biphasic solute",
+      "results": [55.64, 31, 92, 178, 92, 2454951, 165.84996055],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bs04.feb",
+      "category": "biphasic solute",
+      "results": [17.78, 103, 142, 245, 142, 2938510, 0.145986932148],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bs05.feb",
+      "category": "biphasic solute",
+      "results": [4.11, 70, 171, 256, 171, 471498, 53.2792354675],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bs06.feb",
+      "category": "biphasic solute",
+      "results": [3.55, 62, 154, 256, 154, 591560, 13.0764611519],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bs07.feb",
+      "category": "biphasic solute",
+      "results": [7.22, 164, 289, 560, 289, 964484, 12.8042982123],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bs08.feb",
+      "category": "biphasic solute",
+      "results": [2.21, 72, 140, 367, 140, 252840, 5.93442507286],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bt01.feb",
+      "category": "beams and trusses",
+      "results": [0.23, 10, 20, 30, 10, 26575, 2.1851076382e-05],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bt02.feb",
+      "category": "beams and trusses",
+      "results": [0.27, 10, 40, 50, 40, 6771, 8.10090013807],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bt03.feb",
+      "category": "beams and trusses",
+      "results": [0.38, 5, 20, 25, 20, 3891, 8.73315880444],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bt04.feb",
+      "category": "beams and trusses",
+      "results": [12.74, 3600, 10256, 13856, 10256, 413487, 3.80439517317],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "bt05.feb",
+      "category": "beams and trusses",
+      "results": [0.64, 100, 299, 399, 299, 117088, 2.74076515699],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cf01.feb",
+      "category": "CFD material",
+      "results": [0.68, 100, 100, 200, 100, 37722, 0.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cf02.feb",
+      "category": "CFD material",
+      "results": [1.66, 100, 100, 200, 100, 37722, 0.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cf03.feb",
+      "category": "CFD material",
+      "results": [17.45, 15, 45, 60, 45, 294901, 25.2054791449],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cf04.feb",
+      "category": "CFD material",
+      "results": [32.13, 15, 45, 60, 45, 294901, 25.446454106],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cf05.feb",
+      "category": "CFD material",
+      "results": [19.42, 15, 46, 61, 46, 294901, 25.5229142571],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cf06.feb",
+      "category": "CFD material",
+      "results": [31.25, 15, 44, 59, 44, 294901, 25.2331076919],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cf07.feb",
+      "category": "CFD material",
+      "results": [5.83, 15, 46, 61, 46, 294901, 25.4344523609],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cf08.feb",
+      "category": "CFD material",
+      "results": [4.42, 15, 46, 61, 46, 294901, 25.272347476],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cf09.feb",
+      "category": "CFD material",
+      "results": [33.1, 22, 67, 89, 67, 447257, 25.5778462121],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cf10.feb",
+      "category": "CFD material",
+      "results": [39.56, 24, 75, 99, 75, 484145, 25.5710888807],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cg01.feb",
+      "category": "CG solver",
+      "results": [5.75, 10, 20534, 20861, 0, 52081, 0.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co01.feb",
+      "category": "contact",
+      "results": [0.23, 10, 20, 30, 10, 8708, 0.282846613634],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co02.feb",
+      "category": "contact",
+      "results": [0.47, 6, 31, 44, 7, 55396, 1.41292774506],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co04.feb",
+      "category": "contact",
+      "results": [5.03, 40, 334, 425, 46, 1401748, 10.8962378829],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co07.feb",
+      "category": "contact",
+      "results": [18.47, 40, 182, 307, 182, 2940516, 70.9566413994],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co08.feb",
+      "category": "contact",
+      "results": [0.33, 12, 105, 190, 18, 43299, 1.73901079209e-08],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co09.feb",
+      "category": "contact",
+      "results": [1.19, 11, 71, 118, 13, 366041, 63.1607955173],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co10.feb",
+      "category": "contact",
+      "results": [1.03, 10, 48, 74, 10, 330347, 66.580249817],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co11.feb",
+      "category": "contact",
+      "results": [2.14, 35, 402, 532, 58, 1558450, 5.75277175471e-14],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co12.feb",
+      "category": "contact",
+      "results": [2.11, 35, 402, 532, 58, 1287514, 5.75277175471e-14],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co13.feb",
+      "category": "contact",
+      "results": [12.91, 51, 204, 301, 52, 3271075, 148.470311537],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co15.feb",
+      "category": "contact",
+      "results": [16.67, 51, 389, 554, 56, 3264084, 149.808666664],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co16.feb",
+      "category": "contact",
+      "results": [0.38, 50, 497, 763, 65, 23288, 0.462717549908],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co17.feb",
+      "category": "contact",
+      "results": [1.41, 50, 101, 151, 50, 352722, 39.1127144352],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co18.feb",
+      "category": "contact",
+      "results": [0.49, 100, 1179, 1809, 110, 67548, 5.78902446855],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co19.feb",
+      "category": "contact",
+      "results": [3.25, 75, 475, 792, 75, 960229, 28.1272201503],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co20.feb",
+      "category": "contact",
+      "results": [24.81, 52, 569, 854, 77, 3324774, 149.407366841],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co21.feb",
+      "category": "contact",
+      "results": [17.4, 54, 518, 721, 60, 3405704, 71.7995892768],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co22.feb",
+      "category": "contact",
+      "results": [2.97, 10, 128, 173, 14, 836074, 23.8300033386],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co26.feb",
+      "category": "contact",
+      "results": [0.47, 10, 30, 40, 10, 31086, 4.9165550554],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co27.feb",
+      "category": "contact",
+      "results": [2.33, 24, 133, 159, 24, 1268613, 4739.7174939],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co28.feb",
+      "category": "contact",
+      "results": [23.72, 52, 267, 372, 267, 3534490, 15.5594711332],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co29.feb",
+      "category": "contact",
+      "results": [8.9, 101, 411, 533, 411, 1754754, 10.927971382],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co30.feb",
+      "category": "contact",
+      "results": [17.22, 50, 381, 431, 59, 2960050, 4.7322272099],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co31.feb",
+      "category": "contact",
+      "results": [1.32, 24, 185, 257, 185, 174239, 35.5977527381],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co32.feb",
+      "category": "contact",
+      "results": [0.62, 20, 40, 60, 40, 204806, 4.80813759173],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co34.feb",
+      "category": "contact",
+      "results": [2.84, 20, 42, 62, 42, 1037625, 2.60888448792],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co35.feb",
+      "category": "contact",
+      "results": [0.63, 10, 30, 40, 30, 77178, 6.78019544826],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co36.feb",
+      "category": "contact",
+      "results": [0.82, 14, 145, 182, 18, 135567, 2.01167683505],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co37.feb",
+      "category": "contact",
+      "results": [4.52, 30, 345, 428, 49, 327639, 0.574291193865],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co38.feb",
+      "category": "contact",
+      "results": [9.63, 14, 84, 115, 84, 1093060, 18.2542286352],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co39.feb",
+      "category": "contact",
+      "results": [1.33, 15, 52, 67, 52, 305134, 4.67824825162],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co40.feb",
+      "category": "contact",
+      "results": [7.29, 10, 48, 62, 48, 671310, 4.92953938477],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co41.feb",
+      "category": "contact",
+      "results": [1.68, 10, 46, 59, 46, 455552, 27.5412918091],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co42.feb",
+      "category": "contact",
+      "results": [1.45, 27, 241, 286, 32, 373881, 46.978239155],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co43.feb",
+      "category": "contact",
+      "results": [17.63, 66, 286, 542, 286, 713136, 2781.21857187],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co44.feb",
+      "category": "contact",
+      "results": [0.39, 50, 428, 631, 61, 41944, 0.44597846704],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co45.feb",
+      "category": "contact",
+      "results": [2.75, 50, 552, 765, 89, 400754, 39.4519911345],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co46.feb",
+      "category": "contact",
+      "results": [0.43, 100, 843, 1097, 100, 103804, 5.80189148311],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co47.feb",
+      "category": "contact",
+      "results": [15.77, 51, 292, 469, 54, 3680454, 149.47401922],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co48.feb",
+      "category": "contact",
+      "results": [15.94, 41, 475, 685, 45, 3113256, 71.7141620837],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co49.feb",
+      "category": "contact",
+      "results": [83.34, 7, 65, 106, 65, 1744601, 10924.6897669],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co50.feb",
+      "category": "contact",
+      "results": [3.1, 102, 376, 517, 376, 6291426, 6.28313487245],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co51.feb",
+      "category": "contact",
+      "results": [24.51, 56, 174, 233, 174, 8580199, 9.83594512806],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co52.feb",
+      "category": "contact",
+      "results": [7.8, 21, 114, 145, 22, 2309527, 45.6109056297],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co53.feb",
+      "category": "contact",
+      "results": [7.48, 21, 114, 145, 22, 2309527, 40.4777170338],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co54.feb",
+      "category": "contact",
+      "results": [4.49, 40, 250, 295, 250, 562695, 1.88426247412],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co55.feb",
+      "category": "contact",
+      "results": [36.04, 20, 152, 172, 152, 1988853, 1.34737242201],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co56.feb",
+      "category": "contact",
+      "results": [39.82, 52, 395, 482, 395, 4452180, 13.4027914387],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co57.feb",
+      "category": "contact",
+      "results": [28.92, 50, 318, 376, 318, 4448972, 92.0226900429],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co58.feb",
+      "category": "contact",
+      "results": [40.72, 51, 387, 454, 387, 4866088, 92.7148527656],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co59.feb",
+      "category": "contact",
+      "results": [0.45, 10, 30, 40, 10, 136388, 11.0842161041],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co60.feb",
+      "category": "contact",
+      "results": [0.53, 10, 62, 88, 10, 136388, 10.9436512343],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co61.feb",
+      "category": "contact",
+      "results": [0.23, 10, 59, 101, 10, 15203, 1.40201771727],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co62.feb",
+      "category": "contact",
+      "results": [0.22, 20, 63, 83, 63, 15408, 1.23958093651],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "co63.feb",
+      "category": "contact",
+      "results": [0.32, 10, 35, 45, 35, 22494, 0.784535195474],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cr01.feb",
+      "category": "reactions",
+      "results": [6.66, 45, 183, 348, 183, 279592, 19353853.4367],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cr02.feb",
+      "category": "reactions",
+      "results": [17.04, 200, 400, 1598, 400, 2728058, 0.158174275736],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cr03.feb",
+      "category": "reactions",
+      "results": [3.66, 303, 565, 868, 565, 279668, 9.71734811796],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cr04.feb",
+      "category": "reactions",
+      "results": [19.3, 50, 185, 235, 185, 748978, 7241741.00965],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "cr05.feb",
+      "category": "reactions",
+      "results": [4.47, 305, 305, 610, 305, 1409766, 0.00422968707577],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "di01.feb",
+      "category": "discrete",
+      "results": [0.23, 10, 30, 40, 10, 4856, 1.94423248387],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "di02.feb",
+      "category": "discrete",
+      "results": [0.28, 10, 30, 40, 10, 17192, 3.93956169936],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "di03.feb",
+      "category": "discrete",
+      "results": [0.98, 50, 192, 259, 52, 253204, 31.7279727159],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "di04.feb",
+      "category": "discrete",
+      "results": [0.83, 10, 110, 154, 15, 194046, 10.8125164541],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "di05.feb",
+      "category": "discrete",
+      "results": [0.25, 20, 40, 60, 20, 24012, 0.0235027289997],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm01.feb",
+      "category": "damage",
+      "results": [0.35, 100, 200, 300, 200, 41651, 0.33891743478],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm02.feb",
+      "category": "damage",
+      "results": [0.31, 100, 200, 300, 200, 41651, 0.33891743478],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm03.feb",
+      "category": "damage",
+      "results": [0.3, 100, 200, 300, 200, 41651, 0.33891743478],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm04.feb",
+      "category": "damage",
+      "results": [0.42, 100, 200, 300, 200, 41651, 0.33891743478],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm05.feb",
+      "category": "damage",
+      "results": [0.27, 100, 200, 300, 200, 41651, 0.33891743478],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm06.feb",
+      "category": "damage",
+      "results": [0.35, 100, 200, 300, 200, 41651, 0.33891743478],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm07.feb",
+      "category": "damage",
+      "results": [0.35, 100, 200, 300, 200, 41651, 0.33891743478],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm08.feb",
+      "category": "damage",
+      "results": [0.36, 100, 200, 300, 200, 41651, 0.33891743478],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm09.feb",
+      "category": "damage",
+      "results": [0.32, 100, 200, 300, 200, 41651, 0.33891743478],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm10.feb",
+      "category": "damage",
+      "results": [0.3, 100, 200, 300, 200, 41651, 0.33891743478],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm11.feb",
+      "category": "damage",
+      "results": [0.37, 100, 200, 300, 200, 41651, 0.33891743478],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm12.feb",
+      "category": "damage",
+      "results": [0.36, 100, 299, 399, 299, 45808, 0.519022086735],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm13.feb",
+      "category": "damage",
+      "results": [0.35, 100, 300, 400, 300, 41652, 0.519009823375],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm14.feb",
+      "category": "damage",
+      "results": [0.34, 100, 300, 400, 300, 41652, 0.519022086735],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm15.feb",
+      "category": "damage",
+      "results": [0.35, 100, 300, 400, 300, 41652, 0.519022086735],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm16.feb",
+      "category": "damage",
+      "results": [0.46, 100, 300, 400, 300, 41652, 0.519022086735],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dm17.feb",
+      "category": "damage",
+      "results": [11.55, 50, 156, 206, 50, 2182022, 7.95956922346],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy01.feb",
+      "category": "dynamics",
+      "results": [0.23, 10, 10, 20, 10, 4041, 1.41421356237],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy02.feb",
+      "category": "dynamics",
+      "results": [3.6, 168, 491, 659, 168, 796306, 0.483625466088],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy03.feb",
+      "category": "dynamics",
+      "results": [22.44, 40, 167, 252, 43, 2686619, 4.0152130601],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy04.feb",
+      "category": "dynamics",
+      "results": [23.23, 55, 296, 448, 65, 2212695, 124.708646441],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy05.feb",
+      "category": "dynamics",
+      "results": [0.18, 10, 10, 20, 10, 7587, 0.5],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy07.feb",
+      "category": "dynamics",
+      "results": [1.21, 100, 200, 300, 100, 253504, 3.60040926788],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy09.feb",
+      "category": "dynamics",
+      "results": [32.94, 40, 165, 247, 41, 5534320, 149.20114568],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy10.feb",
+      "category": "dynamics",
+      "results": [0.28, 80, 160, 240, 160, 60370, 0.0622648389755],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy11.feb",
+      "category": "dynamics",
+      "results": [0.39, 80, 160, 240, 160, 60370, 0.187507101538],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy12.feb",
+      "category": "dynamics",
+      "results": [0.34, 80, 212, 292, 212, 60370, 0.0207444133133],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy13.feb",
+      "category": "dynamics",
+      "results": [0.28, 80, 160, 240, 160, 55568, 0.0622649832142],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy14.feb",
+      "category": "dynamics",
+      "results": [0.29, 80, 160, 240, 160, 55568, 0.187507240061],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy15.feb",
+      "category": "dynamics",
+      "results": [0.31, 80, 240, 320, 240, 55568, 0.0204872634207],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy16.feb",
+      "category": "dynamics",
+      "results": [0.3, 100, 276, 376, 100, 33762, 0.0638959555364],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "dy17.feb",
+      "category": "dynamics",
+      "results": [0.76, 1000, 2526, 3526, 1000, 33694, 1.9370705715],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ex01.feb",
+      "category": "explicit",
+      "results": [1.24, 1000, 1000, 1000, 0, 7601228, 0.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ex02.feb",
+      "category": "explicit",
+      "results": [17.82, 500, 500, 500, 0, 113498295, 0.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fc01.feb",
+      "category": "fluid solutes",
+      "results": [1.51, 103, 148, 461, 103, 667464, 8.92028142866],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fc02.feb",
+      "category": "fluid solutes",
+      "results": [1.76, 133, 178, 526, 133, 856377, 2.3741077665],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fc03.feb",
+      "category": "fluid solutes",
+      "results": [1.23, 45, 45, 90, 45, 497551, 0.921324985922],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fc04.feb",
+      "category": "fluid solutes",
+      "results": [9.09, 100, 204, 405, 100, 5364331, 28.3675183935],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fc05.feb",
+      "category": "fluid solutes",
+      "results": [24.56, 30, 121, 186, 30, 6965453, 44.7947683992],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fc06.feb",
+      "category": "fluid solutes",
+      "results": [40.03, 40, 226, 315, 41, 9704153, 475.713760288],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fc07.feb",
+      "category": "fluid solutes",
+      "results": [47.41, 2, 5, 11, 5, 4113161, 16.2105876557],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fc09.feb",
+      "category": "fluid solutes",
+      "results": [31.05, 36, 72, 108, 72, 8231135, 14.9654122363],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fc10.feb",
+      "category": "fluid solutes",
+      "results": [47.09, 36, 102, 138, 102, 8240701, 138.00214331],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi01.feb",
+      "category": "fiber materials",
+      "results": [0.22, 10, 38, 48, 10, 13152, 4.26038182964],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi02.feb",
+      "category": "fiber materials",
+      "results": [0.22, 10, 55, 65, 10, 4423, 0.836223007889],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi03.feb",
+      "category": "fiber materials",
+      "results": [0.27, 50, 494, 594, 51, 15461, 1.10903888208],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi04.feb",
+      "category": "fiber materials",
+      "results": [1.75, 10, 30, 40, 10, 563033, 4.53263016647],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi05.feb",
+      "category": "fiber materials",
+      "results": [1.68, 10, 30, 40, 10, 563033, 4.55745006653],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi06.feb",
+      "category": "fiber materials",
+      "results": [1.94, 10, 30, 40, 10, 563033, 4.53416034107],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi07.feb",
+      "category": "fiber materials",
+      "results": [1.79, 10, 32, 42, 10, 563033, 4.55593395183],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi08.feb",
+      "category": "fiber materials",
+      "results": [1.64, 10, 30, 40, 10, 563033, 4.53263016647],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi09.feb",
+      "category": "fiber materials",
+      "results": [1.71, 10, 30, 40, 10, 563033, 4.55745006653],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi10.feb",
+      "category": "fiber materials",
+      "results": [1.55, 10, 30, 40, 10, 563033, 4.51943154763],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi11.feb",
+      "category": "fiber materials",
+      "results": [1.89, 10, 41, 51, 10, 563033, 4.52684046357],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi12.feb",
+      "category": "fiber materials",
+      "results": [4.1, 10, 40, 51, 10, 563033, 4.21246086887],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi13.feb",
+      "category": "fiber materials",
+      "results": [6.25, 11, 55, 84, 12, 607159, 11.272786066],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi14.feb",
+      "category": "fiber materials",
+      "results": [9.54, 15, 102, 138, 18, 783655, 17.894662994],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi15.feb",
+      "category": "fiber materials",
+      "results": [4.09, 10, 35, 45, 10, 563035, 4.58254211344],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fi16.feb",
+      "category": "fiber materials",
+      "results": [30.61, 18, 161, 286, 26, 916025, 6.71707650817],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl01.feb",
+      "category": "fluid",
+      "results": [0.98, 25, 28, 53, 28, 455474, 79183.3315801],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl02.feb",
+      "category": "fluid",
+      "results": [0.9, 25, 30, 55, 30, 455474, 79183.3315762],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl03.feb",
+      "category": "fluid",
+      "results": [0.75, 25, 30, 55, 30, 455474, 79183.3315784],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl04.feb",
+      "category": "fluid",
+      "results": [0.85, 25, 31, 56, 31, 455474, 79183.3315792],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl05.feb",
+      "category": "fluid",
+      "results": [0.75, 25, 30, 55, 30, 455474, 79183.33158],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl06.feb",
+      "category": "fluid",
+      "results": [1.35, 25, 68, 93, 68, 456372, 91730.9490604],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl07.feb",
+      "category": "fluid",
+      "results": [0.28, 1, 3, 5, 3, 94914, 314.421275991],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl08.feb",
+      "category": "fluid",
+      "results": [0.52, 10, 20, 30, 2, 329110, 12.8889812218],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl09.feb",
+      "category": "fluid",
+      "results": [0.42, 1, 2, 7, 1, 161172, 395.49957338],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl10.feb",
+      "category": "fluid",
+      "results": [0.66, 10, 20, 31, 1, 625000, 184.315254235],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl11.feb",
+      "category": "fluid",
+      "results": [12.79, 50, 108, 158, 108, 4378164, 48.0520717691],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl12.feb",
+      "category": "fluid",
+      "results": [2.86, 50, 109, 159, 5, 4378164, 48.0520717691],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl13.feb",
+      "category": "fluid",
+      "results": [1.58, 2, 4, 6, 4, 996758, 74.55580381],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl14.feb",
+      "category": "fluid",
+      "results": [0.48, 1, 3, 4, 1, 316355, 33.6700188359],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl15.feb",
+      "category": "fluid",
+      "results": [50.16, 400, 1787, 2189, 28, 62705826, 42.125698329],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl16.feb",
+      "category": "fluid",
+      "results": [38.62, 500, 1218, 1720, 15, 78298626, 41.049428273],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl17.feb",
+      "category": "fluid",
+      "results": [40.15, 200, 1017, 1225, 17, 35519634, 49.8691790646],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl18.feb",
+      "category": "fluid",
+      "results": [44.35, 200, 1133, 1337, 19, 35498908, 51.43730181],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl19.feb",
+      "category": "fluid",
+      "results": [19.96, 50, 373, 435, 7, 12927669, 699.975844808],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl20.feb",
+      "category": "fluid",
+      "results": [47.5, 150, 560, 712, 9, 52026087, 69.824668112],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl21.feb",
+      "category": "fluid",
+      "results": [30.62, 50, 154, 225, 3, 28658532, 57.525646011],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl22.feb",
+      "category": "fluid",
+      "results": [23.21, 50, 151, 201, 3, 28667552, 4.66739463724],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl23.feb",
+      "category": "fluid",
+      "results": [31.66, 50, 156, 227, 3, 28658532, 57.525646011],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl24.feb",
+      "category": "fluid",
+      "results": [48.33, 50, 258, 358, 5, 28658532, 58.0873958605],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl25.feb",
+      "category": "fluid",
+      "results": [27.47, 50, 154, 208, 3, 28658532, 58.5069173082],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl26.feb",
+      "category": "fluid",
+      "results": [36.04, 50, 192, 274, 3, 28658532, 57.380771747],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl27.feb",
+      "category": "fluid",
+      "results": [3.64, 1, 2, 3, 1, 1954201, 448.495598721],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl28.feb",
+      "category": "fluid",
+      "results": [28.17, 58, 222, 284, 4, 36657168, 32.5972457396],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl29.feb",
+      "category": "fluid",
+      "results": [33.68, 58, 312, 426, 6, 10389980, 19.4850006356],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl30.feb",
+      "category": "fluid",
+      "results": [33.98, 58, 312, 426, 6, 10389981, 19.4850006356],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl31.feb",
+      "category": "fluid",
+      "results": [36.04, 58, 258, 327, 5, 31066748, 25.819365305],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl32.feb",
+      "category": "fluid",
+      "results": [52.8, 52, 131, 183, 52, 5965368, 32.5972457376],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl33.feb",
+      "category": "fluid",
+      "results": [42.1, 20, 102, 122, 2, 19001698, 16.3834466155],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl34.feb",
+      "category": "fluid",
+      "results": [44.8, 5, 97, 189, 2, 5881236, 17.6141011194],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl35.feb",
+      "category": "fluid",
+      "results": [31.73, 2, 6, 8, 6, 3503204, 28.3995628616],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl36.feb",
+      "category": "fluid",
+      "results": [35.62, 2, 16, 32, 1, 39376864, 11.6986359263],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl37.feb",
+      "category": "fluid",
+      "results": [30.7, 2, 14, 26, 1, 39404030, 11.8557503877],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl38.feb",
+      "category": "fluid",
+      "results": [2.09, 102, 479, 643, 9, 1751002, 552.195617512],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl39.feb",
+      "category": "fluid",
+      "results": [64.45, 50, 234, 295, 4, 34118385, 79.4197223217],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl40.feb",
+      "category": "fluid",
+      "results": [21.84, 100, 468, 612, 8, 16089368, 36.8781050273],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl41.feb",
+      "category": "fluid",
+      "results": [42.86, 1000, 3100, 4103, 43, 39647182, 4.29383748942],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fl42.feb",
+      "category": "fluid",
+      "results": [1.0, 25, 30, 55, 30, 452112, 79183.3315781],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs01.feb",
+      "category": "FSI",
+      "results": [8.65, 250, 1608, 1858, 28, 7352687, 39.5916657897],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs02.feb",
+      "category": "FSI",
+      "results": [18.05, 250, 851, 1316, 387, 7352687, 39.5916657897],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs03.feb",
+      "category": "FSI",
+      "results": [25.98, 250, 660, 1134, 660, 7352687, 39.5916657897],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs04.feb",
+      "category": "FSI",
+      "results": [34.18, 100, 520, 665, 17, 15283177, 3.02104147884],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs05.feb",
+      "category": "FSI",
+      "results": [46.1, 100, 687, 888, 24, 15283177, 3.24124151833],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs06.feb",
+      "category": "FSI",
+      "results": [32.4, 100, 491, 626, 16, 15283177, 3.1956795476],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs07.feb",
+      "category": "FSI",
+      "results": [40.57, 52, 488, 778, 19, 8154217, 14.9138972625],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs08.feb",
+      "category": "FSI",
+      "results": [29.83, 50, 437, 530, 16, 7857177, 3.19812141847],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs09.feb",
+      "category": "FSI",
+      "results": [48.48, 100, 683, 882, 24, 15283177, 3.16052465974],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs10.feb",
+      "category": "FSI",
+      "results": [51.99, 100, 762, 943, 27, 15283177, 3.18508776708],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs11.feb",
+      "category": "FSI",
+      "results": [31.68, 50, 445, 577, 16, 7857177, 3.22696926259],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs12.feb",
+      "category": "FSI",
+      "results": [37.38, 100, 558, 720, 19, 15283177, 2.39352316862],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs13.feb",
+      "category": "FSI",
+      "results": [60.5, 200, 872, 1182, 27, 30140147, 24.3309194499],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs14.feb",
+      "category": "FSI",
+      "results": [26.13, 50, 769, 1333, 15, 5466905, 122.755711533],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs15.feb",
+      "category": "FSI",
+      "results": [66.55, 160, 1844, 3500, 34, 16920985, 119.444668212],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs16.feb",
+      "category": "FSI",
+      "results": [6.05, 50, 110, 160, 5, 4323156, 48.0520717715],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs17.feb",
+      "category": "FSI",
+      "results": [9.81, 250, 250, 500, 250, 3807954, 92.0321799771],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs18.feb",
+      "category": "FSI",
+      "results": [63.23, 58, 225, 286, 4, 33537648, 32.5972457398],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs19.feb",
+      "category": "FSI",
+      "results": [66.05, 20, 124, 169, 3, 19608173, 107.746149224],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs20.feb",
+      "category": "FSI",
+      "results": [65.95, 20, 124, 169, 3, 19608173, 107.746149224],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs21.feb",
+      "category": "FSI",
+      "results": [66.94, 23, 415, 1051, 18, 6816903, 3.62902204466],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs22.feb",
+      "category": "FSI",
+      "results": [49.0, 10, 278, 930, 11, 3457379, 3.76812915441],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs23.feb",
+      "category": "FSI",
+      "results": [53.43, 60, 391, 523, 7, 19438468, 60.5863223461],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs24.feb",
+      "category": "FSI",
+      "results": [41.91, 15, 109, 140, 3, 7819992, 369.816506009],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs25.feb",
+      "category": "FSI",
+      "results": [55.9, 113, 1182, 2659, 256, 2428376, 369.245309297],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "fs26.feb",
+      "category": "FSI",
+      "results": [28.38, 102, 1007, 1418, 103, 2197816, 372.072142899],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma01.feb",
+      "category": "materials",
+      "results": [0.79, 12, 101, 129, 14, 96025, 7.73149507271],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma02.feb",
+      "category": "materials",
+      "results": [0.57, 10, 30, 40, 10, 83153, 7.50244860312],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma03.feb",
+      "category": "materials",
+      "results": [0.58, 10, 38, 48, 10, 95137, 8.67037056864],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma05.feb",
+      "category": "materials",
+      "results": [0.27, 25, 30, 55, 25, 8560, 0.004003999996],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma06.feb",
+      "category": "materials",
+      "results": [0.78, 14, 19, 33, 14, 202616, 0.110343152075],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma07.feb",
+      "category": "materials",
+      "results": [6.08, 200, 604, 805, 200, 1267053, 0.13502074131],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma11.feb",
+      "category": "materials",
+      "results": [0.73, 10, 36, 46, 36, 119864, 10.5130342097],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma12.feb",
+      "category": "materials",
+      "results": [0.57, 10, 51, 62, 10, 95137, 7.88551331741],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma13.feb",
+      "category": "materials",
+      "results": [0.53, 10, 46, 57, 10, 95139, 7.30102801039],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma14.feb",
+      "category": "materials",
+      "results": [2.38, 10, 60, 80, 60, 198318, 9.3705727116],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma15.feb",
+      "category": "materials",
+      "results": [0.25, 10, 48, 58, 10, 14246, 3.46345282089],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma16.feb",
+      "category": "materials",
+      "results": [3.32, 46, 256, 344, 256, 248334, 13.6816610272],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma17.feb",
+      "category": "materials",
+      "results": [37.79, 422, 944, 1366, 422, 13412293, 2.16629009419],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma18.feb",
+      "category": "materials",
+      "results": [1.33, 11, 66, 80, 66, 161268, 77.2321413552],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma19.feb",
+      "category": "materials",
+      "results": [1.2, 10, 49, 59, 49, 149920, 39.6652646712],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma20.feb",
+      "category": "materials",
+      "results": [0.23, 10, 30, 40, 30, 4886, 0.493408719039],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma21.feb",
+      "category": "materials",
+      "results": [0.25, 10, 20, 30, 20, 4886, 0.000115460432381],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma22.feb",
+      "category": "materials",
+      "results": [0.25, 10, 30, 40, 30, 4886, 0.713932797063],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma23.feb",
+      "category": "materials",
+      "results": [0.25, 10, 30, 40, 30, 4886, 0.185712126746],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma24.feb",
+      "category": "materials",
+      "results": [0.24, 10, 30, 40, 30, 4886, 0.61766348475],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma25.feb",
+      "category": "materials",
+      "results": [0.26, 10, 30, 40, 30, 4886, 0.178966663838],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma26.feb",
+      "category": "materials",
+      "results": [4.0, 500, 1451, 1980, 1451, 139661, 0.0158434432231],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma27.feb",
+      "category": "materials",
+      "results": [8.63, 500, 1451, 1951, 1451, 139661, 0.0162601682222],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma28.feb",
+      "category": "materials",
+      "results": [13.36, 500, 1440, 1944, 1440, 139661, 0.0160797260589],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma29.feb",
+      "category": "materials",
+      "results": [4.33, 500, 1426, 1926, 1426, 139661, 0.0157061508345],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma30.feb",
+      "category": "materials",
+      "results": [4.9, 500, 1468, 1968, 1468, 139661, 0.0145094876034],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma31.feb",
+      "category": "materials",
+      "results": [4.99, 500, 1480, 1980, 1480, 159817, 0.000327620772377],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma32.feb",
+      "category": "materials",
+      "results": [0.5, 100, 300, 400, 300, 45756, 3.15877783323],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma33.feb",
+      "category": "materials",
+      "results": [0.84, 69, 218, 288, 69, 187818, 4.71363379258],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma34.feb",
+      "category": "materials",
+      "results": [57.73, 19, 126, 178, 126, 863455, 89.3264149087],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma35.feb",
+      "category": "materials",
+      "results": [36.8, 500, 1482, 2022, 1482, 139661, 0.0142194275308],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma36.feb",
+      "category": "materials",
+      "results": [0.21, 10, 30, 40, 10, 6002, 0.571123119063],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma37.feb",
+      "category": "materials",
+      "results": [0.22, 10, 34, 44, 10, 6002, 0.804246124995],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma38.feb",
+      "category": "materials",
+      "results": [0.36, 128, 129, 257, 129, 69438, 8.48483168379e-05],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma39.feb",
+      "category": "materials",
+      "results": [0.34, 128, 129, 257, 129, 69438, 8.48483168379e-05],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma40.feb",
+      "category": "materials",
+      "results": [0.39, 128, 129, 257, 129, 69438, 8.48483168379e-05],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma41.feb",
+      "category": "materials",
+      "results": [0.36, 128, 129, 257, 129, 69438, 8.48483168379e-05],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma42.feb",
+      "category": "materials",
+      "results": [0.37, 128, 129, 257, 129, 69438, 8.48483168379e-05],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma43.feb",
+      "category": "materials",
+      "results": [0.41, 128, 129, 257, 129, 69438, 8.48483168379e-05],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma44.feb",
+      "category": "materials",
+      "results": [0.36, 128, 129, 257, 129, 69438, 8.48483168379e-05],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma45.feb",
+      "category": "materials",
+      "results": [0.55, 128, 129, 257, 129, 69438, 8.48483168379e-05],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma46.feb",
+      "category": "materials",
+      "results": [0.4, 128, 129, 257, 129, 69438, 8.48483168379e-05],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma47.feb",
+      "category": "materials",
+      "results": [0.49, 60, 261, 342, 261, 29235, 1.18909671349],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma48.feb",
+      "category": "materials",
+      "results": [0.5, 10, 39, 49, 10, 95137, 8.13977478303],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma49.feb",
+      "category": "materials",
+      "results": [3.29, 20, 74, 94, 20, 762830, 2.17672897271],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma50.feb",
+      "category": "materials",
+      "results": [0.36, 100, 227, 327, 100, 34531, 0.189897755884],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma51.feb",
+      "category": "materials",
+      "results": [0.34, 100, 100, 200, 100, 34650, 0.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma52.feb",
+      "category": "materials",
+      "results": [0.29, 45, 224, 271, 45, 16943, 0.165897358562],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma53.feb",
+      "category": "materials",
+      "results": [0.36, 30, 57, 87, 30, 12322, 0.152697795136],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma54.feb",
+      "category": "materials",
+      "results": [1.05, 13, 39, 52, 13, 398354, 9.72044526226],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma55.feb",
+      "category": "materials",
+      "results": [11.24, 13, 54, 68, 13, 398354, 10.5380254629],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma56.feb",
+      "category": "materials",
+      "results": [2.54, 13, 129, 155, 15, 420814, 12.0354567064],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma57.feb",
+      "category": "materials",
+      "results": [51.46, 5, 23, 34, 6, 2406655, 1.5568178281],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma58.feb",
+      "category": "materials",
+      "results": [0.38, 100, 100, 200, 100, 63619, 0.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma59.feb",
+      "category": "materials",
+      "results": [0.33, 100, 100, 200, 100, 57235, 3.40773569358e-16],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma60.feb",
+      "category": "materials",
+      "results": [0.33, 100, 294, 394, 100, 73627, 1.54572265506e-10],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma61.feb",
+      "category": "materials",
+      "results": [0.38, 26, 199, 258, 26, 46747, 3.60820931964],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma62.feb",
+      "category": "materials",
+      "results": [0.3, 100, 100, 200, 100, 57001, 2.8527182626e-16],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma63.feb",
+      "category": "materials",
+      "results": [0.45, 101, 217, 320, 217, 74089, 0.178805553109],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma64.feb",
+      "category": "materials",
+      "results": [0.35, 100, 100, 200, 100, 57001, 2.35405418366e-16],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma65.feb",
+      "category": "materials",
+      "results": [0.35, 101, 222, 325, 222, 74089, 0.177903829],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma66.feb",
+      "category": "materials",
+      "results": [0.28, 100, 120, 220, 100, 40771, 0.0806301250187],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma67.feb",
+      "category": "materials",
+      "results": [0.36, 100, 120, 220, 100, 40771, 0.0806160544442],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma68.feb",
+      "category": "materials",
+      "results": [0.35, 100, 120, 220, 100, 40771, 0.0806160544442],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma69.feb",
+      "category": "materials",
+      "results": [27.0, 1500, 5946, 7446, 1500, 1396624, 0.294154666953],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma70.feb",
+      "category": "materials",
+      "results": [29.32, 1500, 5946, 7446, 1500, 1396624, 0.294119417881],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma71.feb",
+      "category": "materials",
+      "results": [2.43, 500, 1470, 1970, 500, 181151, 1.46568594083e-11],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma72.feb",
+      "category": "materials",
+      "results": [2.73, 500, 1480, 1980, 500, 181151, 1.98298992721e-10],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma73.feb",
+      "category": "materials",
+      "results": [0.4, 100, 300, 442, 100, 34595, 1.40538958526],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma74.feb",
+      "category": "materials",
+      "results": [0.74, 10, 30, 40, 10, 4349, 0.571122952869],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ma75.feb",
+      "category": "materials",
+      "results": [0.23, 10, 55, 65, 10, 5719, 0.825869145277],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mg01.feb",
+      "category": "growth",
+      "results": [14.6, 20, 108, 141, 108, 1312808, 60.6811974968],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mg02.feb",
+      "category": "growth",
+      "results": [5.47, 7, 35, 47, 35, 815283, 22.4245914447],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi01.feb",
+      "category": "miscellaneous",
+      "results": [0.25, 10, 52, 70, 10, 4965, 1.89722024459],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi02.feb",
+      "category": "miscellaneous",
+      "results": [1.02, 10, 30, 40, 10, 318800, 1.41848905154],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi03.feb",
+      "category": "miscellaneous",
+      "results": [0.33, 50, 125, 179, 125, 17617, 1.1783901556],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi04.feb",
+      "category": "miscellaneous",
+      "results": [0.23, 10, 31, 41, 10, 4965, 0.775172839024],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi05.feb",
+      "category": "miscellaneous",
+      "results": [0.32, 10, 50, 60, 10, 5953, 1.67491604345],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi06.feb",
+      "category": "miscellaneous",
+      "results": [0.5, 10, 30, 40, 30, 80595, 13.6893629168],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi09.feb",
+      "category": "miscellaneous",
+      "results": [0.6, 12, 65, 77, 12, 103267, 7.75904447437],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi16.feb",
+      "category": "miscellaneous",
+      "results": [3.99, 16, 105, 134, 18, 904498, 0.000491306843743],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi19.feb",
+      "category": "miscellaneous",
+      "results": [4.69, 4, 11, 19, 4, 1036503, 721.131175196],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi24.feb",
+      "category": "miscellaneous",
+      "results": [1.04, 10, 37, 47, 37, 213361, 10.5596276733],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi25.feb",
+      "category": "miscellaneous",
+      "results": [0.33, 10, 33, 43, 10, 9881, 1.92028200836],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi26.feb",
+      "category": "miscellaneous",
+      "results": [2.36, 10, 40, 50, 10, 572740, 2.02115312832],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi27.feb",
+      "category": "miscellaneous",
+      "results": [0.66, 10, 30, 40, 10, 152795, 4.17586115304],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi29.feb",
+      "category": "miscellaneous",
+      "results": [62.78, 5, 20, 25, 5, 6327322, 3.16876841316],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi30.feb",
+      "category": "miscellaneous",
+      "results": [0.69, 25, 228, 278, 32, 60169, 1881.63452986],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi31.feb",
+      "category": "miscellaneous",
+      "results": [9.55, 61, 736, 1033, 99, 1949650, 201337.452365],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi32.feb",
+      "category": "miscellaneous",
+      "results": [0.9, 12, 117, 150, 18, 668561, 535.388999223],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi33.feb",
+      "category": "miscellaneous",
+      "results": [43.99, 100, 409, 509, 409, 6339564, 2.94304075715],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi35.feb",
+      "category": "miscellaneous",
+      "results": [7.19, 2, 11, 13, 11, 912714, 6.91486650611],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi36.feb",
+      "category": "miscellaneous",
+      "results": [2.06, 10, 20, 30, 10, 623747, 0.160008154194],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi37.feb",
+      "category": "miscellaneous",
+      "results": [0.28, 10, 49, 64, 10, 4965, 1.01121904875],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi38.feb",
+      "category": "miscellaneous",
+      "results": [54.39, 2, 31, 47, 2, 6445488, 4.93204845811],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi39.feb",
+      "category": "miscellaneous",
+      "results": [58.05, 10, 50, 60, 10, 11718228, 120.017554162],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi40.feb",
+      "category": "miscellaneous",
+      "results": [54.74, 2, 31, 47, 2, 7631260, 0.150384704147],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi41.feb",
+      "category": "miscellaneous",
+      "results": [14.22, 10, 40, 60, 10, 3125205, 0.0132525251564],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi42.feb",
+      "category": "miscellaneous",
+      "results": [35.06, 1, 4, 6, 1, 5597685, 0.037114656948],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi43.feb",
+      "category": "miscellaneous",
+      "results": [0.27, 10, 47, 61, 10, 5362, 13.8564063615],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi44.feb",
+      "category": "miscellaneous",
+      "results": [0.22, 10, 42, 52, 10, 5362, 3.49612819633],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi45.feb",
+      "category": "miscellaneous",
+      "results": [0.22, 10, 43, 53, 10, 5362, 7.99999995096],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi46.feb",
+      "category": "miscellaneous",
+      "results": [0.47, 15, 41, 56, 15, 20165, 4.67642143722e-16],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi47.feb",
+      "category": "miscellaneous",
+      "results": [0.57, 15, 35, 50, 35, 24551, 4.316694178e-16],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi48.feb",
+      "category": "miscellaneous",
+      "results": [2.67, 200, 922, 1122, 200, 702972, 0.330022851038],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi49.feb",
+      "category": "miscellaneous",
+      "results": [54.81, 100, 394, 494, 100, 6516232, 33.1275082612],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi50.feb",
+      "category": "miscellaneous",
+      "results": [0.25, 10, 47, 61, 10, 5918, 13.8564063615],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi52.feb",
+      "category": "miscellaneous",
+      "results": [5.06, 21, 75, 114, 22, 1449579, 4.44588923332],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mi53.feb",
+      "category": "miscellaneous",
+      "results": [2.94, 10, 56, 66, 10, 796501, 18.7170520699],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mp01.feb",
+      "category": "multiphasic",
+      "results": [15.99, 113, 253, 366, 253, 951610, 2680.02958805],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mp02.feb",
+      "category": "multiphasic",
+      "results": [49.14, 53, 160, 216, 160, 1400204, 3944.52255809],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mp03.feb",
+      "category": "multiphasic",
+      "results": [7.01, 49, 128, 177, 128, 607084, 6111.31922476],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mp06.feb",
+      "category": "multiphasic",
+      "results": [15.4, 68, 212, 285, 212, 668909, 2427.13978218],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mp07.feb",
+      "category": "multiphasic",
+      "results": [14.85, 68, 209, 283, 209, 668909, 3081.02724578],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mp08.feb",
+      "category": "multiphasic",
+      "results": [15.03, 68, 214, 288, 214, 668909, 3258.30277183],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mp09.feb",
+      "category": "multiphasic",
+      "results": [12.71, 20, 54, 74, 54, 475573, 3334.67131497],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mp10.feb",
+      "category": "multiphasic",
+      "results": [43.72, 21, 81, 104, 81, 1422887, 4800.03924753],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mp11.feb",
+      "category": "multiphasic",
+      "results": [24.97, 138, 1075, 2215, 1075, 553765, 8.95953840638],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mp12.feb",
+      "category": "multiphasic",
+      "results": [124.04, 150, 620, 930, 620, 3918513, 161.894252634],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ms01.feb",
+      "category": "multistep",
+      "results": [1.02, 60, 243, 303, 60, 155192, 3.88339904244],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ms02.feb",
+      "category": "multistep",
+      "results": [1.06, 60, 244, 304, 60, 155193, 4.58534284238],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ms03.feb",
+      "category": "multistep",
+      "results": [0.36, 60, 130, 190, 60, 18221, 0.0847321100521],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ms04.feb",
+      "category": "multistep",
+      "results": [4.48, 40, 205, 265, 44, 1076224, 3.6601922973],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ms05.feb",
+      "category": "multistep",
+      "results": [1.25, 50, 214, 265, 50, 264758, 5.33219546943],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mu02.feb",
+      "category": "muscle",
+      "results": [0.42, 100, 200, 300, 100, 37081, 0.0132501289648],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "mu03.feb",
+      "category": "muscle",
+      "results": [0.25, 10, 30, 40, 10, 4421, 0.244325959214],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "nl01.feb",
+      "category": "nonlinear constraints",
+      "results": [0.71, 10, 40, 53, 11, 117433, 0.490490101754],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pd01.feb",
+      "category": "plastic damage",
+      "results": [1.91, 100, 315, 415, 315, 51066, 0.0383790728493],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pd02.feb",
+      "category": "plastic damage",
+      "results": [2.18, 100, 345, 445, 345, 51066, 0.0381316351942],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pd03.feb",
+      "category": "plastic damage",
+      "results": [2.03, 100, 306, 406, 306, 51066, 0.0385166589924],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl01.feb",
+      "category": "plasticity",
+      "results": [1.12, 100, 290, 390, 290, 57242, 0.0387151311779],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl02.feb",
+      "category": "plasticity",
+      "results": [1.12, 100, 292, 392, 292, 51066, 0.0387183639097],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl03.feb",
+      "category": "plasticity",
+      "results": [0.57, 100, 290, 390, 290, 51066, 0.0398249416871],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl04.feb",
+      "category": "plasticity",
+      "results": [0.87, 100, 290, 390, 290, 51066, 0.0387247803391],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl05.feb",
+      "category": "plasticity",
+      "results": [1.02, 100, 290, 390, 290, 51066, 0.0382881058681],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl06.feb",
+      "category": "plasticity",
+      "results": [1.02, 100, 290, 390, 290, 51066, 0.0377032819704],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl07.feb",
+      "category": "plasticity",
+      "results": [0.32, 8, 32, 80, 10, 8036, 4.89246204939e-09],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl08.feb",
+      "category": "plasticity",
+      "results": [0.27, 12, 12, 24, 12, 8279, 0.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl09.feb",
+      "category": "plasticity",
+      "results": [2.99, 10, 26, 36, 10, 548987, 0.0521014504924],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl10.feb",
+      "category": "plasticity",
+      "results": [7.63, 500, 2003, 3002, 500, 457381, 1.31597380508],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl11.feb",
+      "category": "plasticity",
+      "results": [9.1, 500, 2000, 2999, 500, 457381, 1.31568658153],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl12.feb",
+      "category": "plasticity",
+      "results": [8.77, 500, 2000, 2999, 500, 457381, 1.3156781329],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl13.feb",
+      "category": "plasticity",
+      "results": [7.93, 500, 2974, 4224, 500, 477537, 1.31602130065],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl14.feb",
+      "category": "plasticity",
+      "results": [11.37, 500, 3024, 4043, 506, 477537, 1.31581295145],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "pl15.feb",
+      "category": "plasticity",
+      "results": [11.26, 500, 3020, 4054, 507, 477537, 1.31580833912],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ps01.feb",
+      "category": "prestrain",
+      "results": [0.3, 1, 5, 6, 1, 25384, 0.123464073854],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ps02.feb",
+      "category": "prestrain",
+      "results": [0.37, 1, 15, 19, 2, 26572, 0.119486773597],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ps03.feb",
+      "category": "prestrain",
+      "results": [0.26, 1, 4, 5, 1, 24196, 0.0412543800973],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ps04.feb",
+      "category": "prestrain",
+      "results": [0.31, 1, 15, 19, 2, 24196, 1.59209938969e-07],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ri01.feb",
+      "category": "rigid bodies",
+      "results": [0.32, 10, 30, 40, 10, 32070, 0.93239783082],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ri02.feb",
+      "category": "rigid bodies",
+      "results": [31.23, 62, 345, 455, 62, 13107803, 1.05174821207],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ri03.feb",
+      "category": "rigid bodies",
+      "results": [2.94, 10, 41, 51, 10, 877614, 23.1051775579],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ri04.feb",
+      "category": "rigid bodies",
+      "results": [29.6, 62, 432, 573, 62, 6063807, 1.00978137758],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ri05.feb",
+      "category": "rigid bodies",
+      "results": [0.43, 10, 53, 77, 10, 24676, 3.56046590073],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ri06.feb",
+      "category": "rigid bodies",
+      "results": [0.33, 13, 127, 187, 13, 127161, 0.297580529322],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ri07.feb",
+      "category": "rigid bodies",
+      "results": [0.59, 8, 81, 90, 12, 213555, 7.94441373049],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ri08.feb",
+      "category": "rigid bodies",
+      "results": [13.88, 10, 30, 40, 10, 15466778, 33.8417229583],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ri09.feb",
+      "category": "rigid bodies",
+      "results": [0.47, 200, 400, 600, 200, 129379, 0.0280778026331],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ri10.feb",
+      "category": "rigid bodies",
+      "results": [0.48, 100, 100, 200, 100, 49194, 0.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "ri11.feb",
+      "category": "rigid bodies",
+      "results": [0.4, 100, 100, 200, 100, 49194, 0.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj01.feb",
+      "category": "rigid joints",
+      "results": [0.46, 80, 245, 325, 245, 249834, 468.620212024],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj02.feb",
+      "category": "rigid joints",
+      "results": [2.25, 720, 2160, 2880, 2160, 2348733, 0.000242471604965],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj03.feb",
+      "category": "rigid joints",
+      "results": [2.31, 720, 2160, 2880, 2160, 2285169, 0.000242471616099],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj04.feb",
+      "category": "rigid joints",
+      "results": [0.49, 72, 292, 364, 292, 262901, 6.283185307],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj05.feb",
+      "category": "rigid joints",
+      "results": [0.68, 144, 432, 576, 432, 511733, 0.000155172775186],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj06.feb",
+      "category": "rigid joints",
+      "results": [0.29, 10, 20, 30, 20, 161071, 10.1226188627],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj07.feb",
+      "category": "rigid joints",
+      "results": [2.85, 1000, 3688, 4691, 3688, 1538690, 5.67733828775],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj08.feb",
+      "category": "rigid joints",
+      "results": [0.31, 10, 10, 20, 10, 33646, 1.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj09.feb",
+      "category": "rigid joints",
+      "results": [0.27, 10, 18, 36, 18, 33646, 0.9999999001],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj10.feb",
+      "category": "rigid joints",
+      "results": [0.6, 100, 390, 580, 390, 1290727, 6.28317061218],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj11.feb",
+      "category": "rigid joints",
+      "results": [1.58, 1000, 1000, 2000, 1000, 1843825, 1.05212853531],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj12.feb",
+      "category": "rigid joints",
+      "results": [1.53, 1000, 1000, 2000, 1000, 2028607, 1.00000322842],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj13.feb",
+      "category": "rigid joints",
+      "results": [0.57, 36, 114, 150, 114, 1014684, 10.7855392338],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj14.feb",
+      "category": "rigid joints",
+      "results": [2.14, 1000, 2000, 3000, 2000, 1975952, 6.57565262455],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj15.feb",
+      "category": "rigid joints",
+      "results": [0.49, 70, 149, 219, 149, 256749, 2.89290803522],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj16.feb",
+      "category": "rigid joints",
+      "results": [9.94, 50, 181, 245, 181, 69155735, 0.943866552985],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj17.feb",
+      "category": "rigid joints",
+      "results": [0.89, 600, 615, 1215, 600, 923856, 1.83034519226],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "rj18.feb",
+      "category": "rigid joints",
+      "results": [0.35, 40, 132, 172, 132, 172044, 20.9737176373],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh01.feb",
+      "category": "shells",
+      "results": [3.05, 10, 20, 30, 10, 911562, 23.7160054085],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh02.feb",
+      "category": "shells",
+      "results": [0.38, 14, 128, 159, 18, 19779, 19.3835733816],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh03.feb",
+      "category": "shells",
+      "results": [0.52, 10, 49, 60, 10, 56232, 1.11267594076],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh04.feb",
+      "category": "shells",
+      "results": [0.83, 20, 157, 197, 24, 99960, 6.00027664673],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh05.feb",
+      "category": "shells",
+      "results": [1.11, 18, 126, 158, 19, 170056, 8.72213264656],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh06.feb",
+      "category": "shells",
+      "results": [0.45, 13, 106, 138, 16, 37628, 3.15195796163],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh07.feb",
+      "category": "shells",
+      "results": [0.85, 11, 67, 78, 12, 123124, 5.53910090626],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh08.feb",
+      "category": "shells",
+      "results": [0.7, 10, 40, 50, 40, 51446, 2.99469404224],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh09.feb",
+      "category": "shells",
+      "results": [2.03, 10, 59, 71, 10, 625025, 0.104341515965],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh10.feb",
+      "category": "shells",
+      "results": [0.61, 11, 53, 68, 12, 59969, 2.80162782715],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh11.feb",
+      "category": "shells",
+      "results": [4.72, 10, 40, 50, 10, 1026253, 0.113769759804],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh12.feb",
+      "category": "shells",
+      "results": [0.79, 10, 20, 30, 20, 104236, 0.0306961403921],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh13.feb",
+      "category": "shells",
+      "results": [0.48, 10, 20, 30, 20, 32597, 0.0206065810154],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh14.feb",
+      "category": "shells",
+      "results": [0.84, 10, 20, 30, 20, 155099, 0.0324297734529],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh15.feb",
+      "category": "shells",
+      "results": [0.5, 10, 20, 30, 20, 51909, 0.0223471945197],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh16.feb",
+      "category": "shells",
+      "results": [0.58, 10, 36, 46, 36, 108790, 13.3760168948],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh17.feb",
+      "category": "shells",
+      "results": [0.23, 10, 20, 33, 20, 13800, 3.12538798421],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh18.feb",
+      "category": "shells",
+      "results": [0.41, 10, 23, 38, 23, 18044, 4.98358422368],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh19.feb",
+      "category": "shells",
+      "results": [1.01, 10, 36, 53, 36, 111759, 1.72921587035],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh20.feb",
+      "category": "shells",
+      "results": [5.32, 10, 31, 43, 31, 200991, 2.684330656],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh21.feb",
+      "category": "shells",
+      "results": [16.55, 28, 140, 201, 140, 1393783, 15.0570116557],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh22.feb",
+      "category": "shells",
+      "results": [30.51, 25, 90, 119, 90, 897707, 28.1690894422],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh23.feb",
+      "category": "shells",
+      "results": [37.6, 40, 168, 244, 168, 4053425, 59.8962964355],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh24.feb",
+      "category": "shells",
+      "results": [68.87, 20, 76, 96, 76, 1972208, 41.2938696409],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh25.feb",
+      "category": "shells",
+      "results": [0.88, 11, 67, 123, 67, 59607, 8.78618329073e-16],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh26.feb",
+      "category": "shells",
+      "results": [0.73, 10, 45, 55, 45, 52688, 2.71507797473],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh27.feb",
+      "category": "shells",
+      "results": [5.12, 10, 71, 83, 71, 91888, 5.11483636574],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh28.feb",
+      "category": "shells",
+      "results": [3.86, 10, 32, 42, 32, 959832, 7.48773038124],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh29.feb",
+      "category": "shells",
+      "results": [20.08, 10, 40, 56, 40, 1507840, 13.9223880189],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh30.feb",
+      "category": "shells",
+      "results": [2.56, 15, 83, 100, 83, 315655, 50.1375547707],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh31.feb",
+      "category": "shells",
+      "results": [19.97, 15, 88, 104, 88, 541137, 90.63539165],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh32.feb",
+      "category": "shells",
+      "results": [0.22, 10, 10, 20, 10, 5776, 1.41421356237],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh33.feb",
+      "category": "shells",
+      "results": [0.28, 10, 10, 20, 10, 6928, 2.0],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh34.feb",
+      "category": "shells",
+      "results": [4.13, 200, 596, 796, 596, 1044445, 29.4514821852],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh35.feb",
+      "category": "shells",
+      "results": [40.27, 209, 1369, 1861, 1369, 1754365, 91.9798278584],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh36.feb",
+      "category": "shells",
+      "results": [48.0, 8, 42, 63, 10, 507119, 1.77923187295],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh37.feb",
+      "category": "shells",
+      "results": [85.29, 16, 32, 48, 32, 1029515, 0.174047578669],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh38.feb",
+      "category": "shells",
+      "results": [3.09, 15, 45, 60, 45, 92152, 10.7793790854],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh39.feb",
+      "category": "shells",
+      "results": [8.43, 15, 48, 63, 48, 146728, 18.5443119454],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh40.feb",
+      "category": "shells",
+      "results": [0.23, 10, 42, 52, 42, 5526, 1.55596808003],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh41.feb",
+      "category": "shells",
+      "results": [0.26, 10, 39, 49, 39, 7262, 2.17687117052],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh42.feb",
+      "category": "shells",
+      "results": [0.71, 10, 100, 160, 100, 66661, 15.5944987471],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh43.feb",
+      "category": "shells",
+      "results": [4.78, 16, 174, 296, 174, 192521, 0.740670510948],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh44.feb",
+      "category": "shells",
+      "results": [1.6, 25, 274, 346, 274, 167255, 1.42702399095],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh45.feb",
+      "category": "shells",
+      "results": [10.17, 27, 288, 376, 288, 251387, 0.520883522474],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh46.feb",
+      "category": "shells",
+      "results": [0.33, 10, 59, 88, 10, 30270, 3.70481246006],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh47.feb",
+      "category": "shells",
+      "results": [0.28, 15, 46, 61, 46, 42933, 437.324213164],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh48.feb",
+      "category": "shells",
+      "results": [0.23, 10, 10, 20, 10, 7870, 0.703580130476],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh49.feb",
+      "category": "shells",
+      "results": [0.28, 10, 10, 20, 10, 12487, 1.2708461748],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh50.feb",
+      "category": "shells",
+      "results": [0.22, 10, 20, 30, 20, 6590, 0.599276867058],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh51.feb",
+      "category": "shells",
+      "results": [0.26, 10, 10, 20, 10, 9803, 0.892004484294],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh52.feb",
+      "category": "shells",
+      "results": [0.23, 10, 10, 20, 10, 5858, 1.48941982408e-17],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh53.feb",
+      "category": "shells",
+      "results": [0.23, 10, 10, 20, 10, 7026, 1.84216081733e-19],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh54.feb",
+      "category": "shells",
+      "results": [0.29, 10, 31, 41, 31, 6118, 0.0190024857608],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh55.feb",
+      "category": "shells",
+      "results": [0.25, 10, 30, 40, 30, 7302, 0.00268735750113],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh56.feb",
+      "category": "shells",
+      "results": [1.45, 15, 59, 78, 59, 367660, 7.91900977341],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh57.feb",
+      "category": "shells",
+      "results": [8.83, 15, 62, 81, 62, 590620, 14.3116550457],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh58.feb",
+      "category": "shells",
+      "results": [2.49, 105, 434, 567, 434, 552811, 5.94881125377],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh59.feb",
+      "category": "shells",
+      "results": [45.03, 165, 1562, 2063, 1562, 1388379, 8.92724033878],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh60.feb",
+      "category": "shells",
+      "results": [0.53, 10, 49, 61, 10, 77020, 0.885420313486],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh61.feb",
+      "category": "shells",
+      "results": [0.99, 10, 20, 30, 10, 779144, 0.0406467109787],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh62.feb",
+      "category": "shells",
+      "results": [34.87, 1, 7, 8, 1, 15675033, 37.0228326611],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh63.feb",
+      "category": "shells",
+      "results": [4.4, 1, 6, 7, 1, 15675033, 32.3643478924],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh64.feb",
+      "category": "shells",
+      "results": [17.8, 1, 6, 7, 1, 27992865, 57.0593567575],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh65.feb",
+      "category": "shells",
+      "results": [5.25, 1, 6, 7, 1, 25172377, 32.2238948484],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "sh66.feb",
+      "category": "shells",
+      "results": [20.13, 1, 6, 7, 1, 43636713, 65.7099024128],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "te01.feb",
+      "category": "tet elements",
+      "results": [0.22, 4, 29, 37, 4, 2404, 0.44268188785],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "te02.feb",
+      "category": "tet elements",
+      "results": [32.36, 10, 60, 70, 20, 1511796, 97.9737049748],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "te03.feb",
+      "category": "tet elements",
+      "results": [24.76, 10, 32, 42, 32, 765431, 11.6851473735],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "te04.feb",
+      "category": "tet elements",
+      "results": [65.2, 28, 312, 385, 42, 6739296, 765.967740325],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "te05.feb",
+      "category": "tet elements",
+      "results": [44.74, 38, 366, 478, 366, 678116, 56.2269356852],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "tr01.feb",
+      "category": "triphasic",
+      "results": [14.47, 113, 253, 366, 253, 951610, 2680.02958805],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "tr02.feb",
+      "category": "triphasic",
+      "results": [42.27, 53, 160, 216, 160, 1400210, 3944.52255809],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "tr03.feb",
+      "category": "triphasic",
+      "results": [5.91, 49, 128, 177, 128, 607088, 6111.31922476],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "tr04.feb",
+      "category": "triphasic",
+      "results": [1.99, 8, 31, 39, 31, 105366, 2821.77021804],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "tu01.feb",
+      "category": "tutorials",
+      "results": [1.12, 10, 29, 39, 10, 419379, 14.9958440769],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "tu02.feb",
+      "category": "tutorials",
+      "results": [1.53, 10, 80, 90, 10, 425716, 17.7928151578],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "tu03.feb",
+      "category": "tutorials",
+      "results": [1.31, 11, 88, 103, 13, 560062, 14.6596706201],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "vc01.feb",
+      "category": "volume constraints",
+      "results": [44.73, 28, 314, 414, 33, 6180117, 42.2404498084],
+      "febio_exit_code": 0
+    },
+    {
+      "input": "vc02.feb",
+      "category": "volume constraints",
+      "results": [11.64, 20, 195, 278, 24, 1796289, 2.79226871999],
+      "febio_exit_code": 0
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "format_version": 1,
+  "created_at": "2026-12-28T22:52:05.193818+00:00",
+  "febio_executable": "C:\\Users\\Steve\\source\\repos\\FEBio\\vs26\\bin\\RelWithDebInfo\\febio4.exe",
+  "febio_configuration": "dev",
+  "febio_arguments": [],
+  "statistics": [
+    {
+      "name": "runtime (sec)",
+      "rule": "process_runtime",
+      "fail_on_difference": false
+    },
+    {
+      "name": "time steps",
+      "rule": "file_pattern",
+      "source": "{log}",
+      "pattern": "Number of time steps completed.*:\\s*(?P<value>\\d+)",
+      "type": "integer",
+      "occurrence": "last",
+      "fail_on_difference": true
+    },
+    {
+      "name": "iterations",
+      "rule": "file_pattern",
+      "source": "{log}",
+      "pattern": "Total number of equilibrium iterations.*:\\s*(?VALUE)",
+      "type": "integer",
+      "occurrence": "last",
+      "fail_on_difference": true
+    },
+    {
+      "name": "rhs evals",
+      "rule": "file_pattern",
+      "source": "{log}",
+      "pattern": "Total number of right hand evaluations.*:\\s*(?VALUE)",
+      "type": "integer",
+      "occurrence": "last",
+      "fail_on_difference": true
+    },
+    {
+      "name": "reforms",
+      "rule": "file_pattern",
+      "source": "{log}",
+      "pattern": "Total number of stiffness reformations.*:\\s*(?VALUE)",
+      "type": "integer",
+      "occurrence": "last",
+      "fail_on_difference": true
+    },
+    {
+      "name": "plot size",
+      "rule": "file_size",
+      "source": "{input.stem}.xplt",
+      "fail_on_difference": true
+    },
+    {
+      "name": "solution",
+      "rule": "file_pattern",
+      "source": "{log}",
+      "pattern": "(?m)^Data = solution_norm\\n0 (?VALUE)$",
+      "type": "float",
+      "occurrence": "last",
+      "fail_on_difference": true
+    }
+  ],
+  "cases": [
+    {
+      "input": "pl13.feb",
+      "category": "plasticity",
+      "results": [24.17, 1560, 9025, 13329, 1633, 1482417, 1.31602130212],
+      "febio_exit_code": 0
+    }
+  ]
+}

@@ -1,0 +1,4523 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<fbs_batch>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ar01.feb">
+		<timesteps>5</timesteps>
+		<iters>20</iters>
+		<nrhs>25</nrhs>
+		<reforms>5</reforms>
+		<norm>3.14955</norm>
+		<runtime>1.66376</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ar02.feb">
+		<timesteps>5</timesteps>
+		<iters>14</iters>
+		<nrhs>19</nrhs>
+		<reforms>5</reforms>
+		<norm>4.54032</norm>
+		<runtime>2.04946</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ar03.feb">
+		<timesteps>20</timesteps>
+		<iters>156</iters>
+		<nrhs>391</nrhs>
+		<reforms>156</reforms>
+		<norm>13.9468</norm>
+		<runtime>7.99525</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ar04.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>30</reforms>
+		<norm>1.82495</norm>
+		<runtime>55.532</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ar05.feb">
+		<timesteps>14</timesteps>
+		<iters>56</iters>
+		<nrhs>70</nrhs>
+		<reforms>14</reforms>
+		<norm>18.095</norm>
+		<runtime>12.9314</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ar06.feb">
+		<timesteps>10</timesteps>
+		<iters>31</iters>
+		<nrhs>41</nrhs>
+		<reforms>10</reforms>
+		<norm>13.2665</norm>
+		<runtime>0.843793</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ar07.feb">
+		<timesteps>20</timesteps>
+		<iters>133</iters>
+		<nrhs>159</nrhs>
+		<reforms>22</reforms>
+		<norm>35.7079</norm>
+		<runtime>17.327</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ar08.feb">
+		<timesteps>15</timesteps>
+		<iters>64</iters>
+		<nrhs>79</nrhs>
+		<reforms>17</reforms>
+		<norm>7.0802</norm>
+		<runtime>59.6234</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ar09.feb">
+		<timesteps>20</timesteps>
+		<iters>20</iters>
+		<nrhs>40</nrhs>
+		<reforms>20</reforms>
+		<norm>9.77703e-16</norm>
+		<runtime>3.6659</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bf01.feb">
+		<timesteps>50</timesteps>
+		<iters>100</iters>
+		<nrhs>150</nrhs>
+		<reforms>100</reforms>
+		<norm>2.83329</norm>
+		<runtime>2.80703</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi01.feb">
+		<timesteps>400</timesteps>
+		<iters>1449</iters>
+		<nrhs>2950</nrhs>
+		<reforms>426</reforms>
+		<norm>0.49318</norm>
+		<runtime>10.1615</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi02.feb">
+		<timesteps>400</timesteps>
+		<iters>1447</iters>
+		<nrhs>2989</nrhs>
+		<reforms>420</reforms>
+		<norm>0.49318</norm>
+		<runtime>10.3012</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi03.feb">
+		<timesteps>400</timesteps>
+		<iters>1068</iters>
+		<nrhs>1764</nrhs>
+		<reforms>138</reforms>
+		<norm>0.49318</norm>
+		<runtime>4.16496</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi04.feb">
+		<timesteps>400</timesteps>
+		<iters>3248</iters>
+		<nrhs>6897</nrhs>
+		<reforms>3248</reforms>
+		<norm>0.49318</norm>
+		<runtime>58.9663</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi05.feb">
+		<timesteps>40</timesteps>
+		<iters>40</iters>
+		<nrhs>80</nrhs>
+		<reforms>40</reforms>
+		<norm>0.493181</norm>
+		<runtime>1.02243</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi06.feb">
+		<timesteps>20</timesteps>
+		<iters>72</iters>
+		<nrhs>92</nrhs>
+		<reforms>2</reforms>
+		<norm>91.0281</norm>
+		<runtime>58.397</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi07.feb">
+		<timesteps>20</timesteps>
+		<iters>72</iters>
+		<nrhs>92</nrhs>
+		<reforms>2</reforms>
+		<norm>91.0281</norm>
+		<runtime>58.4239</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi08.feb">
+		<timesteps>29</timesteps>
+		<iters>421</iters>
+		<nrhs>768</nrhs>
+		<reforms>20</reforms>
+		<norm>7.31621</norm>
+		<runtime>66.2914</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi09.feb">
+		<timesteps>30</timesteps>
+		<iters>303</iters>
+		<nrhs>541</nrhs>
+		<reforms>11</reforms>
+		<norm>1.25974</norm>
+		<runtime>46.1456</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi10.feb">
+		<timesteps>30</timesteps>
+		<iters>328</iters>
+		<nrhs>620</nrhs>
+		<reforms>12</reforms>
+		<norm>1.26171</norm>
+		<runtime>50.8283</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi11.feb">
+		<timesteps>50</timesteps>
+		<iters>110</iters>
+		<nrhs>160</nrhs>
+		<reforms>5</reforms>
+		<norm>48.0521</norm>
+		<runtime>14.0866</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi12.feb">
+		<timesteps>250</timesteps>
+		<iters>250</iters>
+		<nrhs>500</nrhs>
+		<reforms>250</reforms>
+		<norm>92.0322</norm>
+		<runtime>38.973</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi13.feb">
+		<timesteps>2</timesteps>
+		<iters>12</iters>
+		<nrhs>19</nrhs>
+		<reforms>1</reforms>
+		<norm>11.7854</norm>
+		<runtime>61.3975</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi14.feb">
+		<timesteps>20</timesteps>
+		<iters>59</iters>
+		<nrhs>89</nrhs>
+		<reforms>1</reforms>
+		<norm>27.0561</norm>
+		<runtime>8.47133</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi15.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>1</reforms>
+		<norm>27.0562</norm>
+		<runtime>2.50313</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi16.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>1</reforms>
+		<norm>65.9394</norm>
+		<runtime>33.063</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi17.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>1</reforms>
+		<norm>50.4767</norm>
+		<runtime>38.9018</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi18.feb">
+		<timesteps>11</timesteps>
+		<iters>42</iters>
+		<nrhs>69</nrhs>
+		<reforms>1</reforms>
+		<norm>50.4768</norm>
+		<runtime>50.8266</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi19.feb">
+		<timesteps>20</timesteps>
+		<iters>45</iters>
+		<nrhs>65</nrhs>
+		<reforms>2</reforms>
+		<norm>14.8794</norm>
+		<runtime>26.6352</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi20.feb">
+		<timesteps>158</timesteps>
+		<iters>772</iters>
+		<nrhs>1163</nrhs>
+		<reforms>16</reforms>
+		<norm>0.000109122</norm>
+		<runtime>60.4015</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi21.feb">
+		<timesteps>111</timesteps>
+		<iters>1060</iters>
+		<nrhs>1608</nrhs>
+		<reforms>36</reforms>
+		<norm>16.9951</norm>
+		<runtime>17.6255</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi22.feb">
+		<timesteps>70</timesteps>
+		<iters>146</iters>
+		<nrhs>220</nrhs>
+		<reforms>2</reforms>
+		<norm>0.0161837</norm>
+		<runtime>62.0834</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi23.feb">
+		<timesteps>100</timesteps>
+		<iters>119</iters>
+		<nrhs>219</nrhs>
+		<reforms>1</reforms>
+		<norm>5.40911</norm>
+		<runtime>5.6177</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi24.feb">
+		<timesteps>5</timesteps>
+		<iters>19</iters>
+		<nrhs>24</nrhs>
+		<reforms>19</reforms>
+		<norm>97.861</norm>
+		<runtime>48.6301</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bi25.feb">
+		<timesteps>100</timesteps>
+		<iters>416</iters>
+		<nrhs>529</nrhs>
+		<reforms>7</reforms>
+		<norm>3.61453</norm>
+		<runtime>15.6129</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp04.feb">
+		<timesteps>400</timesteps>
+		<iters>668</iters>
+		<nrhs>1068</nrhs>
+		<reforms>400</reforms>
+		<norm>0.49318</norm>
+		<runtime>0.947025</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp05.feb">
+		<timesteps>62</timesteps>
+		<iters>175</iters>
+		<nrhs>237</nrhs>
+		<reforms>175</reforms>
+		<norm>0.641174</norm>
+		<runtime>1.58107</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp07.feb">
+		<timesteps>4</timesteps>
+		<iters>17</iters>
+		<nrhs>27</nrhs>
+		<reforms>17</reforms>
+		<norm>75.6441</norm>
+		<runtime>27.4248</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp08.feb">
+		<timesteps>4</timesteps>
+		<iters>17</iters>
+		<nrhs>26</nrhs>
+		<reforms>17</reforms>
+		<norm>78.1857</norm>
+		<runtime>27.7831</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp09.feb">
+		<timesteps>4</timesteps>
+		<iters>17</iters>
+		<nrhs>21</nrhs>
+		<reforms>17</reforms>
+		<norm>84.7452</norm>
+		<runtime>27.5512</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp10.feb">
+		<timesteps>10</timesteps>
+		<iters>37</iters>
+		<nrhs>47</nrhs>
+		<reforms>37</reforms>
+		<norm>9.96476</norm>
+		<runtime>1.15875</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp11.feb">
+		<timesteps>27</timesteps>
+		<iters>72</iters>
+		<nrhs>99</nrhs>
+		<reforms>72</reforms>
+		<norm>1.09317</norm>
+		<runtime>0.408119</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp12.feb">
+		<timesteps>27</timesteps>
+		<iters>80</iters>
+		<nrhs>107</nrhs>
+		<reforms>80</reforms>
+		<norm>1.25672</norm>
+		<runtime>0.577751</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp13.feb">
+		<timesteps>27</timesteps>
+		<iters>70</iters>
+		<nrhs>97</nrhs>
+		<reforms>70</reforms>
+		<norm>1.1635</norm>
+		<runtime>0.37209</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp14.feb">
+		<timesteps>27</timesteps>
+		<iters>94</iters>
+		<nrhs>148</nrhs>
+		<reforms>94</reforms>
+		<norm>1.1441</norm>
+		<runtime>0.463086</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp15.feb">
+		<timesteps>82</timesteps>
+		<iters>227</iters>
+		<nrhs>325</nrhs>
+		<reforms>227</reforms>
+		<norm>3.18388</norm>
+		<runtime>1.58851</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp16.feb">
+		<timesteps>63</timesteps>
+		<iters>140</iters>
+		<nrhs>209</nrhs>
+		<reforms>140</reforms>
+		<norm>2.35761</norm>
+		<runtime>1.11562</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp17.feb">
+		<timesteps>36</timesteps>
+		<iters>157</iters>
+		<nrhs>204</nrhs>
+		<reforms>157</reforms>
+		<norm>12.5302</norm>
+		<runtime>27.924</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp18.feb">
+		<timesteps>400</timesteps>
+		<iters>837</iters>
+		<nrhs>1237</nrhs>
+		<reforms>400</reforms>
+		<norm>0.492334</norm>
+		<runtime>1.09373</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp19.feb">
+		<timesteps>62</timesteps>
+		<iters>172</iters>
+		<nrhs>234</nrhs>
+		<reforms>62</reforms>
+		<norm>57.6705</norm>
+		<runtime>16.9219</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp20.feb">
+		<timesteps>60</timesteps>
+		<iters>133</iters>
+		<nrhs>193</nrhs>
+		<reforms>133</reforms>
+		<norm>0.262213</norm>
+		<runtime>0.61574</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp21.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>30</reforms>
+		<norm>13.5993</norm>
+		<runtime>2.96561</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp22.feb">
+		<timesteps>62</timesteps>
+		<iters>176</iters>
+		<nrhs>238</nrhs>
+		<reforms>176</reforms>
+		<norm>2.6715</norm>
+		<runtime>1.25167</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp23.feb">
+		<timesteps>427</timesteps>
+		<iters>427</iters>
+		<nrhs>854</nrhs>
+		<reforms>427</reforms>
+		<norm>0.00714774</norm>
+		<runtime>2.93746</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp24.feb">
+		<timesteps>10</timesteps>
+		<iters>41</iters>
+		<nrhs>61</nrhs>
+		<reforms>41</reforms>
+		<norm>7.32969</norm>
+		<runtime>2.6138</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp25.feb">
+		<timesteps>403</timesteps>
+		<iters>716</iters>
+		<nrhs>1120</nrhs>
+		<reforms>716</reforms>
+		<norm>0.493167</norm>
+		<runtime>1.40834</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bp26.feb">
+		<timesteps>62</timesteps>
+		<iters>124</iters>
+		<nrhs>186</nrhs>
+		<reforms>62</reforms>
+		<norm>0.19081</norm>
+		<runtime>0.490359</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bs01.feb">
+		<timesteps>28</timesteps>
+		<iters>32</iters>
+		<nrhs>70</nrhs>
+		<reforms>32</reforms>
+		<norm>8.90403</norm>
+		<runtime>0.482104</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bs03.feb">
+		<timesteps>31</timesteps>
+		<iters>122</iters>
+		<nrhs>153</nrhs>
+		<reforms>122</reforms>
+		<norm>165.85</norm>
+		<runtime>62.2218</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bs04.feb">
+		<timesteps>103</timesteps>
+		<iters>156</iters>
+		<nrhs>259</nrhs>
+		<reforms>156</reforms>
+		<norm>0.145987</norm>
+		<runtime>16.2822</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bs05.feb">
+		<timesteps>70</timesteps>
+		<iters>183</iters>
+		<nrhs>254</nrhs>
+		<reforms>183</reforms>
+		<norm>53.2792</norm>
+		<runtime>3.1592</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bs06.feb">
+		<timesteps>62</timesteps>
+		<iters>179</iters>
+		<nrhs>321</nrhs>
+		<reforms>179</reforms>
+		<norm>13.0765</norm>
+		<runtime>3.0605</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bs07.feb">
+		<timesteps>164</timesteps>
+		<iters>312</iters>
+		<nrhs>568</nrhs>
+		<reforms>312</reforms>
+		<norm>12.8043</norm>
+		<runtime>5.58666</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bs08.feb">
+		<timesteps>72</timesteps>
+		<iters>144</iters>
+		<nrhs>371</nrhs>
+		<reforms>144</reforms>
+		<norm>5.93443</norm>
+		<runtime>1.42157</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bt01.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>10</reforms>
+		<norm>2.18511e-05</norm>
+		<runtime>0.185172</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bt02.feb">
+		<timesteps>10</timesteps>
+		<iters>40</iters>
+		<nrhs>50</nrhs>
+		<reforms>40</reforms>
+		<norm>8.1009</norm>
+		<runtime>0.195773</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bt03.feb">
+		<timesteps>5</timesteps>
+		<iters>20</iters>
+		<nrhs>25</nrhs>
+		<reforms>20</reforms>
+		<norm>8.73316</norm>
+		<runtime>0.185804</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bt04.feb">
+		<timesteps>3600</timesteps>
+		<iters>10256</iters>
+		<nrhs>13856</nrhs>
+		<reforms>10256</reforms>
+		<norm>3.8044</norm>
+		<runtime>8.91504</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/bt05.feb">
+		<timesteps>100</timesteps>
+		<iters>299</iters>
+		<nrhs>399</nrhs>
+		<reforms>299</reforms>
+		<norm>2.74077</norm>
+		<runtime>0.484468</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cf01.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>0</norm>
+		<runtime>0.481521</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cf02.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>0</norm>
+		<runtime>1.25827</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cf03.feb">
+		<timesteps>15</timesteps>
+		<iters>45</iters>
+		<nrhs>60</nrhs>
+		<reforms>45</reforms>
+		<norm>25.2055</norm>
+		<runtime>22.9378</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cf04.feb">
+		<timesteps>15</timesteps>
+		<iters>50</iters>
+		<nrhs>65</nrhs>
+		<reforms>50</reforms>
+		<norm>25.4608</norm>
+		<runtime>38.2645</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cf05.feb">
+		<timesteps>15</timesteps>
+		<iters>46</iters>
+		<nrhs>61</nrhs>
+		<reforms>46</reforms>
+		<norm>25.5625</norm>
+		<runtime>21.8719</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cf06.feb">
+		<timesteps>15</timesteps>
+		<iters>53</iters>
+		<nrhs>68</nrhs>
+		<reforms>53</reforms>
+		<norm>25.2046</norm>
+		<runtime>41.0118</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cf07.feb">
+		<timesteps>15</timesteps>
+		<iters>46</iters>
+		<nrhs>61</nrhs>
+		<reforms>46</reforms>
+		<norm>25.4345</norm>
+		<runtime>7.46685</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cf08.feb">
+		<timesteps>15</timesteps>
+		<iters>46</iters>
+		<nrhs>61</nrhs>
+		<reforms>46</reforms>
+		<norm>25.2723</norm>
+		<runtime>5.67971</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cf09.feb">
+		<timesteps>22</timesteps>
+		<iters>66</iters>
+		<nrhs>95</nrhs>
+		<reforms>66</reforms>
+		<norm>25.5778</norm>
+		<runtime>48.4861</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cf10.feb">
+		<timesteps>24</timesteps>
+		<iters>68</iters>
+		<nrhs>110</nrhs>
+		<reforms>68</reforms>
+		<norm>25.5745</norm>
+		<runtime>52.0226</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cg01.feb">
+		<timesteps>10</timesteps>
+		<iters>20534</iters>
+		<nrhs>20861</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>8.80334</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch01.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>2.67497</norm>
+		<runtime>0.317865</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch02.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>11.1464</norm>
+		<runtime>19.693</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch03.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>9.36544</norm>
+		<runtime>2.1385</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch04.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>7.52348</norm>
+		<runtime>1.88337</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch05.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>115.042</norm>
+		<runtime>0.935404</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch06.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>12.3238</norm>
+		<runtime>2.69907</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch07.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>4.61505</norm>
+		<runtime>2.65675</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch08.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>3.19412</norm>
+		<runtime>0.2221</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch09.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>3.16885</norm>
+		<runtime>0.226976</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch10.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>3.2053</norm>
+		<runtime>0.250942</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch11.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>3.17676</norm>
+		<runtime>0.254503</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch12.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>13.7163</norm>
+		<runtime>9.71982</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch13.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>15.3322</norm>
+		<runtime>10.2471</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch14.feb">
+		<timesteps>100</timesteps>
+		<iters>164</iters>
+		<nrhs>264</nrhs>
+		<reforms>100</reforms>
+		<norm>7.75099</norm>
+		<runtime>7.5289</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch15.feb">
+		<timesteps>100</timesteps>
+		<iters>164</iters>
+		<nrhs>264</nrhs>
+		<reforms>100</reforms>
+		<norm>7.73277</norm>
+		<runtime>7.69482</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch16.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>20.6759</norm>
+		<runtime>8.24567</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch17.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>20.6755</norm>
+		<runtime>8.30316</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch18.feb">
+		<timesteps>88</timesteps>
+		<iters>88</iters>
+		<nrhs>176</nrhs>
+		<reforms>88</reforms>
+		<norm>0</norm>
+		<runtime>0.970745</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch19.feb">
+		<timesteps>88</timesteps>
+		<iters>88</iters>
+		<nrhs>176</nrhs>
+		<reforms>88</reforms>
+		<norm>0</norm>
+		<runtime>1.0457</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch20.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>0.00111353</norm>
+		<runtime>0.205869</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch21.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>0</norm>
+		<runtime>0.885038</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch22.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>1.91423</norm>
+		<runtime>0.847351</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch23.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>1.76769</norm>
+		<runtime>0.319853</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch24.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>6.32424</norm>
+		<runtime>0.324032</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch25.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>8.94405</norm>
+		<runtime>0.342544</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch26.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>5.93191</norm>
+		<runtime>0.321372</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch27.feb">
+		<timesteps>210</timesteps>
+		<iters>210</iters>
+		<nrhs>420</nrhs>
+		<reforms>210</reforms>
+		<norm>4.09868e-09</norm>
+		<runtime>15.3933</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch28.feb">
+		<timesteps>100</timesteps>
+		<iters>150</iters>
+		<nrhs>250</nrhs>
+		<reforms>100</reforms>
+		<norm>0.578258</norm>
+		<runtime>7.8101</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch29.feb">
+		<timesteps>80</timesteps>
+		<iters>80</iters>
+		<nrhs>160</nrhs>
+		<reforms>80</reforms>
+		<norm>1.85317e-07</norm>
+		<runtime>9.60768</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ch30.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>0.106468</norm>
+		<runtime>0.37708</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co01.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>10</reforms>
+		<norm>0.282847</norm>
+		<runtime>0.194149</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co02.feb">
+		<timesteps>6</timesteps>
+		<iters>31</iters>
+		<nrhs>44</nrhs>
+		<reforms>7</reforms>
+		<norm>1.41293</norm>
+		<runtime>0.317219</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co04.feb">
+		<timesteps>40</timesteps>
+		<iters>334</iters>
+		<nrhs>425</nrhs>
+		<reforms>46</reforms>
+		<norm>10.8962</norm>
+		<runtime>6.27869</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co07.feb">
+		<timesteps>40</timesteps>
+		<iters>182</iters>
+		<nrhs>307</nrhs>
+		<reforms>182</reforms>
+		<norm>70.9566</norm>
+		<runtime>22.8076</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co08.feb">
+		<timesteps>12</timesteps>
+		<iters>105</iters>
+		<nrhs>190</nrhs>
+		<reforms>18</reforms>
+		<norm>1.73901e-08</norm>
+		<runtime>0.307369</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co09.feb">
+		<timesteps>11</timesteps>
+		<iters>71</iters>
+		<nrhs>118</nrhs>
+		<reforms>13</reforms>
+		<norm>63.1608</norm>
+		<runtime>1.61655</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co10.feb">
+		<timesteps>10</timesteps>
+		<iters>48</iters>
+		<nrhs>74</nrhs>
+		<reforms>10</reforms>
+		<norm>66.5802</norm>
+		<runtime>1.39031</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co11.feb">
+		<timesteps>35</timesteps>
+		<iters>402</iters>
+		<nrhs>532</nrhs>
+		<reforms>58</reforms>
+		<norm>5.75277e-14</norm>
+		<runtime>2.56538</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co12.feb">
+		<timesteps>35</timesteps>
+		<iters>402</iters>
+		<nrhs>532</nrhs>
+		<reforms>58</reforms>
+		<norm>5.75277e-14</norm>
+		<runtime>2.53955</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co13.feb">
+		<timesteps>51</timesteps>
+		<iters>204</iters>
+		<nrhs>301</nrhs>
+		<reforms>52</reforms>
+		<norm>148.47</norm>
+		<runtime>15.3122</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co15.feb">
+		<timesteps>51</timesteps>
+		<iters>389</iters>
+		<nrhs>554</nrhs>
+		<reforms>56</reforms>
+		<norm>149.809</norm>
+		<runtime>20.2738</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co16.feb">
+		<timesteps>50</timesteps>
+		<iters>497</iters>
+		<nrhs>763</nrhs>
+		<reforms>65</reforms>
+		<norm>0.462718</norm>
+		<runtime>0.276355</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co17.feb">
+		<timesteps>50</timesteps>
+		<iters>177</iters>
+		<nrhs>227</nrhs>
+		<reforms>50</reforms>
+		<norm>39.1127</norm>
+		<runtime>1.1892</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co18.feb">
+		<timesteps>100</timesteps>
+		<iters>1179</iters>
+		<nrhs>1809</nrhs>
+		<reforms>110</reforms>
+		<norm>5.78902</norm>
+		<runtime>0.386846</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co19.feb">
+		<timesteps>75</timesteps>
+		<iters>475</iters>
+		<nrhs>792</nrhs>
+		<reforms>75</reforms>
+		<norm>28.1272</norm>
+		<runtime>3.76433</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co20.feb">
+		<timesteps>52</timesteps>
+		<iters>569</iters>
+		<nrhs>854</nrhs>
+		<reforms>77</reforms>
+		<norm>149.407</norm>
+		<runtime>30.1108</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co21.feb">
+		<timesteps>54</timesteps>
+		<iters>518</iters>
+		<nrhs>721</nrhs>
+		<reforms>60</reforms>
+		<norm>71.7996</norm>
+		<runtime>21.5446</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co22.feb">
+		<timesteps>10</timesteps>
+		<iters>128</iters>
+		<nrhs>173</nrhs>
+		<reforms>14</reforms>
+		<norm>23.83</norm>
+		<runtime>3.87842</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co26.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>4.91656</norm>
+		<runtime>0.224483</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co27.feb">
+		<timesteps>24</timesteps>
+		<iters>133</iters>
+		<nrhs>159</nrhs>
+		<reforms>24</reforms>
+		<norm>4739.72</norm>
+		<runtime>2.87415</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co28.feb">
+		<timesteps>52</timesteps>
+		<iters>267</iters>
+		<nrhs>372</nrhs>
+		<reforms>267</reforms>
+		<norm>15.5595</norm>
+		<runtime>32.2326</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co29.feb">
+		<timesteps>101</timesteps>
+		<iters>411</iters>
+		<nrhs>533</nrhs>
+		<reforms>411</reforms>
+		<norm>10.928</norm>
+		<runtime>11.8674</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co30.feb">
+		<timesteps>50</timesteps>
+		<iters>381</iters>
+		<nrhs>431</nrhs>
+		<reforms>59</reforms>
+		<norm>4.73223</norm>
+		<runtime>21.6179</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co31.feb">
+		<timesteps>24</timesteps>
+		<iters>185</iters>
+		<nrhs>257</nrhs>
+		<reforms>185</reforms>
+		<norm>35.5978</norm>
+		<runtime>1.42754</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co32.feb">
+		<timesteps>20</timesteps>
+		<iters>40</iters>
+		<nrhs>60</nrhs>
+		<reforms>40</reforms>
+		<norm>4.80814</norm>
+		<runtime>0.6489</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co34.feb">
+		<timesteps>20</timesteps>
+		<iters>42</iters>
+		<nrhs>62</nrhs>
+		<reforms>42</reforms>
+		<norm>2.60888</norm>
+		<runtime>3.19277</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co35.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>30</reforms>
+		<norm>6.7802</norm>
+		<runtime>0.692612</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co36.feb">
+		<timesteps>14</timesteps>
+		<iters>145</iters>
+		<nrhs>182</nrhs>
+		<reforms>18</reforms>
+		<norm>2.01168</norm>
+		<runtime>0.799241</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co37.feb">
+		<timesteps>30</timesteps>
+		<iters>345</iters>
+		<nrhs>428</nrhs>
+		<reforms>49</reforms>
+		<norm>0.574291</norm>
+		<runtime>4.63579</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co38.feb">
+		<timesteps>14</timesteps>
+		<iters>84</iters>
+		<nrhs>115</nrhs>
+		<reforms>84</reforms>
+		<norm>18.2542</norm>
+		<runtime>12.2993</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co39.feb">
+		<timesteps>15</timesteps>
+		<iters>52</iters>
+		<nrhs>67</nrhs>
+		<reforms>52</reforms>
+		<norm>4.67825</norm>
+		<runtime>1.94855</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co40.feb">
+		<timesteps>10</timesteps>
+		<iters>48</iters>
+		<nrhs>62</nrhs>
+		<reforms>48</reforms>
+		<norm>4.92954</norm>
+		<runtime>9.00026</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co41.feb">
+		<timesteps>10</timesteps>
+		<iters>46</iters>
+		<nrhs>59</nrhs>
+		<reforms>46</reforms>
+		<norm>27.5413</norm>
+		<runtime>2.42488</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co42.feb">
+		<timesteps>27</timesteps>
+		<iters>241</iters>
+		<nrhs>286</nrhs>
+		<reforms>32</reforms>
+		<norm>46.9782</norm>
+		<runtime>1.38507</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co43.feb">
+		<timesteps>67</timesteps>
+		<iters>324</iters>
+		<nrhs>489</nrhs>
+		<reforms>324</reforms>
+		<norm>2781.19</norm>
+		<runtime>19.4828</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co44.feb">
+		<timesteps>50</timesteps>
+		<iters>382</iters>
+		<nrhs>527</nrhs>
+		<reforms>56</reforms>
+		<norm>0.452989</norm>
+		<runtime>0.27604</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co45.feb">
+		<timesteps>50</timesteps>
+		<iters>572</iters>
+		<nrhs>759</nrhs>
+		<reforms>90</reforms>
+		<norm>39.452</norm>
+		<runtime>2.84487</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co46.feb">
+		<timesteps>100</timesteps>
+		<iters>852</iters>
+		<nrhs>957</nrhs>
+		<reforms>101</reforms>
+		<norm>5.80189</norm>
+		<runtime>0.550256</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co47.feb">
+		<timesteps>50</timesteps>
+		<iters>243</iters>
+		<nrhs>346</nrhs>
+		<reforms>51</reforms>
+		<norm>149.523</norm>
+		<runtime>14.9715</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co48.feb">
+		<timesteps>40</timesteps>
+		<iters>543</iters>
+		<nrhs>763</nrhs>
+		<reforms>54</reforms>
+		<norm>71.723</norm>
+		<runtime>22.215</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co49.feb">
+		<timesteps>7</timesteps>
+		<iters>65</iters>
+		<nrhs>106</nrhs>
+		<reforms>65</reforms>
+		<norm>10924.7</norm>
+		<runtime>78.8724</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co50.feb">
+		<timesteps>102</timesteps>
+		<iters>376</iters>
+		<nrhs>517</nrhs>
+		<reforms>376</reforms>
+		<norm>6.28313</norm>
+		<runtime>7.13249</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co51.feb">
+		<timesteps>56</timesteps>
+		<iters>174</iters>
+		<nrhs>233</nrhs>
+		<reforms>174</reforms>
+		<norm>9.83595</norm>
+		<runtime>30.7635</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co52.feb">
+		<timesteps>21</timesteps>
+		<iters>114</iters>
+		<nrhs>145</nrhs>
+		<reforms>22</reforms>
+		<norm>45.6109</norm>
+		<runtime>9.33543</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co53.feb">
+		<timesteps>21</timesteps>
+		<iters>114</iters>
+		<nrhs>145</nrhs>
+		<reforms>22</reforms>
+		<norm>40.4777</norm>
+		<runtime>9.54682</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co54.feb">
+		<timesteps>40</timesteps>
+		<iters>319</iters>
+		<nrhs>369</nrhs>
+		<reforms>319</reforms>
+		<norm>1.88455</norm>
+		<runtime>6.22679</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co55.feb">
+		<timesteps>20</timesteps>
+		<iters>167</iters>
+		<nrhs>208</nrhs>
+		<reforms>167</reforms>
+		<norm>1.34867</norm>
+		<runtime>50.7821</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co56.feb">
+		<timesteps>50</timesteps>
+		<iters>424</iters>
+		<nrhs>483</nrhs>
+		<reforms>424</reforms>
+		<norm>12.8015</norm>
+		<runtime>43.708</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co57.feb">
+		<timesteps>50</timesteps>
+		<iters>381</iters>
+		<nrhs>442</nrhs>
+		<reforms>381</reforms>
+		<norm>92.0245</norm>
+		<runtime>43.2362</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co58.feb">
+		<timesteps>50</timesteps>
+		<iters>428</iters>
+		<nrhs>506</nrhs>
+		<reforms>428</reforms>
+		<norm>92.717</norm>
+		<runtime>56.279</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co59.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>11.0842</norm>
+		<runtime>0.458267</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co60.feb">
+		<timesteps>10</timesteps>
+		<iters>62</iters>
+		<nrhs>88</nrhs>
+		<reforms>10</reforms>
+		<norm>10.9437</norm>
+		<runtime>0.526664</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co61.feb">
+		<timesteps>10</timesteps>
+		<iters>71</iters>
+		<nrhs>148</nrhs>
+		<reforms>10</reforms>
+		<norm>1.40202</norm>
+		<runtime>0.205737</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/co62.feb">
+		<timesteps>20</timesteps>
+		<iters>85</iters>
+		<nrhs>105</nrhs>
+		<reforms>85</reforms>
+		<norm>1.23962</norm>
+		<runtime>0.25056</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cr01.feb">
+		<timesteps>45</timesteps>
+		<iters>176</iters>
+		<nrhs>354</nrhs>
+		<reforms>176</reforms>
+		<norm>1.93539e+07</norm>
+		<runtime>6.48512</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cr02.feb">
+		<timesteps>200</timesteps>
+		<iters>400</iters>
+		<nrhs>1598</nrhs>
+		<reforms>400</reforms>
+		<norm>0.158288</norm>
+		<runtime>17.9223</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cr03.feb">
+		<timesteps>303</timesteps>
+		<iters>553</iters>
+		<nrhs>856</nrhs>
+		<reforms>553</reforms>
+		<norm>9.71735</norm>
+		<runtime>2.2313</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cr04.feb">
+		<timesteps>50</timesteps>
+		<iters>277</iters>
+		<nrhs>327</nrhs>
+		<reforms>277</reforms>
+		<norm>7.24174e+06</norm>
+		<runtime>34.3822</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/cr05.feb">
+		<timesteps>305</timesteps>
+		<iters>305</iters>
+		<nrhs>610</nrhs>
+		<reforms>305</reforms>
+		<norm>0.00422969</norm>
+		<runtime>2.37798</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/di01.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>1.94423</norm>
+		<runtime>0.173872</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/di02.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>3.93956</norm>
+		<runtime>0.196757</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/di03.feb">
+		<timesteps>50</timesteps>
+		<iters>192</iters>
+		<nrhs>259</nrhs>
+		<reforms>52</reforms>
+		<norm>31.728</norm>
+		<runtime>0.81102</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/di04.feb">
+		<timesteps>10</timesteps>
+		<iters>110</iters>
+		<nrhs>154</nrhs>
+		<reforms>15</reforms>
+		<norm>10.8125</norm>
+		<runtime>0.799532</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/di05.feb">
+		<timesteps>20</timesteps>
+		<iters>40</iters>
+		<nrhs>60</nrhs>
+		<reforms>20</reforms>
+		<norm>0.0235027</norm>
+		<runtime>0.241081</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm01.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>200</reforms>
+		<norm>0.338917</norm>
+		<runtime>0.261088</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm02.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>200</reforms>
+		<norm>0.338917</norm>
+		<runtime>0.302493</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm03.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>200</reforms>
+		<norm>0.338917</norm>
+		<runtime>0.279103</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm04.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>200</reforms>
+		<norm>0.338917</norm>
+		<runtime>0.279689</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm05.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>200</reforms>
+		<norm>0.338917</norm>
+		<runtime>0.368647</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm06.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>200</reforms>
+		<norm>0.338917</norm>
+		<runtime>0.264913</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm07.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>200</reforms>
+		<norm>0.338917</norm>
+		<runtime>0.269647</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm08.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>200</reforms>
+		<norm>0.338917</norm>
+		<runtime>0.278306</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm09.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>200</reforms>
+		<norm>0.338917</norm>
+		<runtime>0.26348</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm10.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>200</reforms>
+		<norm>0.338917</norm>
+		<runtime>0.284927</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm11.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>200</reforms>
+		<norm>0.338917</norm>
+		<runtime>0.256554</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm12.feb">
+		<timesteps>100</timesteps>
+		<iters>299</iters>
+		<nrhs>399</nrhs>
+		<reforms>299</reforms>
+		<norm>0.519022</norm>
+		<runtime>0.303459</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm13.feb">
+		<timesteps>100</timesteps>
+		<iters>300</iters>
+		<nrhs>400</nrhs>
+		<reforms>300</reforms>
+		<norm>0.51901</norm>
+		<runtime>0.311334</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm14.feb">
+		<timesteps>100</timesteps>
+		<iters>300</iters>
+		<nrhs>400</nrhs>
+		<reforms>300</reforms>
+		<norm>0.519022</norm>
+		<runtime>0.32096</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm15.feb">
+		<timesteps>100</timesteps>
+		<iters>300</iters>
+		<nrhs>400</nrhs>
+		<reforms>300</reforms>
+		<norm>0.519022</norm>
+		<runtime>0.302622</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm16.feb">
+		<timesteps>100</timesteps>
+		<iters>300</iters>
+		<nrhs>400</nrhs>
+		<reforms>300</reforms>
+		<norm>0.519022</norm>
+		<runtime>0.304228</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dm17.feb">
+		<timesteps>50</timesteps>
+		<iters>156</iters>
+		<nrhs>206</nrhs>
+		<reforms>50</reforms>
+		<norm>7.95957</norm>
+		<runtime>13.6496</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy01.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>1.41421</norm>
+		<runtime>0.180911</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy02.feb">
+		<timesteps>168</timesteps>
+		<iters>491</iters>
+		<nrhs>659</nrhs>
+		<reforms>168</reforms>
+		<norm>0.483625</norm>
+		<runtime>3.05002</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy03.feb">
+		<timesteps>40</timesteps>
+		<iters>167</iters>
+		<nrhs>252</nrhs>
+		<reforms>43</reforms>
+		<norm>4.01521</norm>
+		<runtime>28.3179</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy04.feb">
+		<timesteps>55</timesteps>
+		<iters>296</iters>
+		<nrhs>448</nrhs>
+		<reforms>65</reforms>
+		<norm>124.709</norm>
+		<runtime>27.7429</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy05.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>0.5</norm>
+		<runtime>0.192993</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy07.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>100</reforms>
+		<norm>3.60041</norm>
+		<runtime>0.723242</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy09.feb">
+		<timesteps>40</timesteps>
+		<iters>165</iters>
+		<nrhs>247</nrhs>
+		<reforms>41</reforms>
+		<norm>149.201</norm>
+		<runtime>39.7156</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy10.feb">
+		<timesteps>80</timesteps>
+		<iters>160</iters>
+		<nrhs>240</nrhs>
+		<reforms>160</reforms>
+		<norm>0.0622648</norm>
+		<runtime>0.253467</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy11.feb">
+		<timesteps>80</timesteps>
+		<iters>160</iters>
+		<nrhs>240</nrhs>
+		<reforms>160</reforms>
+		<norm>0.187507</norm>
+		<runtime>0.24585</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy12.feb">
+		<timesteps>80</timesteps>
+		<iters>212</iters>
+		<nrhs>292</nrhs>
+		<reforms>212</reforms>
+		<norm>0.0207444</norm>
+		<runtime>0.274138</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy13.feb">
+		<timesteps>80</timesteps>
+		<iters>160</iters>
+		<nrhs>240</nrhs>
+		<reforms>160</reforms>
+		<norm>0.062265</norm>
+		<runtime>0.237995</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy14.feb">
+		<timesteps>80</timesteps>
+		<iters>160</iters>
+		<nrhs>240</nrhs>
+		<reforms>160</reforms>
+		<norm>0.187507</norm>
+		<runtime>0.238462</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy15.feb">
+		<timesteps>80</timesteps>
+		<iters>240</iters>
+		<nrhs>320</nrhs>
+		<reforms>240</reforms>
+		<norm>0.0204873</norm>
+		<runtime>0.251581</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy16.feb">
+		<timesteps>100</timesteps>
+		<iters>276</iters>
+		<nrhs>376</nrhs>
+		<reforms>100</reforms>
+		<norm>0.063896</norm>
+		<runtime>0.214457</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/dy17.feb">
+		<timesteps>1000</timesteps>
+		<iters>3208</iters>
+		<nrhs>4208</nrhs>
+		<reforms>1000</reforms>
+		<norm>1.93707</norm>
+		<runtime>0.75544</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ex01.feb">
+		<timesteps>1000</timesteps>
+		<iters>1000</iters>
+		<nrhs>1000</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>1.49385</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ex02.feb">
+		<timesteps>500</timesteps>
+		<iters>500</iters>
+		<nrhs>500</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>20.9019</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fc01.feb">
+		<timesteps>103</timesteps>
+		<iters>156</iters>
+		<nrhs>464</nrhs>
+		<reforms>103</reforms>
+		<norm>8.92028</norm>
+		<runtime>1.18114</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fc02.feb">
+		<timesteps>133</timesteps>
+		<iters>190</iters>
+		<nrhs>573</nrhs>
+		<reforms>133</reforms>
+		<norm>2.37411</norm>
+		<runtime>1.51649</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fc03.feb">
+		<timesteps>45</timesteps>
+		<iters>46</iters>
+		<nrhs>91</nrhs>
+		<reforms>46</reforms>
+		<norm>0.921325</norm>
+		<runtime>1.19312</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fc04.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>530</nrhs>
+		<reforms>100</reforms>
+		<norm>28.3512</norm>
+		<runtime>13.2546</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fc05.feb">
+		<timesteps>30</timesteps>
+		<iters>30</iters>
+		<nrhs>186</nrhs>
+		<reforms>30</reforms>
+		<norm>44.7927</norm>
+		<runtime>30.7765</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fc06.feb">
+		<timesteps>40</timesteps>
+		<iters>40</iters>
+		<nrhs>315</nrhs>
+		<reforms>41</reforms>
+		<norm>475.725</norm>
+		<runtime>49.4251</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fc07.feb">
+		<timesteps>2</timesteps>
+		<iters>5</iters>
+		<nrhs>16</nrhs>
+		<reforms>5</reforms>
+		<norm>16.2199</norm>
+		<runtime>61.5457</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fc09.feb">
+		<timesteps>36</timesteps>
+		<iters>72</iters>
+		<nrhs>108</nrhs>
+		<reforms>72</reforms>
+		<norm>14.9654</norm>
+		<runtime>39.5731</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fc10.feb">
+		<timesteps>36</timesteps>
+		<iters>102</iters>
+		<nrhs>138</nrhs>
+		<reforms>102</reforms>
+		<norm>138.002</norm>
+		<runtime>60.2796</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi01.feb">
+		<timesteps>10</timesteps>
+		<iters>38</iters>
+		<nrhs>48</nrhs>
+		<reforms>10</reforms>
+		<norm>4.26038</norm>
+		<runtime>0.192158</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi02.feb">
+		<timesteps>10</timesteps>
+		<iters>55</iters>
+		<nrhs>65</nrhs>
+		<reforms>10</reforms>
+		<norm>0.836223</norm>
+		<runtime>0.192479</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi03.feb">
+		<timesteps>50</timesteps>
+		<iters>494</iters>
+		<nrhs>594</nrhs>
+		<reforms>51</reforms>
+		<norm>1.10904</norm>
+		<runtime>0.254722</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi04.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>4.53263</norm>
+		<runtime>1.96443</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi05.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>4.55745</norm>
+		<runtime>2.16105</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi06.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>4.53416</norm>
+		<runtime>2.05686</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi07.feb">
+		<timesteps>10</timesteps>
+		<iters>32</iters>
+		<nrhs>42</nrhs>
+		<reforms>10</reforms>
+		<norm>4.55593</norm>
+		<runtime>2.03367</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi08.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>4.53263</norm>
+		<runtime>1.98482</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi09.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>4.55745</norm>
+		<runtime>2.39278</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi10.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>4.51943</norm>
+		<runtime>2.1873</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi11.feb">
+		<timesteps>10</timesteps>
+		<iters>41</iters>
+		<nrhs>51</nrhs>
+		<reforms>10</reforms>
+		<norm>4.52684</norm>
+		<runtime>2.35812</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi12.feb">
+		<timesteps>10</timesteps>
+		<iters>40</iters>
+		<nrhs>51</nrhs>
+		<reforms>10</reforms>
+		<norm>4.21246</norm>
+		<runtime>5.03947</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi13.feb">
+		<timesteps>11</timesteps>
+		<iters>55</iters>
+		<nrhs>84</nrhs>
+		<reforms>12</reforms>
+		<norm>11.2728</norm>
+		<runtime>8.17026</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi14.feb">
+		<timesteps>15</timesteps>
+		<iters>102</iters>
+		<nrhs>138</nrhs>
+		<reforms>18</reforms>
+		<norm>17.8947</norm>
+		<runtime>12.398</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi15.feb">
+		<timesteps>10</timesteps>
+		<iters>35</iters>
+		<nrhs>45</nrhs>
+		<reforms>10</reforms>
+		<norm>4.58254</norm>
+		<runtime>4.90373</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fi16.feb">
+		<timesteps>18</timesteps>
+		<iters>161</iters>
+		<nrhs>286</nrhs>
+		<reforms>26</reforms>
+		<norm>6.71708</norm>
+		<runtime>39.1722</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl01.feb">
+		<timesteps>25</timesteps>
+		<iters>28</iters>
+		<nrhs>53</nrhs>
+		<reforms>28</reforms>
+		<norm>79183.3</norm>
+		<runtime>0.730578</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl02.feb">
+		<timesteps>25</timesteps>
+		<iters>30</iters>
+		<nrhs>55</nrhs>
+		<reforms>30</reforms>
+		<norm>79183.3</norm>
+		<runtime>0.761017</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl03.feb">
+		<timesteps>25</timesteps>
+		<iters>30</iters>
+		<nrhs>55</nrhs>
+		<reforms>30</reforms>
+		<norm>79183.3</norm>
+		<runtime>0.756838</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl04.feb">
+		<timesteps>25</timesteps>
+		<iters>30</iters>
+		<nrhs>55</nrhs>
+		<reforms>30</reforms>
+		<norm>79183.3</norm>
+		<runtime>0.805242</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl05.feb">
+		<timesteps>25</timesteps>
+		<iters>30</iters>
+		<nrhs>55</nrhs>
+		<reforms>30</reforms>
+		<norm>79183.3</norm>
+		<runtime>0.796723</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl06.feb">
+		<timesteps>25</timesteps>
+		<iters>68</iters>
+		<nrhs>93</nrhs>
+		<reforms>68</reforms>
+		<norm>91730.9</norm>
+		<runtime>1.57961</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl07.feb">
+		<timesteps>1</timesteps>
+		<iters>3</iters>
+		<nrhs>5</nrhs>
+		<reforms>3</reforms>
+		<norm>314.421</norm>
+		<runtime>0.325751</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl08.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>2</reforms>
+		<norm>12.889</norm>
+		<runtime>0.798691</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl09.feb">
+		<timesteps>1</timesteps>
+		<iters>2</iters>
+		<nrhs>7</nrhs>
+		<reforms>1</reforms>
+		<norm>395.5</norm>
+		<runtime>0.638659</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl10.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>31</nrhs>
+		<reforms>1</reforms>
+		<norm>184.315</norm>
+		<runtime>0.844906</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl11.feb">
+		<timesteps>50</timesteps>
+		<iters>108</iters>
+		<nrhs>158</nrhs>
+		<reforms>108</reforms>
+		<norm>48.0521</norm>
+		<runtime>15.8457</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl12.feb">
+		<timesteps>50</timesteps>
+		<iters>109</iters>
+		<nrhs>159</nrhs>
+		<reforms>5</reforms>
+		<norm>48.0521</norm>
+		<runtime>3.39364</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl13.feb">
+		<timesteps>2</timesteps>
+		<iters>4</iters>
+		<nrhs>6</nrhs>
+		<reforms>4</reforms>
+		<norm>74.5558</norm>
+		<runtime>1.99068</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl14.feb">
+		<timesteps>1</timesteps>
+		<iters>3</iters>
+		<nrhs>4</nrhs>
+		<reforms>1</reforms>
+		<norm>33.67</norm>
+		<runtime>0.710206</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl15.feb">
+		<timesteps>400</timesteps>
+		<iters>1787</iters>
+		<nrhs>2189</nrhs>
+		<reforms>28</reforms>
+		<norm>42.1257</norm>
+		<runtime>63.6538</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl16.feb">
+		<timesteps>500</timesteps>
+		<iters>1218</iters>
+		<nrhs>1720</nrhs>
+		<reforms>15</reforms>
+		<norm>41.0494</norm>
+		<runtime>48.3021</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl17.feb">
+		<timesteps>200</timesteps>
+		<iters>1017</iters>
+		<nrhs>1225</nrhs>
+		<reforms>17</reforms>
+		<norm>49.8692</norm>
+		<runtime>52.4915</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl18.feb">
+		<timesteps>200</timesteps>
+		<iters>1133</iters>
+		<nrhs>1337</nrhs>
+		<reforms>19</reforms>
+		<norm>51.4373</norm>
+		<runtime>57.6665</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl19.feb">
+		<timesteps>50</timesteps>
+		<iters>373</iters>
+		<nrhs>435</nrhs>
+		<reforms>7</reforms>
+		<norm>699.976</norm>
+		<runtime>25.9225</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl20.feb">
+		<timesteps>150</timesteps>
+		<iters>560</iters>
+		<nrhs>712</nrhs>
+		<reforms>9</reforms>
+		<norm>69.8247</norm>
+		<runtime>61.8869</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl21.feb">
+		<timesteps>50</timesteps>
+		<iters>154</iters>
+		<nrhs>225</nrhs>
+		<reforms>3</reforms>
+		<norm>57.5256</norm>
+		<runtime>38.621</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl22.feb">
+		<timesteps>50</timesteps>
+		<iters>151</iters>
+		<nrhs>201</nrhs>
+		<reforms>3</reforms>
+		<norm>4.66739</norm>
+		<runtime>28.8062</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl23.feb">
+		<timesteps>50</timesteps>
+		<iters>156</iters>
+		<nrhs>227</nrhs>
+		<reforms>3</reforms>
+		<norm>57.5256</norm>
+		<runtime>40.167</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl24.feb">
+		<timesteps>50</timesteps>
+		<iters>261</iters>
+		<nrhs>361</nrhs>
+		<reforms>5</reforms>
+		<norm>58.0874</norm>
+		<runtime>62.438</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl25.feb">
+		<timesteps>50</timesteps>
+		<iters>154</iters>
+		<nrhs>208</nrhs>
+		<reforms>3</reforms>
+		<norm>58.5069</norm>
+		<runtime>35.5986</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl26.feb">
+		<timesteps>50</timesteps>
+		<iters>192</iters>
+		<nrhs>274</nrhs>
+		<reforms>3</reforms>
+		<norm>57.3808</norm>
+		<runtime>46.2993</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl27.feb">
+		<timesteps>1</timesteps>
+		<iters>2</iters>
+		<nrhs>3</nrhs>
+		<reforms>1</reforms>
+		<norm>448.496</norm>
+		<runtime>4.3205</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl28.feb">
+		<timesteps>58</timesteps>
+		<iters>222</iters>
+		<nrhs>284</nrhs>
+		<reforms>4</reforms>
+		<norm>32.5972</norm>
+		<runtime>35.6315</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl29.feb">
+		<timesteps>58</timesteps>
+		<iters>312</iters>
+		<nrhs>426</nrhs>
+		<reforms>6</reforms>
+		<norm>19.485</norm>
+		<runtime>43.8517</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl30.feb">
+		<timesteps>58</timesteps>
+		<iters>312</iters>
+		<nrhs>426</nrhs>
+		<reforms>6</reforms>
+		<norm>19.485</norm>
+		<runtime>43.4861</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl31.feb">
+		<timesteps>58</timesteps>
+		<iters>258</iters>
+		<nrhs>327</nrhs>
+		<reforms>5</reforms>
+		<norm>25.8194</norm>
+		<runtime>46.3369</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl32.feb">
+		<timesteps>52</timesteps>
+		<iters>131</iters>
+		<nrhs>183</nrhs>
+		<reforms>52</reforms>
+		<norm>32.5972</norm>
+		<runtime>62.518</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl33.feb">
+		<timesteps>20</timesteps>
+		<iters>102</iters>
+		<nrhs>122</nrhs>
+		<reforms>2</reforms>
+		<norm>16.3834</norm>
+		<runtime>52.1506</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl34.feb">
+		<timesteps>5</timesteps>
+		<iters>97</iters>
+		<nrhs>189</nrhs>
+		<reforms>2</reforms>
+		<norm>17.6141</norm>
+		<runtime>50.638</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl35.feb">
+		<timesteps>2</timesteps>
+		<iters>6</iters>
+		<nrhs>8</nrhs>
+		<reforms>6</reforms>
+		<norm>28.3996</norm>
+		<runtime>37.2363</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl36.feb">
+		<timesteps>2</timesteps>
+		<iters>16</iters>
+		<nrhs>32</nrhs>
+		<reforms>1</reforms>
+		<norm>11.6986</norm>
+		<runtime>43.1867</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl37.feb">
+		<timesteps>2</timesteps>
+		<iters>14</iters>
+		<nrhs>26</nrhs>
+		<reforms>1</reforms>
+		<norm>11.8558</norm>
+		<runtime>37.6511</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl38.feb">
+		<timesteps>101</timesteps>
+		<iters>751</iters>
+		<nrhs>1080</nrhs>
+		<reforms>14</reforms>
+		<norm>552.196</norm>
+		<runtime>2.49328</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl39.feb">
+		<timesteps>50</timesteps>
+		<iters>234</iters>
+		<nrhs>295</nrhs>
+		<reforms>4</reforms>
+		<norm>79.4197</norm>
+		<runtime>62.7507</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl40.feb">
+		<timesteps>100</timesteps>
+		<iters>468</iters>
+		<nrhs>612</nrhs>
+		<reforms>8</reforms>
+		<norm>36.8781</norm>
+		<runtime>22.6147</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl41.feb">
+		<timesteps>1000</timesteps>
+		<iters>3100</iters>
+		<nrhs>4103</nrhs>
+		<reforms>43</reforms>
+		<norm>4.29384</norm>
+		<runtime>37.3845</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fl42.feb">
+		<timesteps>25</timesteps>
+		<iters>34</iters>
+		<nrhs>76</nrhs>
+		<reforms>34</reforms>
+		<norm>79168.6</norm>
+		<runtime>0.853914</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs01.feb">
+		<timesteps>250</timesteps>
+		<iters>1608</iters>
+		<nrhs>1858</nrhs>
+		<reforms>28</reforms>
+		<norm>39.5917</norm>
+		<runtime>7.15626</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs02.feb">
+		<timesteps>250</timesteps>
+		<iters>851</iters>
+		<nrhs>1316</nrhs>
+		<reforms>387</reforms>
+		<norm>39.5917</norm>
+		<runtime>14.7644</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs03.feb">
+		<timesteps>250</timesteps>
+		<iters>660</iters>
+		<nrhs>1134</nrhs>
+		<reforms>660</reforms>
+		<norm>39.5917</norm>
+		<runtime>21.4631</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs04.feb">
+		<timesteps>100</timesteps>
+		<iters>520</iters>
+		<nrhs>665</nrhs>
+		<reforms>17</reforms>
+		<norm>3.02104</norm>
+		<runtime>30.5629</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs05.feb">
+		<timesteps>100</timesteps>
+		<iters>687</iters>
+		<nrhs>888</nrhs>
+		<reforms>24</reforms>
+		<norm>3.24124</norm>
+		<runtime>40.6633</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs06.feb">
+		<timesteps>100</timesteps>
+		<iters>491</iters>
+		<nrhs>626</nrhs>
+		<reforms>16</reforms>
+		<norm>3.19568</norm>
+		<runtime>28.272</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs07.feb">
+		<timesteps>52</timesteps>
+		<iters>488</iters>
+		<nrhs>778</nrhs>
+		<reforms>19</reforms>
+		<norm>14.9139</norm>
+		<runtime>35.1199</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs08.feb">
+		<timesteps>50</timesteps>
+		<iters>437</iters>
+		<nrhs>530</nrhs>
+		<reforms>16</reforms>
+		<norm>3.19812</norm>
+		<runtime>25.9436</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs09.feb">
+		<timesteps>100</timesteps>
+		<iters>683</iters>
+		<nrhs>882</nrhs>
+		<reforms>24</reforms>
+		<norm>3.16052</norm>
+		<runtime>42.3027</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs10.feb">
+		<timesteps>100</timesteps>
+		<iters>746</iters>
+		<nrhs>934</nrhs>
+		<reforms>26</reforms>
+		<norm>3.18509</norm>
+		<runtime>45.0343</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs11.feb">
+		<timesteps>50</timesteps>
+		<iters>458</iters>
+		<nrhs>585</nrhs>
+		<reforms>17</reforms>
+		<norm>3.22697</norm>
+		<runtime>28.0647</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs12.feb">
+		<timesteps>100</timesteps>
+		<iters>558</iters>
+		<nrhs>720</nrhs>
+		<reforms>19</reforms>
+		<norm>2.39352</norm>
+		<runtime>32.4697</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs13.feb">
+		<timesteps>200</timesteps>
+		<iters>872</iters>
+		<nrhs>1182</nrhs>
+		<reforms>27</reforms>
+		<norm>24.3309</norm>
+		<runtime>52.8337</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs14.feb">
+		<timesteps>50</timesteps>
+		<iters>769</iters>
+		<nrhs>1333</nrhs>
+		<reforms>15</reforms>
+		<norm>122.756</norm>
+		<runtime>22.9338</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs15.feb">
+		<timesteps>160</timesteps>
+		<iters>1844</iters>
+		<nrhs>3500</nrhs>
+		<reforms>34</reforms>
+		<norm>119.445</norm>
+		<runtime>58.9663</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs16.feb">
+		<timesteps>50</timesteps>
+		<iters>110</iters>
+		<nrhs>160</nrhs>
+		<reforms>5</reforms>
+		<norm>48.0521</norm>
+		<runtime>5.18182</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs17.feb">
+		<timesteps>250</timesteps>
+		<iters>250</iters>
+		<nrhs>500</nrhs>
+		<reforms>250</reforms>
+		<norm>92.0322</norm>
+		<runtime>7.60101</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs18.feb">
+		<timesteps>58</timesteps>
+		<iters>225</iters>
+		<nrhs>286</nrhs>
+		<reforms>4</reforms>
+		<norm>32.5972</norm>
+		<runtime>52.9019</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs19.feb">
+		<timesteps>20</timesteps>
+		<iters>124</iters>
+		<nrhs>169</nrhs>
+		<reforms>3</reforms>
+		<norm>107.746</norm>
+		<runtime>57.93</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs20.feb">
+		<timesteps>20</timesteps>
+		<iters>124</iters>
+		<nrhs>169</nrhs>
+		<reforms>3</reforms>
+		<norm>107.746</norm>
+		<runtime>57.855</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs21.feb">
+		<timesteps>23</timesteps>
+		<iters>415</iters>
+		<nrhs>1051</nrhs>
+		<reforms>18</reforms>
+		<norm>3.62902</norm>
+		<runtime>57.805</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs22.feb">
+		<timesteps>10</timesteps>
+		<iters>278</iters>
+		<nrhs>930</nrhs>
+		<reforms>11</reforms>
+		<norm>3.76813</norm>
+		<runtime>41.4877</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs23.feb">
+		<timesteps>60</timesteps>
+		<iters>391</iters>
+		<nrhs>523</nrhs>
+		<reforms>7</reforms>
+		<norm>60.5863</norm>
+		<runtime>45.5909</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/fs24.feb">
+		<timesteps>15</timesteps>
+		<iters>109</iters>
+		<nrhs>140</nrhs>
+		<reforms>3</reforms>
+		<norm>369.817</norm>
+		<runtime>35.2962</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ht01.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>10</nrhs>
+		<reforms>10</reforms>
+		<norm>0</norm>
+		<runtime>0.221306</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ht02.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>10</nrhs>
+		<reforms>10</reforms>
+		<norm>0</norm>
+		<runtime>0.226964</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ht03.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>10</nrhs>
+		<reforms>10</reforms>
+		<norm>0</norm>
+		<runtime>0.857076</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma01.feb">
+		<timesteps>12</timesteps>
+		<iters>101</iters>
+		<nrhs>129</nrhs>
+		<reforms>14</reforms>
+		<norm>7.7315</norm>
+		<runtime>0.704235</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma02.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>7.50245</norm>
+		<runtime>0.38989</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma03.feb">
+		<timesteps>10</timesteps>
+		<iters>38</iters>
+		<nrhs>48</nrhs>
+		<reforms>10</reforms>
+		<norm>8.67037</norm>
+		<runtime>0.394234</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma05.feb">
+		<timesteps>25</timesteps>
+		<iters>30</iters>
+		<nrhs>55</nrhs>
+		<reforms>25</reforms>
+		<norm>0.004004</norm>
+		<runtime>0.178841</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma06.feb">
+		<timesteps>14</timesteps>
+		<iters>19</iters>
+		<nrhs>33</nrhs>
+		<reforms>14</reforms>
+		<norm>0.110343</norm>
+		<runtime>0.538101</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma07.feb">
+		<timesteps>200</timesteps>
+		<iters>604</iters>
+		<nrhs>805</nrhs>
+		<reforms>200</reforms>
+		<norm>0.135021</norm>
+		<runtime>4.57149</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma11.feb">
+		<timesteps>10</timesteps>
+		<iters>36</iters>
+		<nrhs>46</nrhs>
+		<reforms>36</reforms>
+		<norm>10.513</norm>
+		<runtime>0.490808</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma12.feb">
+		<timesteps>10</timesteps>
+		<iters>51</iters>
+		<nrhs>62</nrhs>
+		<reforms>10</reforms>
+		<norm>7.88551</norm>
+		<runtime>0.475584</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma13.feb">
+		<timesteps>10</timesteps>
+		<iters>46</iters>
+		<nrhs>57</nrhs>
+		<reforms>10</reforms>
+		<norm>7.30103</norm>
+		<runtime>0.405521</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma14.feb">
+		<timesteps>10</timesteps>
+		<iters>60</iters>
+		<nrhs>80</nrhs>
+		<reforms>60</reforms>
+		<norm>9.16528</norm>
+		<runtime>1.78439</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma15.feb">
+		<timesteps>10</timesteps>
+		<iters>48</iters>
+		<nrhs>58</nrhs>
+		<reforms>10</reforms>
+		<norm>3.46345</norm>
+		<runtime>0.207859</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma16.feb">
+		<timesteps>46</timesteps>
+		<iters>256</iters>
+		<nrhs>344</nrhs>
+		<reforms>256</reforms>
+		<norm>13.6817</norm>
+		<runtime>2.88902</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma17.feb">
+		<timesteps>422</timesteps>
+		<iters>944</iters>
+		<nrhs>1366</nrhs>
+		<reforms>422</reforms>
+		<norm>2.16629</norm>
+		<runtime>32.0736</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma18.feb">
+		<timesteps>11</timesteps>
+		<iters>66</iters>
+		<nrhs>80</nrhs>
+		<reforms>66</reforms>
+		<norm>77.2321</norm>
+		<runtime>1.12764</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma19.feb">
+		<timesteps>10</timesteps>
+		<iters>49</iters>
+		<nrhs>59</nrhs>
+		<reforms>49</reforms>
+		<norm>39.6653</norm>
+		<runtime>0.895496</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma20.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>30</reforms>
+		<norm>0.493409</norm>
+		<runtime>0.209468</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma21.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>20</reforms>
+		<norm>0.00011546</norm>
+		<runtime>0.186396</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma22.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>30</reforms>
+		<norm>0.713933</norm>
+		<runtime>0.192593</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma23.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>30</reforms>
+		<norm>0.185712</norm>
+		<runtime>0.312706</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma24.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>30</reforms>
+		<norm>0.617663</norm>
+		<runtime>0.182329</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma25.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>30</reforms>
+		<norm>0.178967</norm>
+		<runtime>0.185587</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma26.feb">
+		<timesteps>500</timesteps>
+		<iters>1451</iters>
+		<nrhs>1980</nrhs>
+		<reforms>1451</reforms>
+		<norm>0.0158434</norm>
+		<runtime>2.42592</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma27.feb">
+		<timesteps>500</timesteps>
+		<iters>1451</iters>
+		<nrhs>1951</nrhs>
+		<reforms>1451</reforms>
+		<norm>0.0162602</norm>
+		<runtime>6.84536</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma28.feb">
+		<timesteps>500</timesteps>
+		<iters>1440</iters>
+		<nrhs>1944</nrhs>
+		<reforms>1440</reforms>
+		<norm>0.0160797</norm>
+		<runtime>11.4815</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma29.feb">
+		<timesteps>500</timesteps>
+		<iters>1426</iters>
+		<nrhs>1926</nrhs>
+		<reforms>1426</reforms>
+		<norm>0.0157062</norm>
+		<runtime>2.62886</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma30.feb">
+		<timesteps>500</timesteps>
+		<iters>1468</iters>
+		<nrhs>1968</nrhs>
+		<reforms>1468</reforms>
+		<norm>0.0145095</norm>
+		<runtime>3.2797</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma31.feb">
+		<timesteps>500</timesteps>
+		<iters>1480</iters>
+		<nrhs>1980</nrhs>
+		<reforms>1480</reforms>
+		<norm>0.000327621</norm>
+		<runtime>3.31581</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma32.feb">
+		<timesteps>100</timesteps>
+		<iters>300</iters>
+		<nrhs>400</nrhs>
+		<reforms>300</reforms>
+		<norm>3.15878</norm>
+		<runtime>0.276569</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma33.feb">
+		<timesteps>69</timesteps>
+		<iters>218</iters>
+		<nrhs>288</nrhs>
+		<reforms>69</reforms>
+		<norm>4.71363</norm>
+		<runtime>0.579274</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma34.feb">
+		<timesteps>19</timesteps>
+		<iters>126</iters>
+		<nrhs>178</nrhs>
+		<reforms>126</reforms>
+		<norm>89.3264</norm>
+		<runtime>49.9731</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma35.feb">
+		<timesteps>500</timesteps>
+		<iters>1482</iters>
+		<nrhs>2022</nrhs>
+		<reforms>1482</reforms>
+		<norm>0.0142194</norm>
+		<runtime>29.8039</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma36.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>0.571123</norm>
+		<runtime>0.244778</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma37.feb">
+		<timesteps>10</timesteps>
+		<iters>34</iters>
+		<nrhs>44</nrhs>
+		<reforms>10</reforms>
+		<norm>0.804246</norm>
+		<runtime>0.275581</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma38.feb">
+		<timesteps>128</timesteps>
+		<iters>129</iters>
+		<nrhs>257</nrhs>
+		<reforms>129</reforms>
+		<norm>8.48483e-05</norm>
+		<runtime>0.247569</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma39.feb">
+		<timesteps>128</timesteps>
+		<iters>129</iters>
+		<nrhs>257</nrhs>
+		<reforms>129</reforms>
+		<norm>8.48483e-05</norm>
+		<runtime>0.238381</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma40.feb">
+		<timesteps>128</timesteps>
+		<iters>129</iters>
+		<nrhs>257</nrhs>
+		<reforms>129</reforms>
+		<norm>8.48483e-05</norm>
+		<runtime>0.348397</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma41.feb">
+		<timesteps>128</timesteps>
+		<iters>129</iters>
+		<nrhs>257</nrhs>
+		<reforms>129</reforms>
+		<norm>8.48483e-05</norm>
+		<runtime>0.239176</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma42.feb">
+		<timesteps>128</timesteps>
+		<iters>129</iters>
+		<nrhs>257</nrhs>
+		<reforms>129</reforms>
+		<norm>8.48483e-05</norm>
+		<runtime>0.307612</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma43.feb">
+		<timesteps>128</timesteps>
+		<iters>129</iters>
+		<nrhs>257</nrhs>
+		<reforms>129</reforms>
+		<norm>8.48483e-05</norm>
+		<runtime>0.295335</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma44.feb">
+		<timesteps>128</timesteps>
+		<iters>129</iters>
+		<nrhs>257</nrhs>
+		<reforms>129</reforms>
+		<norm>8.48483e-05</norm>
+		<runtime>0.255309</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma45.feb">
+		<timesteps>128</timesteps>
+		<iters>129</iters>
+		<nrhs>257</nrhs>
+		<reforms>129</reforms>
+		<norm>8.48483e-05</norm>
+		<runtime>0.262089</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma46.feb">
+		<timesteps>128</timesteps>
+		<iters>129</iters>
+		<nrhs>257</nrhs>
+		<reforms>129</reforms>
+		<norm>8.48483e-05</norm>
+		<runtime>0.256665</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma47.feb">
+		<timesteps>60</timesteps>
+		<iters>261</iters>
+		<nrhs>342</nrhs>
+		<reforms>261</reforms>
+		<norm>1.1891</norm>
+		<runtime>0.246437</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma48.feb">
+		<timesteps>10</timesteps>
+		<iters>39</iters>
+		<nrhs>49</nrhs>
+		<reforms>10</reforms>
+		<norm>8.13977</norm>
+		<runtime>0.398695</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma49.feb">
+		<timesteps>20</timesteps>
+		<iters>74</iters>
+		<nrhs>94</nrhs>
+		<reforms>20</reforms>
+		<norm>2.17673</norm>
+		<runtime>2.88483</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma50.feb">
+		<timesteps>100</timesteps>
+		<iters>316</iters>
+		<nrhs>416</nrhs>
+		<reforms>100</reforms>
+		<norm>0.189898</norm>
+		<runtime>0.240365</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma51.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>0</norm>
+		<runtime>0.21927</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma52.feb">
+		<timesteps>45</timesteps>
+		<iters>224</iters>
+		<nrhs>271</nrhs>
+		<reforms>45</reforms>
+		<norm>0.165897</norm>
+		<runtime>0.215787</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma53.feb">
+		<timesteps>30</timesteps>
+		<iters>57</iters>
+		<nrhs>87</nrhs>
+		<reforms>30</reforms>
+		<norm>0.152698</norm>
+		<runtime>0.190843</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma54.feb">
+		<timesteps>13</timesteps>
+		<iters>39</iters>
+		<nrhs>52</nrhs>
+		<reforms>13</reforms>
+		<norm>9.72045</norm>
+		<runtime>1.21633</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma55.feb">
+		<timesteps>13</timesteps>
+		<iters>54</iters>
+		<nrhs>68</nrhs>
+		<reforms>13</reforms>
+		<norm>10.538</norm>
+		<runtime>9.5561</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma56.feb">
+		<timesteps>13</timesteps>
+		<iters>129</iters>
+		<nrhs>155</nrhs>
+		<reforms>15</reforms>
+		<norm>12.0355</norm>
+		<runtime>2.39027</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma57.feb">
+		<timesteps>5</timesteps>
+		<iters>23</iters>
+		<nrhs>34</nrhs>
+		<reforms>6</reforms>
+		<norm>1.55682</norm>
+		<runtime>43.2048</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma58.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>0</norm>
+		<runtime>0.220422</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma59.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>2.18654e-16</norm>
+		<runtime>0.223206</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma60.feb">
+		<timesteps>100</timesteps>
+		<iters>294</iters>
+		<nrhs>394</nrhs>
+		<reforms>100</reforms>
+		<norm>1.54572e-10</norm>
+		<runtime>0.259113</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma61.feb">
+		<timesteps>26</timesteps>
+		<iters>227</iters>
+		<nrhs>297</nrhs>
+		<reforms>26</reforms>
+		<norm>3.60824</norm>
+		<runtime>0.26843</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma62.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>2.85272e-16</norm>
+		<runtime>0.227945</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma63.feb">
+		<timesteps>101</timesteps>
+		<iters>217</iters>
+		<nrhs>320</nrhs>
+		<reforms>217</reforms>
+		<norm>0.178806</norm>
+		<runtime>0.287548</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma64.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>2.35405e-16</norm>
+		<runtime>0.261066</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma65.feb">
+		<timesteps>101</timesteps>
+		<iters>222</iters>
+		<nrhs>325</nrhs>
+		<reforms>222</reforms>
+		<norm>0.177904</norm>
+		<runtime>0.343027</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma66.feb">
+		<timesteps>100</timesteps>
+		<iters>120</iters>
+		<nrhs>220</nrhs>
+		<reforms>100</reforms>
+		<norm>0.0806301</norm>
+		<runtime>0.324939</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma67.feb">
+		<timesteps>100</timesteps>
+		<iters>120</iters>
+		<nrhs>220</nrhs>
+		<reforms>100</reforms>
+		<norm>0.0806161</norm>
+		<runtime>0.239986</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma68.feb">
+		<timesteps>100</timesteps>
+		<iters>120</iters>
+		<nrhs>220</nrhs>
+		<reforms>100</reforms>
+		<norm>0.0806161</norm>
+		<runtime>0.242653</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma69.feb">
+		<timesteps>1500</timesteps>
+		<iters>5946</iters>
+		<nrhs>7446</nrhs>
+		<reforms>1500</reforms>
+		<norm>0.294155</norm>
+		<runtime>20.7192</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma70.feb">
+		<timesteps>1500</timesteps>
+		<iters>5946</iters>
+		<nrhs>7446</nrhs>
+		<reforms>1500</reforms>
+		<norm>0.294119</norm>
+		<runtime>24.4798</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma71.feb">
+		<timesteps>500</timesteps>
+		<iters>1470</iters>
+		<nrhs>1970</nrhs>
+		<reforms>500</reforms>
+		<norm>1.46569e-11</norm>
+		<runtime>2.17204</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma72.feb">
+		<timesteps>500</timesteps>
+		<iters>1480</iters>
+		<nrhs>1980</nrhs>
+		<reforms>500</reforms>
+		<norm>1.98251e-10</norm>
+		<runtime>2.42127</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma73.feb">
+		<timesteps>100</timesteps>
+		<iters>300</iters>
+		<nrhs>442</nrhs>
+		<reforms>100</reforms>
+		<norm>1.40539</norm>
+		<runtime>0.234259</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ma74.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>0.571123</norm>
+		<runtime>0.758604</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mg01.feb">
+		<timesteps>20</timesteps>
+		<iters>108</iters>
+		<nrhs>141</nrhs>
+		<reforms>108</reforms>
+		<norm>60.6812</norm>
+		<runtime>12.4571</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mg02.feb">
+		<timesteps>7</timesteps>
+		<iters>35</iters>
+		<nrhs>47</nrhs>
+		<reforms>35</reforms>
+		<norm>22.4246</norm>
+		<runtime>4.81</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi01.feb">
+		<timesteps>10</timesteps>
+		<iters>52</iters>
+		<nrhs>70</nrhs>
+		<reforms>10</reforms>
+		<norm>1.89722</norm>
+		<runtime>0.190337</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi02.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>1.41849</norm>
+		<runtime>1.0249</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi03.feb">
+		<timesteps>50</timesteps>
+		<iters>125</iters>
+		<nrhs>179</nrhs>
+		<reforms>125</reforms>
+		<norm>1.17839</norm>
+		<runtime>0.215058</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi04.feb">
+		<timesteps>10</timesteps>
+		<iters>31</iters>
+		<nrhs>41</nrhs>
+		<reforms>10</reforms>
+		<norm>0.775173</norm>
+		<runtime>0.181795</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi05.feb">
+		<timesteps>10</timesteps>
+		<iters>50</iters>
+		<nrhs>60</nrhs>
+		<reforms>10</reforms>
+		<norm>1.67492</norm>
+		<runtime>0.308267</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi06.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>30</reforms>
+		<norm>13.6894</norm>
+		<runtime>0.398144</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi09.feb">
+		<timesteps>12</timesteps>
+		<iters>65</iters>
+		<nrhs>77</nrhs>
+		<reforms>12</reforms>
+		<norm>7.75904</norm>
+		<runtime>0.424737</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi16.feb">
+		<timesteps>16</timesteps>
+		<iters>105</iters>
+		<nrhs>134</nrhs>
+		<reforms>18</reforms>
+		<norm>0.000491307</norm>
+		<runtime>3.54349</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi19.feb">
+		<timesteps>4</timesteps>
+		<iters>11</iters>
+		<nrhs>19</nrhs>
+		<reforms>4</reforms>
+		<norm>721.131</norm>
+		<runtime>4.34232</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi24.feb">
+		<timesteps>10</timesteps>
+		<iters>37</iters>
+		<nrhs>47</nrhs>
+		<reforms>37</reforms>
+		<norm>10.5596</norm>
+		<runtime>0.840457</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi25.feb">
+		<timesteps>10</timesteps>
+		<iters>33</iters>
+		<nrhs>43</nrhs>
+		<reforms>10</reforms>
+		<norm>1.92028</norm>
+		<runtime>0.181943</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi26.feb">
+		<timesteps>10</timesteps>
+		<iters>40</iters>
+		<nrhs>50</nrhs>
+		<reforms>10</reforms>
+		<norm>2.02115</norm>
+		<runtime>1.96879</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi27.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>4.17586</norm>
+		<runtime>0.484563</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi29.feb">
+		<timesteps>5</timesteps>
+		<iters>20</iters>
+		<nrhs>25</nrhs>
+		<reforms>5</reforms>
+		<norm>3.16877</norm>
+		<runtime>53.5289</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi30.feb">
+		<timesteps>25</timesteps>
+		<iters>228</iters>
+		<nrhs>278</nrhs>
+		<reforms>32</reforms>
+		<norm>1881.63</norm>
+		<runtime>0.510507</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi31.feb">
+		<timesteps>61</timesteps>
+		<iters>736</iters>
+		<nrhs>1033</nrhs>
+		<reforms>99</reforms>
+		<norm>201337</norm>
+		<runtime>8.36722</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi32.feb">
+		<timesteps>12</timesteps>
+		<iters>117</iters>
+		<nrhs>150</nrhs>
+		<reforms>18</reforms>
+		<norm>535.389</norm>
+		<runtime>1.00919</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi33.feb">
+		<timesteps>100</timesteps>
+		<iters>409</iters>
+		<nrhs>509</nrhs>
+		<reforms>409</reforms>
+		<norm>2.94304</norm>
+		<runtime>38.1103</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi35.feb">
+		<timesteps>2</timesteps>
+		<iters>11</iters>
+		<nrhs>13</nrhs>
+		<reforms>11</reforms>
+		<norm>6.91487</norm>
+		<runtime>6.47499</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi36.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>10</reforms>
+		<norm>0.160008</norm>
+		<runtime>1.90491</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi37.feb">
+		<timesteps>10</timesteps>
+		<iters>49</iters>
+		<nrhs>64</nrhs>
+		<reforms>10</reforms>
+		<norm>1.01122</norm>
+		<runtime>0.174247</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi38.feb">
+		<timesteps>2</timesteps>
+		<iters>31</iters>
+		<nrhs>47</nrhs>
+		<reforms>2</reforms>
+		<norm>4.93205</norm>
+		<runtime>49.5357</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi39.feb">
+		<timesteps>10</timesteps>
+		<iters>50</iters>
+		<nrhs>60</nrhs>
+		<reforms>10</reforms>
+		<norm>120.018</norm>
+		<runtime>50.6612</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi40.feb">
+		<timesteps>2</timesteps>
+		<iters>31</iters>
+		<nrhs>47</nrhs>
+		<reforms>2</reforms>
+		<norm>0.150385</norm>
+		<runtime>49.9559</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi41.feb">
+		<timesteps>10</timesteps>
+		<iters>40</iters>
+		<nrhs>60</nrhs>
+		<reforms>10</reforms>
+		<norm>0.0132525</norm>
+		<runtime>12.755</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi42.feb">
+		<timesteps>1</timesteps>
+		<iters>4</iters>
+		<nrhs>6</nrhs>
+		<reforms>1</reforms>
+		<norm>0.0371147</norm>
+		<runtime>31.903</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi43.feb">
+		<timesteps>10</timesteps>
+		<iters>47</iters>
+		<nrhs>61</nrhs>
+		<reforms>10</reforms>
+		<norm>13.8564</norm>
+		<runtime>0.186779</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi44.feb">
+		<timesteps>10</timesteps>
+		<iters>42</iters>
+		<nrhs>52</nrhs>
+		<reforms>10</reforms>
+		<norm>3.49613</norm>
+		<runtime>0.208915</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi45.feb">
+		<timesteps>10</timesteps>
+		<iters>43</iters>
+		<nrhs>53</nrhs>
+		<reforms>10</reforms>
+		<norm>8</norm>
+		<runtime>0.182867</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi46.feb">
+		<timesteps>15</timesteps>
+		<iters>41</iters>
+		<nrhs>56</nrhs>
+		<reforms>15</reforms>
+		<norm>4.67642e-16</norm>
+		<runtime>0.256054</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi47.feb">
+		<timesteps>15</timesteps>
+		<iters>35</iters>
+		<nrhs>50</nrhs>
+		<reforms>35</reforms>
+		<norm>4.31669e-16</norm>
+		<runtime>0.340731</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi48.feb">
+		<timesteps>200</timesteps>
+		<iters>928</iters>
+		<nrhs>1128</nrhs>
+		<reforms>200</reforms>
+		<norm>0.330335</norm>
+		<runtime>1.65495</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi49.feb">
+		<timesteps>100</timesteps>
+		<iters>390</iters>
+		<nrhs>490</nrhs>
+		<reforms>100</reforms>
+		<norm>33.1233</norm>
+		<runtime>41.7491</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi50.feb">
+		<timesteps>10</timesteps>
+		<iters>47</iters>
+		<nrhs>61</nrhs>
+		<reforms>10</reforms>
+		<norm>13.8564</norm>
+		<runtime>0.185505</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi52.feb">
+		<timesteps>21</timesteps>
+		<iters>75</iters>
+		<nrhs>114</nrhs>
+		<reforms>22</reforms>
+		<norm>4.44589</norm>
+		<runtime>4.45249</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mi53.feb">
+		<timesteps>10</timesteps>
+		<iters>56</iters>
+		<nrhs>66</nrhs>
+		<reforms>10</reforms>
+		<norm>18.7171</norm>
+		<runtime>2.57429</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mp01.feb">
+		<timesteps>113</timesteps>
+		<iters>280</iters>
+		<nrhs>393</nrhs>
+		<reforms>280</reforms>
+		<norm>2680.03</norm>
+		<runtime>9.71674</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mp02.feb">
+		<timesteps>53</timesteps>
+		<iters>164</iters>
+		<nrhs>220</nrhs>
+		<reforms>164</reforms>
+		<norm>3944.52</norm>
+		<runtime>30.6101</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mp03.feb">
+		<timesteps>49</timesteps>
+		<iters>142</iters>
+		<nrhs>191</nrhs>
+		<reforms>142</reforms>
+		<norm>6111.32</norm>
+		<runtime>4.04587</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mp06.feb">
+		<timesteps>69</timesteps>
+		<iters>307</iters>
+		<nrhs>510</nrhs>
+		<reforms>307</reforms>
+		<norm>2427.1</norm>
+		<runtime>15.6439</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mp07.feb">
+		<timesteps>68</timesteps>
+		<iters>213</iters>
+		<nrhs>287</nrhs>
+		<reforms>213</reforms>
+		<norm>3081.01</norm>
+		<runtime>9.91801</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mp08.feb">
+		<timesteps>68</timesteps>
+		<iters>222</iters>
+		<nrhs>296</nrhs>
+		<reforms>222</reforms>
+		<norm>3258.3</norm>
+		<runtime>9.82457</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mp09.feb">
+		<timesteps>20</timesteps>
+		<iters>58</iters>
+		<nrhs>78</nrhs>
+		<reforms>58</reforms>
+		<norm>3334.67</norm>
+		<runtime>8.06183</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mp10.feb">
+		<timesteps>21</timesteps>
+		<iters>81</iters>
+		<nrhs>104</nrhs>
+		<reforms>81</reforms>
+		<norm>4800.04</norm>
+		<runtime>24.8486</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mp11.feb">
+		<timesteps>138</timesteps>
+		<iters>1165</iters>
+		<nrhs>2285</nrhs>
+		<reforms>1165</reforms>
+		<norm>8.95954</norm>
+		<runtime>14.6702</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mp12.feb">
+		<timesteps>150</timesteps>
+		<iters>622</iters>
+		<nrhs>917</nrhs>
+		<reforms>622</reforms>
+		<norm>161.894</norm>
+		<runtime>60.287</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ms01.feb">
+		<timesteps>60</timesteps>
+		<iters>243</iters>
+		<nrhs>303</nrhs>
+		<reforms>60</reforms>
+		<norm>3.8834</norm>
+		<runtime>0.564581</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ms02.feb">
+		<timesteps>60</timesteps>
+		<iters>244</iters>
+		<nrhs>304</nrhs>
+		<reforms>60</reforms>
+		<norm>4.58534</norm>
+		<runtime>0.59543</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ms03.feb">
+		<timesteps>60</timesteps>
+		<iters>130</iters>
+		<nrhs>190</nrhs>
+		<reforms>60</reforms>
+		<norm>0.0847321</norm>
+		<runtime>0.209858</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ms04.feb">
+		<timesteps>40</timesteps>
+		<iters>205</iters>
+		<nrhs>265</nrhs>
+		<reforms>44</reforms>
+		<norm>3.66019</norm>
+		<runtime>3.8563</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ms05.feb">
+		<timesteps>50</timesteps>
+		<iters>214</iters>
+		<nrhs>265</nrhs>
+		<reforms>50</reforms>
+		<norm>5.3322</norm>
+		<runtime>0.761297</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mu02.feb">
+		<timesteps>100</timesteps>
+		<iters>200</iters>
+		<nrhs>300</nrhs>
+		<reforms>100</reforms>
+		<norm>0.0132501</norm>
+		<runtime>0.255314</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/mu03.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>0.244326</norm>
+		<runtime>0.183273</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/nl01.feb">
+		<timesteps>10</timesteps>
+		<iters>40</iters>
+		<nrhs>53</nrhs>
+		<reforms>11</reforms>
+		<norm>0.49049</norm>
+		<runtime>0.545376</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/op01.feb">
+		<timesteps>0</timesteps>
+		<iters>0</iters>
+		<nrhs>0</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>0.0663068</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/op02.feb">
+		<timesteps>0</timesteps>
+		<iters>0</iters>
+		<nrhs>0</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>0.0724605</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/op03.feb">
+		<timesteps>0</timesteps>
+		<iters>0</iters>
+		<nrhs>0</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>0.0781595</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/op04.feb">
+		<timesteps>0</timesteps>
+		<iters>0</iters>
+		<nrhs>0</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>0.07626</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/op05.feb">
+		<timesteps>0</timesteps>
+		<iters>0</iters>
+		<nrhs>0</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>0.17719</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/op06.feb">
+		<timesteps>0</timesteps>
+		<iters>0</iters>
+		<nrhs>0</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>0.0639073</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/op07.feb">
+		<timesteps>0</timesteps>
+		<iters>0</iters>
+		<nrhs>0</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>0.0839359</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/op08.feb">
+		<timesteps>0</timesteps>
+		<iters>0</iters>
+		<nrhs>0</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>0.0719622</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/op09.feb">
+		<timesteps>0</timesteps>
+		<iters>0</iters>
+		<nrhs>0</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>0.0771927</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/op10.feb">
+		<timesteps>0</timesteps>
+		<iters>0</iters>
+		<nrhs>0</nrhs>
+		<reforms>0</reforms>
+		<norm>0</norm>
+		<runtime>0.138638</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pd01.feb">
+		<timesteps>100</timesteps>
+		<iters>315</iters>
+		<nrhs>415</nrhs>
+		<reforms>315</reforms>
+		<norm>0.0383791</norm>
+		<runtime>1.84915</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pd02.feb">
+		<timesteps>100</timesteps>
+		<iters>345</iters>
+		<nrhs>445</nrhs>
+		<reforms>345</reforms>
+		<norm>0.0381316</norm>
+		<runtime>2.02426</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pd03.feb">
+		<timesteps>100</timesteps>
+		<iters>306</iters>
+		<nrhs>406</nrhs>
+		<reforms>306</reforms>
+		<norm>0.0385167</norm>
+		<runtime>1.84519</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl01.feb">
+		<timesteps>100</timesteps>
+		<iters>290</iters>
+		<nrhs>390</nrhs>
+		<reforms>290</reforms>
+		<norm>0.0387151</norm>
+		<runtime>1.02018</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl02.feb">
+		<timesteps>100</timesteps>
+		<iters>292</iters>
+		<nrhs>392</nrhs>
+		<reforms>292</reforms>
+		<norm>0.0387184</norm>
+		<runtime>1.0045</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl03.feb">
+		<timesteps>100</timesteps>
+		<iters>290</iters>
+		<nrhs>390</nrhs>
+		<reforms>290</reforms>
+		<norm>0.039825</norm>
+		<runtime>0.724684</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl04.feb">
+		<timesteps>100</timesteps>
+		<iters>290</iters>
+		<nrhs>390</nrhs>
+		<reforms>290</reforms>
+		<norm>0.0387248</norm>
+		<runtime>1.03282</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl05.feb">
+		<timesteps>100</timesteps>
+		<iters>290</iters>
+		<nrhs>390</nrhs>
+		<reforms>290</reforms>
+		<norm>0.0382881</norm>
+		<runtime>1.17558</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl06.feb">
+		<timesteps>100</timesteps>
+		<iters>290</iters>
+		<nrhs>390</nrhs>
+		<reforms>290</reforms>
+		<norm>0.0377033</norm>
+		<runtime>1.08619</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl07.feb">
+		<timesteps>8</timesteps>
+		<iters>40</iters>
+		<nrhs>90</nrhs>
+		<reforms>10</reforms>
+		<norm>1.48559e-08</norm>
+		<runtime>0.386843</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl08.feb">
+		<timesteps>12</timesteps>
+		<iters>12</iters>
+		<nrhs>24</nrhs>
+		<reforms>12</reforms>
+		<norm>0</norm>
+		<runtime>0.283077</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl09.feb">
+		<timesteps>10</timesteps>
+		<iters>26</iters>
+		<nrhs>36</nrhs>
+		<reforms>10</reforms>
+		<norm>0.0521014</norm>
+		<runtime>5.11375</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl10.feb">
+		<timesteps>500</timesteps>
+		<iters>2000</iters>
+		<nrhs>2999</nrhs>
+		<reforms>500</reforms>
+		<norm>1.31597</norm>
+		<runtime>4.88576</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl11.feb">
+		<timesteps>500</timesteps>
+		<iters>2000</iters>
+		<nrhs>2999</nrhs>
+		<reforms>500</reforms>
+		<norm>1.31569</norm>
+		<runtime>5.02521</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/pl12.feb">
+		<timesteps>500</timesteps>
+		<iters>2000</iters>
+		<nrhs>2999</nrhs>
+		<reforms>500</reforms>
+		<norm>1.31568</norm>
+		<runtime>5.15552</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ps01.feb">
+		<timesteps>1</timesteps>
+		<iters>5</iters>
+		<nrhs>6</nrhs>
+		<reforms>1</reforms>
+		<norm>0.123464</norm>
+		<runtime>0.205868</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ps02.feb">
+		<timesteps>1</timesteps>
+		<iters>15</iters>
+		<nrhs>19</nrhs>
+		<reforms>2</reforms>
+		<norm>0.119487</norm>
+		<runtime>0.277732</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ps03.feb">
+		<timesteps>1</timesteps>
+		<iters>4</iters>
+		<nrhs>5</nrhs>
+		<reforms>1</reforms>
+		<norm>0.0412544</norm>
+		<runtime>0.202763</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ps04.feb">
+		<timesteps>1</timesteps>
+		<iters>15</iters>
+		<nrhs>19</nrhs>
+		<reforms>2</reforms>
+		<norm>1.5921e-07</norm>
+		<runtime>0.245833</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ri01.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>0.932398</norm>
+		<runtime>0.328218</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ri02.feb">
+		<timesteps>62</timesteps>
+		<iters>345</iters>
+		<nrhs>455</nrhs>
+		<reforms>62</reforms>
+		<norm>1.05175</norm>
+		<runtime>27.5069</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ri03.feb">
+		<timesteps>10</timesteps>
+		<iters>41</iters>
+		<nrhs>51</nrhs>
+		<reforms>10</reforms>
+		<norm>23.1052</norm>
+		<runtime>2.87015</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ri04.feb">
+		<timesteps>62</timesteps>
+		<iters>432</iters>
+		<nrhs>573</nrhs>
+		<reforms>62</reforms>
+		<norm>1.00978</norm>
+		<runtime>26.837</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ri05.feb">
+		<timesteps>10</timesteps>
+		<iters>53</iters>
+		<nrhs>77</nrhs>
+		<reforms>10</reforms>
+		<norm>3.56047</norm>
+		<runtime>0.218183</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ri06.feb">
+		<timesteps>13</timesteps>
+		<iters>127</iters>
+		<nrhs>187</nrhs>
+		<reforms>13</reforms>
+		<norm>0.297581</norm>
+		<runtime>0.27934</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ri07.feb">
+		<timesteps>8</timesteps>
+		<iters>81</iters>
+		<nrhs>90</nrhs>
+		<reforms>12</reforms>
+		<norm>7.94441</norm>
+		<runtime>0.450966</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ri08.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>10</reforms>
+		<norm>33.8417</norm>
+		<runtime>14.6076</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ri09.feb">
+		<timesteps>200</timesteps>
+		<iters>400</iters>
+		<nrhs>600</nrhs>
+		<reforms>200</reforms>
+		<norm>0.0280778</norm>
+		<runtime>0.417617</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ri10.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>0</norm>
+		<runtime>0.384128</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/ri11.feb">
+		<timesteps>100</timesteps>
+		<iters>100</iters>
+		<nrhs>200</nrhs>
+		<reforms>100</reforms>
+		<norm>0</norm>
+		<runtime>0.306875</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj01.feb">
+		<timesteps>80</timesteps>
+		<iters>245</iters>
+		<nrhs>325</nrhs>
+		<reforms>245</reforms>
+		<norm>468.62</norm>
+		<runtime>0.314142</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj02.feb">
+		<timesteps>720</timesteps>
+		<iters>2160</iters>
+		<nrhs>2880</nrhs>
+		<reforms>2160</reforms>
+		<norm>0.000242472</norm>
+		<runtime>1.4697</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj03.feb">
+		<timesteps>720</timesteps>
+		<iters>2160</iters>
+		<nrhs>2880</nrhs>
+		<reforms>2160</reforms>
+		<norm>0.000242472</norm>
+		<runtime>1.70771</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj04.feb">
+		<timesteps>72</timesteps>
+		<iters>292</iters>
+		<nrhs>364</nrhs>
+		<reforms>292</reforms>
+		<norm>6.28319</norm>
+		<runtime>0.371781</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj05.feb">
+		<timesteps>144</timesteps>
+		<iters>432</iters>
+		<nrhs>576</nrhs>
+		<reforms>432</reforms>
+		<norm>0.000155173</norm>
+		<runtime>0.669264</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj06.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>20</reforms>
+		<norm>10.1226</norm>
+		<runtime>0.240794</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj07.feb">
+		<timesteps>1000</timesteps>
+		<iters>3688</iters>
+		<nrhs>4691</nrhs>
+		<reforms>3688</reforms>
+		<norm>5.67734</norm>
+		<runtime>1.77065</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj08.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>1</norm>
+		<runtime>0.201181</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj09.feb">
+		<timesteps>10</timesteps>
+		<iters>18</iters>
+		<nrhs>36</nrhs>
+		<reforms>18</reforms>
+		<norm>1</norm>
+		<runtime>0.236154</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj10.feb">
+		<timesteps>100</timesteps>
+		<iters>390</iters>
+		<nrhs>580</nrhs>
+		<reforms>390</reforms>
+		<norm>6.28317</norm>
+		<runtime>1.36969</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj11.feb">
+		<timesteps>1000</timesteps>
+		<iters>1000</iters>
+		<nrhs>2000</nrhs>
+		<reforms>1000</reforms>
+		<norm>1.05213</norm>
+		<runtime>1.04344</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj12.feb">
+		<timesteps>1000</timesteps>
+		<iters>1000</iters>
+		<nrhs>2000</nrhs>
+		<reforms>1000</reforms>
+		<norm>1</norm>
+		<runtime>0.857669</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj13.feb">
+		<timesteps>36</timesteps>
+		<iters>114</iters>
+		<nrhs>150</nrhs>
+		<reforms>114</reforms>
+		<norm>10.7855</norm>
+		<runtime>0.814704</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj14.feb">
+		<timesteps>1000</timesteps>
+		<iters>2000</iters>
+		<nrhs>3000</nrhs>
+		<reforms>2000</reforms>
+		<norm>6.57565</norm>
+		<runtime>1.69452</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj15.feb">
+		<timesteps>70</timesteps>
+		<iters>149</iters>
+		<nrhs>219</nrhs>
+		<reforms>149</reforms>
+		<norm>2.89291</norm>
+		<runtime>0.496621</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj16.feb">
+		<timesteps>50</timesteps>
+		<iters>181</iters>
+		<nrhs>245</nrhs>
+		<reforms>181</reforms>
+		<norm>0.943867</norm>
+		<runtime>31.7262</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/rj17.feb">
+		<timesteps>600</timesteps>
+		<iters>615</iters>
+		<nrhs>1215</nrhs>
+		<reforms>600</reforms>
+		<norm>1.83035</norm>
+		<runtime>0.753097</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh01.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>10</reforms>
+		<norm>23.716</norm>
+		<runtime>2.78613</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh02.feb">
+		<timesteps>14</timesteps>
+		<iters>128</iters>
+		<nrhs>159</nrhs>
+		<reforms>18</reforms>
+		<norm>19.3836</norm>
+		<runtime>0.244758</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh03.feb">
+		<timesteps>10</timesteps>
+		<iters>49</iters>
+		<nrhs>60</nrhs>
+		<reforms>10</reforms>
+		<norm>1.11268</norm>
+		<runtime>0.331797</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh04.feb">
+		<timesteps>20</timesteps>
+		<iters>157</iters>
+		<nrhs>197</nrhs>
+		<reforms>24</reforms>
+		<norm>6.00028</norm>
+		<runtime>0.737445</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh05.feb">
+		<timesteps>18</timesteps>
+		<iters>126</iters>
+		<nrhs>158</nrhs>
+		<reforms>19</reforms>
+		<norm>8.72213</norm>
+		<runtime>0.926403</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh06.feb">
+		<timesteps>13</timesteps>
+		<iters>106</iters>
+		<nrhs>138</nrhs>
+		<reforms>16</reforms>
+		<norm>3.15196</norm>
+		<runtime>0.322774</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh07.feb">
+		<timesteps>11</timesteps>
+		<iters>67</iters>
+		<nrhs>78</nrhs>
+		<reforms>12</reforms>
+		<norm>5.5391</norm>
+		<runtime>0.608546</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh08.feb">
+		<timesteps>10</timesteps>
+		<iters>40</iters>
+		<nrhs>50</nrhs>
+		<reforms>40</reforms>
+		<norm>2.99469</norm>
+		<runtime>0.500243</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh09.feb">
+		<timesteps>10</timesteps>
+		<iters>59</iters>
+		<nrhs>71</nrhs>
+		<reforms>10</reforms>
+		<norm>0.104342</norm>
+		<runtime>2.01811</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh10.feb">
+		<timesteps>11</timesteps>
+		<iters>53</iters>
+		<nrhs>68</nrhs>
+		<reforms>12</reforms>
+		<norm>2.80163</norm>
+		<runtime>0.390342</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh11.feb">
+		<timesteps>10</timesteps>
+		<iters>40</iters>
+		<nrhs>50</nrhs>
+		<reforms>10</reforms>
+		<norm>0.11377</norm>
+		<runtime>4.00448</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh12.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>20</reforms>
+		<norm>0.0306961</norm>
+		<runtime>0.56444</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh13.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>20</reforms>
+		<norm>0.0206066</norm>
+		<runtime>0.312889</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh14.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>20</reforms>
+		<norm>0.0324298</norm>
+		<runtime>0.715885</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh15.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>20</reforms>
+		<norm>0.0223472</norm>
+		<runtime>0.310919</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh16.feb">
+		<timesteps>10</timesteps>
+		<iters>36</iters>
+		<nrhs>46</nrhs>
+		<reforms>36</reforms>
+		<norm>13.376</norm>
+		<runtime>0.612256</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh17.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>33</nrhs>
+		<reforms>20</reforms>
+		<norm>3.12539</norm>
+		<runtime>0.215861</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh18.feb">
+		<timesteps>10</timesteps>
+		<iters>23</iters>
+		<nrhs>38</nrhs>
+		<reforms>23</reforms>
+		<norm>4.98358</norm>
+		<runtime>0.314587</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh19.feb">
+		<timesteps>10</timesteps>
+		<iters>36</iters>
+		<nrhs>53</nrhs>
+		<reforms>36</reforms>
+		<norm>1.72922</norm>
+		<runtime>0.783109</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh20.feb">
+		<timesteps>10</timesteps>
+		<iters>31</iters>
+		<nrhs>43</nrhs>
+		<reforms>31</reforms>
+		<norm>2.68433</norm>
+		<runtime>4.72267</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh21.feb">
+		<timesteps>28</timesteps>
+		<iters>140</iters>
+		<nrhs>201</nrhs>
+		<reforms>140</reforms>
+		<norm>15.057</norm>
+		<runtime>14.8493</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh22.feb">
+		<timesteps>25</timesteps>
+		<iters>90</iters>
+		<nrhs>119</nrhs>
+		<reforms>90</reforms>
+		<norm>28.1691</norm>
+		<runtime>25.7076</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh23.feb">
+		<timesteps>40</timesteps>
+		<iters>168</iters>
+		<nrhs>244</nrhs>
+		<reforms>168</reforms>
+		<norm>59.8963</norm>
+		<runtime>32.2757</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh24.feb">
+		<timesteps>20</timesteps>
+		<iters>76</iters>
+		<nrhs>96</nrhs>
+		<reforms>76</reforms>
+		<norm>41.2939</norm>
+		<runtime>54.5903</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh25.feb">
+		<timesteps>11</timesteps>
+		<iters>67</iters>
+		<nrhs>123</nrhs>
+		<reforms>67</reforms>
+		<norm>8.78618e-16</norm>
+		<runtime>0.515701</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh26.feb">
+		<timesteps>10</timesteps>
+		<iters>45</iters>
+		<nrhs>55</nrhs>
+		<reforms>45</reforms>
+		<norm>2.71508</norm>
+		<runtime>0.518647</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh27.feb">
+		<timesteps>10</timesteps>
+		<iters>71</iters>
+		<nrhs>83</nrhs>
+		<reforms>71</reforms>
+		<norm>5.11484</norm>
+		<runtime>4.48972</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh28.feb">
+		<timesteps>10</timesteps>
+		<iters>32</iters>
+		<nrhs>42</nrhs>
+		<reforms>32</reforms>
+		<norm>7.48773</norm>
+		<runtime>3.4251</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh29.feb">
+		<timesteps>10</timesteps>
+		<iters>40</iters>
+		<nrhs>56</nrhs>
+		<reforms>40</reforms>
+		<norm>13.901</norm>
+		<runtime>16.0795</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh30.feb">
+		<timesteps>15</timesteps>
+		<iters>83</iters>
+		<nrhs>100</nrhs>
+		<reforms>83</reforms>
+		<norm>50.1376</norm>
+		<runtime>2.18663</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh31.feb">
+		<timesteps>15</timesteps>
+		<iters>88</iters>
+		<nrhs>104</nrhs>
+		<reforms>88</reforms>
+		<norm>90.6354</norm>
+		<runtime>16.1826</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh32.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>1.41421</norm>
+		<runtime>0.243313</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh33.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>2</norm>
+		<runtime>0.191807</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh34.feb">
+		<timesteps>200</timesteps>
+		<iters>596</iters>
+		<nrhs>796</nrhs>
+		<reforms>596</reforms>
+		<norm>29.4515</norm>
+		<runtime>2.68981</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh35.feb">
+		<timesteps>209</timesteps>
+		<iters>1369</iters>
+		<nrhs>1861</nrhs>
+		<reforms>1369</reforms>
+		<norm>91.9798</norm>
+		<runtime>31.4595</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh36.feb">
+		<timesteps>9</timesteps>
+		<iters>91</iters>
+		<nrhs>148</nrhs>
+		<reforms>16</reforms>
+		<norm>1.7791</norm>
+		<runtime>60.9242</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh37.feb">
+		<timesteps>16</timesteps>
+		<iters>32</iters>
+		<nrhs>48</nrhs>
+		<reforms>32</reforms>
+		<norm>0.174042</norm>
+		<runtime>53.5848</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh38.feb">
+		<timesteps>15</timesteps>
+		<iters>45</iters>
+		<nrhs>60</nrhs>
+		<reforms>45</reforms>
+		<norm>10.7794</norm>
+		<runtime>2.86981</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh39.feb">
+		<timesteps>15</timesteps>
+		<iters>48</iters>
+		<nrhs>63</nrhs>
+		<reforms>48</reforms>
+		<norm>18.5443</norm>
+		<runtime>7.44268</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh40.feb">
+		<timesteps>10</timesteps>
+		<iters>42</iters>
+		<nrhs>52</nrhs>
+		<reforms>42</reforms>
+		<norm>1.55597</norm>
+		<runtime>0.190403</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh41.feb">
+		<timesteps>10</timesteps>
+		<iters>39</iters>
+		<nrhs>49</nrhs>
+		<reforms>39</reforms>
+		<norm>2.17687</norm>
+		<runtime>0.198393</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh42.feb">
+		<timesteps>10</timesteps>
+		<iters>100</iters>
+		<nrhs>160</nrhs>
+		<reforms>100</reforms>
+		<norm>15.5945</norm>
+		<runtime>0.53498</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh43.feb">
+		<timesteps>16</timesteps>
+		<iters>174</iters>
+		<nrhs>296</nrhs>
+		<reforms>174</reforms>
+		<norm>0.740671</norm>
+		<runtime>3.57361</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh44.feb">
+		<timesteps>25</timesteps>
+		<iters>274</iters>
+		<nrhs>346</nrhs>
+		<reforms>274</reforms>
+		<norm>1.42702</norm>
+		<runtime>1.38545</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh45.feb">
+		<timesteps>27</timesteps>
+		<iters>288</iters>
+		<nrhs>376</nrhs>
+		<reforms>288</reforms>
+		<norm>0.520884</norm>
+		<runtime>7.87745</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh46.feb">
+		<timesteps>10</timesteps>
+		<iters>59</iters>
+		<nrhs>88</nrhs>
+		<reforms>10</reforms>
+		<norm>3.70481</norm>
+		<runtime>0.223765</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh47.feb">
+		<timesteps>15</timesteps>
+		<iters>46</iters>
+		<nrhs>61</nrhs>
+		<reforms>46</reforms>
+		<norm>437.324</norm>
+		<runtime>0.204986</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh48.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>0.70358</norm>
+		<runtime>0.241643</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh49.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>1.27085</norm>
+		<runtime>0.224225</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh50.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>20</reforms>
+		<norm>0.599277</norm>
+		<runtime>0.414096</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh51.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>0.892004</norm>
+		<runtime>0.205296</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh52.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>1.48942e-17</norm>
+		<runtime>0.40368</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh53.feb">
+		<timesteps>10</timesteps>
+		<iters>10</iters>
+		<nrhs>20</nrhs>
+		<reforms>10</reforms>
+		<norm>1.84216e-19</norm>
+		<runtime>0.191487</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh54.feb">
+		<timesteps>10</timesteps>
+		<iters>31</iters>
+		<nrhs>41</nrhs>
+		<reforms>31</reforms>
+		<norm>0.0190025</norm>
+		<runtime>0.269095</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh55.feb">
+		<timesteps>10</timesteps>
+		<iters>30</iters>
+		<nrhs>40</nrhs>
+		<reforms>30</reforms>
+		<norm>0.00268736</norm>
+		<runtime>0.191281</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh56.feb">
+		<timesteps>15</timesteps>
+		<iters>59</iters>
+		<nrhs>78</nrhs>
+		<reforms>59</reforms>
+		<norm>7.91901</norm>
+		<runtime>1.14204</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh57.feb">
+		<timesteps>15</timesteps>
+		<iters>62</iters>
+		<nrhs>81</nrhs>
+		<reforms>62</reforms>
+		<norm>14.3117</norm>
+		<runtime>6.88454</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh58.feb">
+		<timesteps>105</timesteps>
+		<iters>434</iters>
+		<nrhs>567</nrhs>
+		<reforms>434</reforms>
+		<norm>5.94881</norm>
+		<runtime>1.88194</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh59.feb">
+		<timesteps>165</timesteps>
+		<iters>1562</iters>
+		<nrhs>2063</nrhs>
+		<reforms>1562</reforms>
+		<norm>8.92724</norm>
+		<runtime>33.0855</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh60.feb">
+		<timesteps>10</timesteps>
+		<iters>49</iters>
+		<nrhs>61</nrhs>
+		<reforms>10</reforms>
+		<norm>0.88542</norm>
+		<runtime>0.340431</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh61.feb">
+		<timesteps>10</timesteps>
+		<iters>20</iters>
+		<nrhs>30</nrhs>
+		<reforms>10</reforms>
+		<norm>0.0406467</norm>
+		<runtime>0.986412</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh62.feb">
+		<timesteps>1</timesteps>
+		<iters>7</iters>
+		<nrhs>8</nrhs>
+		<reforms>1</reforms>
+		<norm>37.0228</norm>
+		<runtime>24.4391</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh63.feb">
+		<timesteps>1</timesteps>
+		<iters>6</iters>
+		<nrhs>7</nrhs>
+		<reforms>1</reforms>
+		<norm>32.3643</norm>
+		<runtime>3.82435</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh64.feb">
+		<timesteps>1</timesteps>
+		<iters>6</iters>
+		<nrhs>7</nrhs>
+		<reforms>1</reforms>
+		<norm>57.0594</norm>
+		<runtime>15.0082</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh65.feb">
+		<timesteps>1</timesteps>
+		<iters>6</iters>
+		<nrhs>7</nrhs>
+		<reforms>1</reforms>
+		<norm>32.2239</norm>
+		<runtime>4.6576</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/sh66.feb">
+		<timesteps>1</timesteps>
+		<iters>6</iters>
+		<nrhs>7</nrhs>
+		<reforms>1</reforms>
+		<norm>65.7099</norm>
+		<runtime>16.8421</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/te01.feb">
+		<timesteps>4</timesteps>
+		<iters>29</iters>
+		<nrhs>37</nrhs>
+		<reforms>4</reforms>
+		<norm>0.442682</norm>
+		<runtime>0.191522</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/te02.feb">
+		<timesteps>10</timesteps>
+		<iters>60</iters>
+		<nrhs>70</nrhs>
+		<reforms>20</reforms>
+		<norm>97.9737</norm>
+		<runtime>28.4804</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/te03.feb">
+		<timesteps>10</timesteps>
+		<iters>32</iters>
+		<nrhs>42</nrhs>
+		<reforms>32</reforms>
+		<norm>11.6851</norm>
+		<runtime>22.238</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/te04.feb">
+		<timesteps>28</timesteps>
+		<iters>312</iters>
+		<nrhs>385</nrhs>
+		<reforms>42</reforms>
+		<norm>765.968</norm>
+		<runtime>47.0993</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/te05.feb">
+		<timesteps>38</timesteps>
+		<iters>366</iters>
+		<nrhs>478</nrhs>
+		<reforms>366</reforms>
+		<norm>56.2269</norm>
+		<runtime>36.7241</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/tr01.feb">
+		<timesteps>113</timesteps>
+		<iters>280</iters>
+		<nrhs>393</nrhs>
+		<reforms>280</reforms>
+		<norm>2680.03</norm>
+		<runtime>8.856</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/tr02.feb">
+		<timesteps>53</timesteps>
+		<iters>164</iters>
+		<nrhs>220</nrhs>
+		<reforms>164</reforms>
+		<norm>3944.52</norm>
+		<runtime>24.8805</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/tr03.feb">
+		<timesteps>49</timesteps>
+		<iters>142</iters>
+		<nrhs>191</nrhs>
+		<reforms>142</reforms>
+		<norm>6111.32</norm>
+		<runtime>3.38642</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/tr04.feb">
+		<timesteps>8</timesteps>
+		<iters>35</iters>
+		<nrhs>43</nrhs>
+		<reforms>35</reforms>
+		<norm>2821.77</norm>
+		<runtime>1.18376</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/tu01.feb">
+		<timesteps>10</timesteps>
+		<iters>29</iters>
+		<nrhs>39</nrhs>
+		<reforms>10</reforms>
+		<norm>14.9958</norm>
+		<runtime>0.91376</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/tu02.feb">
+		<timesteps>10</timesteps>
+		<iters>80</iters>
+		<nrhs>90</nrhs>
+		<reforms>10</reforms>
+		<norm>17.7928</norm>
+		<runtime>1.27778</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/tu03.feb">
+		<timesteps>11</timesteps>
+		<iters>88</iters>
+		<nrhs>103</nrhs>
+		<reforms>13</reforms>
+		<norm>14.6597</norm>
+		<runtime>1.35096</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/vc01.feb">
+		<timesteps>28</timesteps>
+		<iters>314</iters>
+		<nrhs>414</nrhs>
+		<reforms>33</reforms>
+		<norm>42.2404</norm>
+		<runtime>35.756</runtime>
+	</file>
+	<file path="C:/Users/Steve/source/repos/TestSuite/Verify/vc02.feb">
+		<timesteps>20</timesteps>
+		<iters>195</iters>
+		<nrhs>278</nrhs>
+		<reforms>24</reforms>
+		<norm>2.79227</norm>
+		<runtime>9.30427</runtime>
+	</file>
+</fbs_batch>

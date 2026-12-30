@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<febio_diagnostic type="tangent test">
+	<Control>
+		<time_steps>10</time_steps>
+		<step_size>0.1</step_size>
+	</Control>
+	<Material>
+		<material id="1" name="Material1" type="Yeoh">
+			<density>1</density>
+			<k>1000</k>
+			<pressure_model>default</pressure_model>
+			<c1>0.57382</c1>
+			<c2>-0.074744</c2>
+			<c3>0.011321</c3>
+			<c4>0</c4>
+			<c5>0</c5>
+			<c6>0</c6>
+		</material>
+	</Material>
+	<Scenario type="uni-axial">
+		<strain>0.5</strain>
+	</Scenario>
+</febio_diagnostic>

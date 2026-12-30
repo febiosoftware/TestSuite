@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<febio_diagnostic type="tangent test">
+	<Control>
+		<time_steps>10</time_steps>
+		<step_size>0.1</step_size>
+	</Control>
+	<Material>
+		<material id="1" name="Material1" type="fiber-CDF">
+			<density>1</density>
+			<E>15</E>
+			<fiber type="vector">
+				<vector>1,0,0</vector>
+			</fiber>
+			<cdf type="CDF Weibull">
+				<Dmax>1</Dmax>
+				<alpha>1</alpha>
+				<mu>0.05</mu>
+				<ploc>0</ploc>
+			</cdf>
+		</material>
+	</Material>
+	<Scenario type="uni-axial">
+		<strain>0.5</strain>
+	</Scenario>
+</febio_diagnostic>
